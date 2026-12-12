@@ -2,13 +2,13 @@
 
 *Draft, 12 December 2026.*
 
-**Summary.** A PicoCalc with a Pico 2 W can join your Wi-Fi, and the first thing it does with it is set its clock. This chapter shows how to give the PicoCalc your network's name and password, once, in one file that every program reads; how to set the clock from the network, or by hand; how to tell it your time zone; and how to keep the time when it's switched off. It takes about ten minutes.
+**Summary.** A PicoCalc with a Pico 2 W can join your Wi-Fi, and the first thing it does with it is set its clock. This chapter shows how to give the PicoCalc your network's name and password, once, in one file that every program usually reads; how to set the clock from the network, or by hand; how to tell it your time zone; and how to keep the time when it's switched off. It takes about ten minutes.
 
 ## What has Wi-Fi
 
 The Pico 2 W and the Pimoroni Pico Plus 2 W have Wi-Fi; the plain Pico 2 and the kit's Pico H don't. `info` at the shell says which build of the shell you have, and the `W` build is the one with Wi-Fi.
 
-The Pico's radio uses the 2.4 GHz band only. Most home routers offer both 2.4 and 5 GHz under the same name, and the PicoCalc simply uses the 2.4 GHz one. A network that's 5 GHz only, such as some phones' hotspots, can't be joined: on an iPhone, turn on **Maximize Compatibility** in the hotspot's settings, which switches it to 2.4 GHz.
+The Pico's radio uses the older 2.4 GHz band only. Most home routers offer both 2.4 and 5 GHz under the same name, and the PicoCalc simply uses the 2.4 GHz one. A network that's 5 GHz only, such as some phones' hotspots, can't be joined: on an iPhone, turn on **Maximize Compatibility** in the hotspot's settings, which switches it to 2.4 GHz.
 
 ## Telling the PicoCalc your network
 
@@ -19,23 +19,20 @@ Your network's name and password go in one file, `/ntp/ntp.cfg`. It's in a folde
    ```
    mkdir -p /ntp
    ```
-
 2. Open the file in vi:
 
    ```
    vi /ntp/ntp.cfg
    ```
-
 3. Press **i**, and type two lines, with your own network's name and password:
 
    ```
    ssid     = YourNetwork
    password = "your password"
    ```
-
 4. Press **Esc**, then type `:wq` and press **Enter**.
 
-`ssid` is the network's name, exactly as your phone shows it, capitals and all. Put the password in double quotes: then any character in it is safe, even a `#`, which the file otherwise takes as the start of a note. An open network needs only the `ssid` line.
+`ssid` is the network's name, exactly as your phone shows it, capitals and all. Put the password in double quotes: then any character in it is safe, even a `#`, which the file otherwise takes as the start of a note. An open network with no password needs only the `ssid` line.
 
 > **The other settings.** Three more lines are allowed, each optional:
 >
@@ -46,6 +43,8 @@ Your network's name and password go in one file, `/ntp/ntp.cfg`. It's in a folde
 > ```
 >
 > `country` lets the radio use the channels your country allows; without it, the Pico keeps to the channels allowed everywhere, which almost always works. The password is kept on the card as you typed it, so anyone with the card can read it.
+>
+> `ntp` takes its name from NTP, the Network Time Protocol, which computers have used to set their clocks over the internet since 1985; [ntp.org](https://www.ntp.org/) is its home. The default server, `pool.ntp.org`, is a worldwide pool of time servers run by volunteers.
 
 ## Setting the clock from the network
 
@@ -56,6 +55,25 @@ ntp
 ```
 
 The screen shows the PicoCalc joining your network and asking a time server for the time, then comes back to the shell. Type `date` to see the result.
+
+> **What `ntp` shows.** It's on the screen for only a second and a half, three when something went wrong, so here it is to read at leisure. The name, addresses and times will be yours:
+>
+> ```
+> ntp: setting the clock (Esc stops)
+> 
+> Reading /ntp/ntp.cfg
+> Joining YourNetwork
+>   Joined, as 192.168.1.23
+> Looking up pool.ntp.org
+> Asking 162.159.200.1
+>   Sat Dec 12 23:58:04 UTC 2026
+>   to within 12 ms
+> 
+> NTP set the clock, in 3412 ms.
+> Back to the shell.
+> ```
+>
+> When something goes wrong, the list stops where it went wrong, and the line after the blank one says why, in the words of the table at the end of this chapter: `the network refused the password, in 8125 ms.`, say.
 
 `ntp` does its work once each time the PicoCalc is switched on. After that, typing `ntp` again just says whether it worked, so it's safe to have in `/etc/profile`, where chapter 7 put it: the shell runs that file each time it starts, including each time it comes back from a program, and `ntp` doesn't go to the network every time. To make it try again, type `ntp -f`.
 
@@ -73,14 +91,14 @@ That's 14 December, 09:30, 2026. Use the 24-hour clock: 2:30 in the afternoon is
 
 ## Your time zone
 
-The PicoCalc keeps its clock in UTC, the world's standard time, and shows it in your time zone if you tell it which. That's the `TZ` line in `/etc/profile`, from chapter 7:
+The PicoCalc keeps its clock in UTC (Coordinated Universal Time), the world's standard time, and shows it in your time zone if you tell it which. That's the `TZ` line in `/etc/profile`, from chapter 7:
 
 ```
 export TZ=PST8PDT
 ```
 
 | Where | `TZ` |
-|---|---|
+| --- | --- |
 | US Pacific | `PST8PDT` |
 | US Mountain | `MST7MDT` |
 | US Central | `CST6CDT` |
@@ -110,7 +128,7 @@ date > /dev/null || ntp || echo set the clock: date mmddHHMM
 `ntp` says what went wrong. The usual messages:
 
 | `ntp` says | Means |
-|---|---|
+| --- | --- |
 | `no /ntp/ntp.cfg` | the file isn't there, or is somewhere else: check its name and folder |
 | `a mistake in /ntp/ntp.cfg` | `ntp -f` shows which line, and what's wrong with it |
 | `no Wi-Fi on this board` | the shell's W build on a Pico without Wi-Fi |
