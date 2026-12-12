@@ -15,7 +15,7 @@ The Pico runs your programs; the keyboard chip runs the machine around them. It'
 - **Switching off when asked.** A program can tell the chip to switch the PicoCalc off after a few seconds. That's how PicoPub turns itself off after ten minutes without a key, and how the shell's `poweroff` works.
 - **The headphones.** It turns the speakers off when headphones are plugged in.
 
-> **Why "BIOS"?** It's ClockworkPi's name for the keyboard chip's firmware, and the files are called `PicoCalc_BIOS_v1.7.bin` and so on. It has nothing to do with a PC's BIOS, and it doesn't start the Pico or load programs. The chip is an STM32F103R8 from STMicroelectronics; ClockworkPi's schematic of the v2.0 mainboard shows a CKS32F103, a compatible part, in its place. It talks to the Pico over I²C, at address `0x1F`, at 10 kHz. Appendix G shows how the two chips share the work.
+> **Why "BIOS"?** It's ClockworkPi's name for the keyboard chip's firmware, and the files are called `PicoCalc_BIOS_v1.7.bin` and so on. It has nothing to do with a PC's BIOS, and it doesn't start the Pico or load programs. The chip is an STM32F103R8 from STMicroelectronics; ClockworkPi's schematic of the v2.0 mainboard shows a CKS32F103, a compatible part, in its place: in chapter 1's photo of the board, it's the square chip marked CKS, to the right of the screen's connector. It talks to the Pico over I²C, at address `0x1F`, at 10 kHz. Appendix G shows how the two chips share the work.
 
 ## Which version you have
 
