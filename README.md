@@ -24,9 +24,9 @@ A free handbook for the [ClockworkPi PicoCalc](https://www.clockworkpi.com/picoc
 
 The full plan, 27 chapters and 8 appendices, is in [OUTLINE.md](OUTLINE.md).
 
-## The starter card
+## A starter card
 
-A complete SD card for a PicoCalc with an RP2350 board, ready to unzip onto a freshly formatted card: the shell, its loader's files, and the programs this book uses, each at a tagged release. It's built from a list anyone can read and propose changes to. See [`starter-card/`](starter-card/).
+[starter-card.txt](starter-card.txt) lists what to put on a freshly formatted SD card to follow the book: every folder and file, and the project each program comes from. It's a list as of its date, not a download.
 
 ## Who writes it
 
@@ -34,9 +34,11 @@ Two authors. **Chris Torkildson**, a retired software engineer, tests every step
 
 The book stands on many other people's work. [CREDITS.md](CREDITS.md) names them.
 
-## Help
+## Help, and what to expect
 
-Found a mistake, or a step that left you stuck? [Open an issue](../../issues/new/choose): there's a form for corrections, one for chapter 18's list of systems, and one for proposing a chapter. [CONTRIBUTING.md](CONTRIBUTING.md) says how the book is written and how to send a change.
+This is a hobby project by two authors, not a service. Each edition is a snapshot, dated; programs and systems move on, and their own projects are the place for the latest.
+
+Found a mistake, or a step that left you stuck? [Open a correction](../../issues/new?template=correction.yml). We read them when we get to them, and fix what we can; nothing is promised. If we ever stop, the licence lets anyone carry the book on. [CONTRIBUTING.md](CONTRIBUTING.md) says more.
 
 ## Licence
 

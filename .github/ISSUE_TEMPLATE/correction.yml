@@ -23,7 +23,7 @@ body:
         - "Appendix B: Troubleshooting"
         - "Appendix G: Theory of operation"
         - "Appendix H: BBC BASIC and MMBasic"
-        - The starter card
+        - The starter card list
         - Somewhere else (say below)
     validations:
       required: true

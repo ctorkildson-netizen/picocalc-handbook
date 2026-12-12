@@ -1,0 +1,84 @@
+THE PICOCALC UNOFFICIAL HANDBOOK: A STARTER CARD
+As of December 2026
+
+What to put on a freshly formatted SD card (FAT32, chapter 5) to
+follow this book on a PicoCalc with an RP2350 board: Pico 2 W,
+Pico Plus 2 W and the like. Nothing here is a download of its own.
+Each program comes from its own project: open the link, go to its
+Releases page, and take the newest release. If a project has moved
+on since this list was written, its own instructions win.
+
+Names in the card's top folder and in /pico2-apps/ must be 8.3:
+up to eight letters, a dot, up to three (chapter 5 says why).
+
+
+THE CARD
+--------
+
+/BOOT2350.UF2         the shell (renamed: see below)
+/BOOT2350.ORG         UF2 Loader's menu (renamed: see below)
+/pico2-apps/          programs; type a name at the shell to run one
+    ntp.uf2           sets the clock from the network
+    calcterm.uf2      terminal: serial, telnet, SSH
+    picopub.uf2       ebook reader
+    diamond.uf2       word processor
+    viewer.uf2        picture viewer
+    unzip.uf2         unpacks .zip files
+    zip.uf2           makes .zip files
+/BOOTSEL/             loader files to copy to the Pico in BOOTSEL
+                      (chapter 4); never run from the card
+/etc/profile          runs each time the shell starts (below)
+/ntp/ntp.cfg          your Wi-Fi, for setting the clock (below)
+/home/                your files
+
+
+WHERE EACH ONE COMES FROM
+-------------------------
+
+The shell, ntp and the loader files: Blair Leduc's picocalc-shell
+  https://github.com/BlairLeduc/picocalc-shell
+  shell-unix-w.uf2 -> rename to /BOOT2350.UF2
+  ntp.uf2          -> /pico2-apps/ntp.uf2
+  bootloader_rp2350_*.uf2 -> /BOOTSEL/
+
+UF2 Loader's menu: pelrun's uf2loader
+  https://github.com/pelrun/uf2loader
+  BOOT2350.UF2     -> rename to /BOOT2350.ORG
+
+calcterm   https://github.com/ctorkildson-netizen/calcterm
+PicoPub    https://github.com/ctorkildson-netizen/picopub
+Diamond    https://github.com/ctorkildson-netizen/diamond
+viewer     https://github.com/ctorkildson-netizen/picocalc-viewer
+unzip, zip https://github.com/ctorkildson-netizen/calczip
+
+The last five are ours, the book's authors'. Each goes in
+/pico2-apps/ under the name shown in THE CARD, above.
+
+
+/etc/profile
+------------
+
+Type this in with vi, or copy it from a computer:
+
+  # Your time zone. Take the # off one line, or write your own
+  # (the shell's guide lists more):
+  # export TZ=PST8PDT
+  # export TZ=EST5EDT
+  # export TZ=GMT0BST,M3.5.0/1,M10.5.0
+  # export TZ=CET-1CEST,M3.5.0,M10.5.0/3
+  ntp || echo set the clock: date mmddHHMM
+  cd /home
+
+
+/ntp/ntp.cfg
+------------
+
+Only ssid is needed. A password holding a # goes in double quotes.
+
+  ssid     = YourNetwork
+  password = "your password"
+
+
+Not made or endorsed by ClockworkPi. Each program keeps its own
+licence; see its project. This list: CC BY-SA 4.0.
+https://github.com/ctorkildson-netizen/picocalc-handbook

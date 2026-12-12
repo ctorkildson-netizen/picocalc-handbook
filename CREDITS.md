@@ -32,8 +32,6 @@ Everything on the PicoCalc stands on someone else's work, and so does this book.
 - Style follows the [Microsoft Writing Style Guide](https://learn.microsoft.com/en-us/style-guide/welcome/), except for British spelling.
 - Built with [pandoc](https://pandoc.org/).
 
-## Contributors
+## Corrections
 
-Everyone whose correction or chapter is in the book is listed here, with what they gave.
-
-*None yet. Yours could be the first.*
+Everyone whose correction is taken is thanked by name in the change that makes it.

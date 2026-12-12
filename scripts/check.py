@@ -9,7 +9,7 @@ root = Path(__file__).resolve().parent.parent
 problems = []
 
 link = re.compile(r"!?\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
-md_files = sorted(root.glob("*.md")) + sorted((root / "chapters").glob("*.md")) + sorted((root / "starter-card").glob("*.md"))
+md_files = sorted(root.glob("*.md")) + sorted((root / "chapters").glob("*.md"))
 
 for f in md_files:
     text = f.read_text(encoding="utf-8")

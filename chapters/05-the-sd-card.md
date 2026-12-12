@@ -138,7 +138,7 @@ Speed ratings hardly matter. The PicoCalc reads the card far more slowly than ev
 
 ## The starter card
 
-*To come.* The plan is a zip of a complete card, to unzip onto a freshly formatted one: the shell, the loader's files and the programs this book uses, each at its latest release. It will be built automatically from a list of the programs, so it's never more than a week out of date and nobody keeps it by hand. This section will show the whole of it as a tree, every folder and file and what it's for.
+The book's GitHub repository has a short list, [`starter-card.txt`](https://github.com/ctorkildson-netizen/picocalc-handbook/blob/main/starter-card.txt), of what to put on a freshly formatted card to follow this book: every folder and file, what each is for, and the project each program comes from. It's a list, not a download: you take each program from its own project's Releases page, so you always get the newest. The list is dated, and if a project has moved on since, its own instructions win.
 
 ## Going further
 

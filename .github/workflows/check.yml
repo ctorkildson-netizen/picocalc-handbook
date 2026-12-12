@@ -1,7 +1,6 @@
 name: Check
 
-# Every push and pull request: the book's links and pictures, a clean EPUB,
-# and the starter card's releases.
+# Every push and pull request: the book's links and pictures, and a clean EPUB.
 on:
   push:
     branches: [main]
@@ -34,14 +33,3 @@ jobs:
           name: picocalc-handbook-draft
           path: build/picocalc-handbook-draft.epub
 
-  starter-card:
-    runs-on: ubuntu-24.04
-    steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-python@v6
-        with:
-          python-version: "3.12"
-      - name: Check every release the card needs
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 starter-card/build.py --check

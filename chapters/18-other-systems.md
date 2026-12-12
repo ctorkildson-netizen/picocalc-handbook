@@ -12,9 +12,9 @@ This is the chapter where a book like this can most easily be unfair, so here ar
 - **Every entry has the same parts,** in alphabetical order: what it is, who makes it, which boards it runs on, how it gets along with the shell, where to get it, its licence, and when we checked.
 - **Who gets a section** is decided by a rule, not by taste: a release or a working build, a change in the last year, documentation, and users beyond its author. Everything else that drives the PicoCalc gets a line in the table at the end. Being in the table says nothing about quality: many of those are young, or one person's careful work.
 - **Nothing is called abandoned.** Each entry gives its last release or change, and you can draw your own conclusions.
-- **Each section was sent to its author** before this book went out, and their corrections are in it. Where an author didn't answer, the entry says *not yet checked by its author*.
+- **Every entry is a snapshot** of the date at the top of this chapter, taken from each project's own pages. Systems move faster than books: for anything newer, the project's own pages are the place to look.
 
-If we've got your system wrong, or left it out, tell us, on the forum or with the [chapter 18 form](https://github.com/ctorkildson-netizen/picocalc-handbook/issues/new?template=chapter-18.yml) in the book's GitHub repository, and it will be fixed.
+If we've got your system wrong, or left it out, tell us, on the forum or with a [correction](https://github.com/ctorkildson-netizen/picocalc-handbook/issues/new?template=correction.yml) in the book's GitHub repository, and it will be fixed.
 
 ## Trying another system
 
@@ -28,7 +28,7 @@ A small UNIX-like operating system by Alan Cox, for machines too small for Linux
 - **With the shell:** not yet tried. It needs its own disk image on the card (forum: pelrun).
 - **Get it:** the kit's card, or ClockworkPi's PicoCalc repository.
 - **Licence:** GPL-2.0 (FUZIX).
-- **Last release:** PicoCalc build 1.1 (Pico 2), 6 April 2025. *Not yet checked by its author.*
+- **Last release:** PicoCalc build 1.1 (Pico 2), 6 April 2025.
 
 ## Linux on a Luckfox Lyra
 
@@ -38,7 +38,7 @@ Not a Pico at all: the Luckfox Lyra is a small Linux board that fits the Pico's 
 - **With the shell:** doesn't apply; nothing in Parts 1 to 3 runs on it.
 - **Get it:** github.com/LucaWoro/lyracalc-os; github.com/Calculinux.
 - **Licence:** MIT (LyraCalc OS and Calculinux's drivers).
-- **Last release:** LyraCalc OS 0.7.0-beta, October 2026. Sound needs a small hardware change on the Lyra; its documentation says how. *Not yet checked by its authors.*
+- **Last release:** LyraCalc OS 0.7.0-beta, October 2026. Sound needs a small hardware change on the Lyra; its documentation says how.
 
 ## MicroPython
 
@@ -48,7 +48,7 @@ Python for microcontrollers, by Damien George and many others. Several PicoCalc 
 - **With the shell:** not yet tried. Its files live in the Pico's flash, so check before mixing it with the loader (chapter 4).
 - **Get it:** github.com/zenodante/PicoCalc-micropython-driver; github.com/LofiFren/PicoCalc.
 - **Licence:** MicroPython itself is MIT; LofiFren's is MIT; zenodante's repository doesn't state one.
-- **Last release:** zenodante 2025-05-02; LofiFren v3.1, October 2026. *Not yet checked by their authors.*
+- **Last release:** zenodante 2025-05-02; LofiFren v3.1, October 2026.
 
 ## .NET nanoFramework
 
@@ -58,7 +58,7 @@ C# on a microcontroller. You write programs in Visual Studio on a PC and send th
 - **With the shell:** not yet tried.
 - **Get it:** github.com/Sydney680928/PicoCalcNanoFramework, and nanoframework.net.
 - **Licence:** Apache 2.0 (the drivers).
-- **Last release:** v0.6.0, December 2026. *Not yet checked by its author.*
+- **Last release:** v0.6.0, December 2026.
 
 ## PicoMite (MMBasic)
 
@@ -68,7 +68,7 @@ The BASIC from chapter 3, by Geoff Graham (MMBasic) and Peter Mather (the Pico v
 - **With the shell:** use a build made for UF2 Loader, since PicoMite keeps programs in flash too (chapter 4).
 - **Get it:** the kit's card; Geoff Graham's site; PicoCalc builds on github.com/madcock/PicoMiteAllVersions.
 - **Licence:** MMBasic's own; the PicoCalc repository doesn't state one. See Geoff Graham's site.
-- **Last release:** 8.00.00b6, December 2026 (checked in chapter 3). *Not yet checked by its authors.*
+- **Last release:** 8.00.00b6, December 2026 (checked in chapter 3).
 
 ## Picoware
 
@@ -78,7 +78,7 @@ A whole firmware by jblanked, for the PicoCalc and a dozen other handhelds: a de
 - **With the shell:** not yet tried; it brings its own loader.
 - **Get it:** github.com/jblanked/Picoware.
 - **Licence:** GPL-3.0.
-- **Last release:** v2.6.0, 2026. *Not yet checked by its author.*
+- **Last release:** v2.6.0, 2026.
 
 ## Retros Deck
 
@@ -88,7 +88,7 @@ A bare-metal operating system and "retro workstation" for the PicoCalc, by pbeff
 - **With the shell:** not yet tried.
 - **Get it:** revisionpc.com, with a Getting Started guide and a starter pack for the card.
 - **Licence:** the core is free to use but closed source; the programs, scripts and examples that come with it are MIT-licensed.
-- **Last release:** v0.9-beta, 29 November 2026. *Not yet checked by its author.*
+- **Last release:** v0.9-beta, 29 November 2026.
 
 ## RPPicoOS
 
@@ -98,7 +98,7 @@ A bare-metal operating system and "retro workstation" for the PicoCalc, by pbeff
 - **With the shell:** not yet tried.
 - **Get it:** github.com/VintaBytes/RPPicoOS.
 - **Licence:** not stated in the repository.
-- **Last release:** November 2026. *Not yet checked by its author.*
+- **Last release:** November 2026.
 
 ## uLisp
 
@@ -108,7 +108,7 @@ Lisp for microcontrollers, by David Johnson-Davies of Technoblogy. The PicoCalc 
 - **With the shell:** not yet tried.
 - **Get it:** the kit's card; github.com/technoblogy/ulisp-picocalc; ulisp.com.
 - **Licence:** uLisp is MIT; the PicoCalc repository doesn't state one.
-- **Last release:** 4.8f on the kit's card; October 2025 on GitHub. *Not yet checked by its author.*
+- **Last release:** 4.8f on the kit's card; October 2025 on GitHub.
 
 ## zeptoforth
 
@@ -118,7 +118,7 @@ A Forth for the Pico family, by Travis Bemann, with its own editor (zeptoed), mu
 - **With the shell:** not yet tried.
 - **Get it:** github.com/tabemann/zeptoforth (see USING\_THE\_PICOCALC.md).
 - **Licence:** zeptoforth's own (see its LICENSE file).
-- **Last release:** 1.17.2.1, 16 November 2026. *Not yet checked by its author.*
+- **Last release:** 1.17.2.1, 16 November 2026.
 
 ## A line each
 

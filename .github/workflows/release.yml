@@ -34,5 +34,5 @@ jobs:
           gh release create "$GITHUB_REF_NAME" \
             "build/picocalc-handbook-$GITHUB_REF_NAME.epub" \
             --title "The PicoCalc Unofficial Handbook $GITHUB_REF_NAME" \
-            --notes "The whole book as an EPUB. What changed is in CHANGELOG.md." \
+            --generate-notes \
             --verify-tag
