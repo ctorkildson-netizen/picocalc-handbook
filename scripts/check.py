@@ -1,0 +1,39 @@
+#!/usr/bin/env python3
+"""Checks the book before it's built: every picture and link inside the repo exists,
+no export leftovers, every chapter has one title and a Summary."""
+import re
+import sys
+from pathlib import Path
+
+root = Path(__file__).resolve().parent.parent
+problems = []
+
+link = re.compile(r"!?\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
+md_files = sorted(root.glob("*.md")) + sorted((root / "chapters").glob("*.md")) + sorted((root / "starter-card").glob("*.md"))
+
+for f in md_files:
+    text = f.read_text(encoding="utf-8")
+    rel = f.relative_to(root)
+    for m in link.finditer(text):
+        target = m.group(1)
+        if re.match(r"^[a-z]+:", target) or target.startswith("#"):
+            continue
+        path = target.split("#")[0].split("?")[0]
+        if not path or path.startswith("../../"):  # GitHub pages: issues, releases
+            continue
+        if not (f.parent / path).resolve().exists():
+            problems.append(f"{rel}: link to missing {target}")
+    for bad in ("&#", "[image:", "<?claude"):
+        if bad in text:
+            problems.append(f"{rel}: export leftover {bad!r}")
+    if f.parent.name == "chapters":
+        titles = [l for l in text.splitlines() if l.startswith("# ")]
+        if len(titles) != 1:
+            problems.append(f"{rel}: {len(titles)} top-level titles, want 1")
+        if not f.name.startswith(("00-", "appendix-")) and "**Summary.**" not in text:
+            problems.append(f"{rel}: no **Summary.** paragraph")
+
+for p in problems:
+    print(p)
+print(f"{len(md_files)} files checked, {len(problems)} problems")
+sys.exit(1 if problems else 0)

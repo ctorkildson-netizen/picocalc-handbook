@@ -1,0 +1,19 @@
+---
+title:
+  - type: main
+    text: The PicoCalc Unofficial Handbook
+  - type: subtitle
+    text: From a box of parts to programs of your own
+creator:
+  - role: author
+    text: Chris Torkildson
+  - role: author
+    text: Claude
+lang: en-GB
+rights: © 2026 Chris Torkildson. Licensed CC BY-SA 4.0.
+publisher: The PicoCalc Unofficial Handbook project
+description: >
+  A free handbook for the ClockworkPi PicoCalc. Not made or endorsed by ClockworkPi.
+cover-image: images/cover.jpg
+css: scripts/epub.css
+---

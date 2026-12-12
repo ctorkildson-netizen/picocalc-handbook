@@ -1,0 +1,47 @@
+name: Check
+
+# Every push and pull request: the book's links and pictures, a clean EPUB,
+# and the starter card's releases.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  book:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check links, pictures and chapter shape
+        run: python3 scripts/check.py
+      - name: Install pandoc and EPUBCheck (Java is on the runner)
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q pandoc
+          pip install --quiet epubcheck==5.4.0
+      - name: Build the EPUB
+        run: scripts/build-epub.sh draft
+      - name: Validate the EPUB
+        run: epubcheck build/picocalc-handbook-draft.epub
+      - uses: actions/upload-artifact@v4
+        with:
+          name: picocalc-handbook-draft
+          path: build/picocalc-handbook-draft.epub
+
+  starter-card:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check every release the card needs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 starter-card/build.py --check

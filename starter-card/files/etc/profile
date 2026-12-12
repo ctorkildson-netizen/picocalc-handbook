@@ -1,0 +1,14 @@
+# /etc/profile: runs each time the shell starts.
+# Chapter 7 explains what can go here; chapter 10 explains the clock.
+
+# Your time zone, as a POSIX string. Take the # off one line, or write your own:
+# export TZ=PST8PDT
+# export TZ=EST5EDT
+# export TZ=GMT0BST,M3.5.0/1,M10.5.0
+# export TZ=CET-1CEST,M3.5.0,M10.5.0/3
+# export TZ=AEST-10AEDT,M10.1.0,M4.1.0/3
+
+# Set the clock from the network (once /ntp/ntp.cfg has your Wi-Fi in it).
+ntp || echo set the clock: date mmddHHMM
+
+cd /home

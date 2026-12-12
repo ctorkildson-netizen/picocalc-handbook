@@ -1,0 +1,123 @@
+# The starter card: everything on it, and where it comes from.
+# The rules are in README.md. build.py reads this file; chapter 5's card tree comes from it.
+#
+# Each [[program]]:
+#   name     what the reader calls it
+#   repo     GitHub owner/name
+#   tag      an exact release tag (pinned), or "latest" (the newest release that isn't a pre-release)
+#   tier     "core" (pinned, moved by hand after testing on a PicoCalc) or "app"
+#   status   "in" (on the card), or "waiting" (listed, but left off until it has a release)
+#   licence  SPDX id, as the project states it
+#   [[program.file]]  asset = the release's file name; to = where it goes on the card.
+#            Files the loader reads (the root, pico2-apps/) need 8.3 names; files in BOOTSEL/ are
+#            copied from a computer, so they keep the names chapter 4 uses.
+
+# ---- Core: the shell and the loader --------------------------------------------
+
+[[program]]
+name = "The shell"
+repo = "BlairLeduc/picocalc-shell"
+tag = "v1.3"
+tier = "core"
+status = "in"
+licence = "GPL-3.0-only"
+  [[program.file]]
+  asset = "shell-unix-w.uf2"
+  to = "BOOT2350.UF2"
+  [[program.file]]
+  asset = "ntp.uf2"
+  to = "pico2-apps/ntp.uf2"
+  [[program.file]]
+  asset = "bootloader_rp2350_4mb.uf2"
+  to = "BOOTSEL/bootloader_rp2350_4mb.uf2"
+  [[program.file]]
+  asset = "bootloader_rp2350_8mb.uf2"
+  to = "BOOTSEL/bootloader_rp2350_8mb.uf2"
+  [[program.file]]
+  asset = "bootloader_rp2350_16mb.uf2"
+  to = "BOOTSEL/bootloader_rp2350_16mb.uf2"
+
+[[program]]
+name = "UF2 Loader's menu"
+repo = "pelrun/uf2loader"
+tag = "v2.4.1"
+tier = "core"
+status = "in"
+licence = "GPL-3.0"
+  [[program.file]]
+  asset = "BOOT2350.UF2"   # the RP2350 menu; the release may spell it BOOT2350.uf2
+  to = "BOOT2350.ORG"
+
+[[program]]
+name = "toshell"
+repo = "ctorkildson-netizen/picocalc-extras"
+tag = "latest"
+tier = "core"
+status = "waiting"   # picocalc-extras releases carry no built toshell.uf2 yet
+licence = "MIT"
+  [[program.file]]
+  asset = "toshell.uf2"
+  to = "BOOTSEL/toshell.uf2"
+
+# ---- Our programs ---------------------------------------------------------------
+
+[[program]]
+name = "calcterm"
+repo = "ctorkildson-netizen/calcterm"
+tag = "latest"
+prerelease = true
+tier = "app"
+status = "in"
+licence = "MIT"
+  [[program.file]]
+  asset = "calcterm.uf2"
+  to = "pico2-apps/calcterm.uf2"
+
+[[program]]
+name = "PicoPub"
+repo = "ctorkildson-netizen/picopub"
+tag = "latest"
+tier = "app"
+status = "in"
+licence = "MIT"
+  [[program.file]]
+  asset = "picopub.uf2"
+  to = "pico2-apps/picopub.uf2"
+
+[[program]]
+name = "Diamond"
+repo = "ctorkildson-netizen/diamond"
+tag = "latest"
+prerelease = true
+tier = "app"
+status = "in"
+licence = "MIT"
+  [[program.file]]
+  asset = "diamond.uf2"
+  to = "pico2-apps/diamond.uf2"
+
+[[program]]
+name = "viewer"
+repo = "ctorkildson-netizen/picocalc-viewer"
+tag = "latest"
+prerelease = true
+tier = "app"
+status = "in"
+licence = "MIT"
+  [[program.file]]
+  asset = "viewer.uf2"
+  to = "pico2-apps/viewer.uf2"
+
+[[program]]
+name = "unzip and zip"
+repo = "ctorkildson-netizen/calczip"
+tag = "latest"
+tier = "app"
+status = "waiting"   # calczip 1.0 is due
+licence = "MIT"
+  [[program.file]]
+  asset = "unzip.uf2"
+  to = "pico2-apps/unzip.uf2"
+  [[program.file]]
+  asset = "zip.uf2"
+  to = "pico2-apps/zip.uf2"

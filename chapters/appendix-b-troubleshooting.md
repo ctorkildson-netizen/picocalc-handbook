@@ -1,0 +1,237 @@
+# Appendix B: Troubleshooting
+
+*Draft, 4 December 2026. Each entry starts from what you see, says what's going on, then what to do. If your problem isn't here, the forum is the next stop, and the answer belongs here afterwards.*
+
+## Starting out
+
+Power, the Pico, the PC and the card: the problems people meet in their first hour.
+
+### Nothing happens when I switch it on
+
+**What's going on.** The PicoCalc's power button is a press-and-hold: ClockworkPi's booklet says to hold it for about a second. After that, the small green light by the screen comes on. That light belongs to the PicoCalc's own keyboard chip, not to the Pico, so it tells you the PicoCalc has power. It doesn't tell you the Pico is running anything.
+
+**What to do.**
+
+- Charge the batteries, or plug a USB-C lead into the PicoCalc's top edge (the upper of the two ports).
+- If the green light is on but the screen stays dark, check the Pico itself first: if the RP2350 drive appears when you hold BOOTSEL and plug the Pico into a PC (below), the Pico is fine and the fault is elsewhere. Then open the back and check the screen's ribbon cable. It must be pushed squarely into the connector marked SCREEN, with the latch pressed down along its whole length. The booklet marks this step CHECK!, and it's the commonest reason for a dark screen after a build.
+- Check that the Pico is seated fully, with its USB end towards the top edge, where the arrow on the board points. Don't press on the Pico while the board is still in the case: the pressure goes straight through to the screen and can crack it. Lift the mainboard out and squeeze the Pico into its socket from both sides.
+
+### I fitted a new Pico and nothing happens
+
+**What's going on.** A new Pico has nothing in its flash, so there's nothing for it to run. The SD card alone isn't enough: the loader that reads the shell from the card lives in the Pico's flash, and a new board doesn't have it yet.
+
+**What to do.** Install the loader in BOOTSEL, exactly as in chapter 4, step 2. If the RP2350 drive appears on your PC when you hold BOOTSEL (or BOOT) and plug the Pico in, the board itself is fine.
+
+### My PC doesn't see the Pico
+
+**What's going on.** The PicoCalc has two USB ports on its top edge, one above the other, and they do different jobs:
+
+- **The upper one (USB-C)** is the PicoCalc's own. It charges the batteries, and it's a serial port: on Windows it shows up as "USB-SERIAL CH340" with a COM number. It never shows a drive.
+- **The lower one** is the Pico's own port: micro-USB on the Pico H and the Pico 2 W, USB-C on the Pimoroni Pico Plus 2 W. This is the one for BOOTSEL and for the shell's `usbdisk`.
+
+**What to do.**
+
+- Use the lower port.
+- Try another cable. Many USB leads, especially ones that came with chargers, carry power but no data, and a PC can't see anything through them. Micro-USB leads seem to fail most often, perhaps because they come with the cheapest gadgets, so keep one you know works.
+- For BOOTSEL, hold the button down *before* plugging the lead in, and keep holding it until the drive appears.
+
+### Reaching BOOTSEL with the case closed
+
+**What's going on.** The Pico's BOOTSEL button sits under the middle slot of the top row of the vent on the back shell (the vent is eight rows of five slots), towards the left-hand end of that slot as you face the back. The slot is about 1 cm wide, so aim left of centre. The shell has a tiny raised word "reset" just above that slot, too small to show in most photos, which is the easiest way to find it.
+
+**What to do.** Press it through the vent with something thin that isn't metal: a toothpick, a wooden coffee stirrer, the plastic end of a cable tie, or a pencil with the lead retracted. When you're on it, you'll feel a slight springy resistance give way to a firm stop. That's the button pressed. Avoid metal; the slots are over live parts.
+
+### The shell doesn't start
+
+**What's going on.** The loader reads the shell from the card as `/BOOT2350.UF2`. It can't read the card if the card is formatted exFAT, which is how cards of 64 GB and up arrive, and it won't find the file under any other name.
+
+**What to do.**
+
+- Reformat the card as FAT32 (chapter 5 says how, including for cards above 32 GB).
+- Check the file is in the card's top folder and named exactly `BOOT2350.UF2`. On Windows, turn on file-name extensions first (chapter 4), or a file called `BOOT2350.UF2.uf2` will look right and fail.
+- Try another card. Fake cards are common (chapter 5).
+
+### The screen is barely lit and no drive appears for BOOTSEL
+
+**What's going on.** The Pico isn't pushed fully into its socket, so some of its pins don't connect.
+
+**What to do.** Switch off, open the back, and press the Pico firmly and evenly into the socket along its whole length. If it has to come out, rock it gently from end to end rather than levering one side.
+
+*New, 7 Dec 2026, from the forum notes (rikiwarren, May 2025).*
+
+### The keyboard firmware won't update
+
+**What's going on.** Updating the keyboard chip's firmware with STM32CubeProgrammer fails in one of three ways, each with a known cause:
+
+- **No COM port, or "No DFU detected":** the PicoCalc wasn't switched on before the program started.
+- **"Operation exceeds memory limits":** the firmware file is damaged. A good one is 0x10000 bytes (64 KB).
+- **The update fails part-way:** the browser saved the `.bin` file as text instead of as a binary file.
+
+**What to do.**
+
+1. Download the firmware file again, as a binary file.
+2. Open the back and set DIP switch 1 to on.
+3. Connect USB-C to the computer, then switch the PicoCalc on.
+4. Only now start STM32CubeProgrammer. Choose UART, Connect, open the `.bin` file, then Download.
+5. Set the switch back to off afterwards.
+
+On Linux the port may need `sudo chmod 666 /dev/ttyUSB0` first; `stm32flash` is a lighter program that does the same job. On the v2.0 mainboard the switch block is labelled SW701: two small switches just below the SD card slot, with ON marked beside them. Some guides call it SW107 or SW1.
+
+*New, 7 Dec 2026, from the forum notes (Blixten, Zxmanman, guu, R37R0, bamboo, ernst). Switch label checked on Chris's v2.0 board.*
+
+## Power and batteries
+
+The batteries, the charging light and the power button.
+
+### It won't switch off, or switches itself on
+
+**What's going on.** Almost always after the batteries were once put in the wrong way round. That destroys the power chip (an AXP2101). A replacement chip from a parts supplier comes with different settings from ClockworkPi's, so it switches on as soon as it has power and the button can't switch it off.
+
+**What to do.** Look at the drawing in the battery bay before every change of batteries. If it has already happened, the replacement chip needs keyboard firmware that sets it up as ClockworkPi's was: JackCarterSmith's firmware with cathiele's settings fixed it for one owner. Or ask ClockworkPi about a new mainboard.
+
+*New, 7 Dec 2026, from the forum notes (cathiele, Dawid\_Rychter, pelrun, Feb–May 2026).*
+
+### The charging light blinks orange and never turns green
+
+**What's going on.** Normally the light is orange for a while and then goes out, or turns green. Endless blinking has gone with cells charged above their 4.2-volt limit, which points to fake or faulty batteries.
+
+**What to do.** Charge through the PicoCalc's own USB-C socket, not the Pico's. Measure each cell with a meter: over 4.2 volts, stop using them. Replace them with cells from a known brand (Samsung, Panasonic) bought from a reputable seller. A cell that is swollen or hot goes out at once.
+
+*New, 7 Dec 2026, from the forum notes (Mando\_Rick, Drogon, tabemann, pkr, June 2026). No confirmed cause.*
+
+### The batteries run down while it's switched off
+
+**What's going on.** Switched off, the PicoCalc draws about 25 microamps, which would take years to empty a pair of cells. What looks like drain is usually the battery gauge still learning the cells, over their first few charges. A PicoCalc left on in a bag is another matter: most programs never switch it off, and it's flat in about a day.
+
+**What to do.** Give new cells a few full charges before trusting the percentage. Check it's really off: Alt+B blinks the light if it's on. PicoPub switches itself off after ten minutes untouched.
+
+*New, 7 Dec 2026, from the forum notes (pelrun, Sept 2025).*
+
+### The power button has come loose
+
+**What's going on.** The button's front pads only hold it in place; its electrical joints are behind. Pressing hard can lift it off the board.
+
+**What to do.** Reflow its joints with flux, then brace it with a dab of hot glue. Doing the glue before it comes loose is a reasonable precaution.
+
+*New, 7 Dec 2026, from the forum notes (Oct 2025; doug.huffman).*
+
+## Screen and case
+
+### Bright bands on near-white backgrounds
+
+**What's going on.** Very light backgrounds (above about 240 out of 255 in each colour) show bright horizontal bands on the screen, though not in screenshots. Several owners see it. The likeliest cause is the screen's start-up voltage settings, which programs copy from other screens.
+
+**What to do.** Nothing yet, beyond using a slightly darker background: PicoPub's light page is 245, 244, 238.
+
+*New, 7 Dec 2026, from the forum notes (maple, Nov 2025). To check: whether PicoPub's light page bands on Chris's screen.*
+
+### Bright edges that fade after a while
+
+**What's going on.** A brighter frame round the screen, worst just after switching on, fading over about 15 minutes. pelrun thinks it's a fault in that screen.
+
+**What to do.** Check that the screen's ribbon is fully and squarely in its connector. Loosening the screws slightly helped one owner. Otherwise ask ClockworkPi for a replacement screen.
+
+*New, 7 Dec 2026, from the forum notes (SalmonSoup15, pelrun, picocalc\_fanatic, Sept 2026). No confirmed cause.*
+
+### A ghost of the last screen after switching off
+
+**What's going on.** Charge trapped in the screen when the power is cut with a picture showing. It isn't burn-in, and it fades.
+
+**What to do.** Clear the screen before switching off. PicoPub does this when it switches itself off.
+
+*New, 7 Dec 2026, from the forum notes (pelrun, Drogon, Sept 2026).*
+
+### The case creaks
+
+**What's going on.** The mainboard flexes in the middle of its bottom edge, where nothing supports it.
+
+**What to do.** A strip of thin anti-squeak fabric tape (the kind sold for car trim) along the board's bottom edge fixed it for one owner. Don't overtighten the screws to stop it.
+
+*New, 7 Dec 2026, from the forum notes (the\_fettler, May 2025).*
+
+### A screw thread has broken in a 3D-printed back
+
+**What's going on.** The screw insert was forced into a printed part made slightly too small.
+
+**What to do.** Glue the insert back and reinforce it, or ask the back's maker for a replacement.
+
+*New, 7 Dec 2026, from the forum notes (Dec 2025).*
+
+## Programs
+
+Once the shell is running: programs that hang, crash, can't get online or can't save.
+
+### A program has no way out
+
+**What's going on.** Some programs were never written for the shell and don't know how to return to it, and a program that has crashed may not respond to anything.
+
+**What to do.** Copy `toshell.uf2` onto the RP2350 drive in BOOTSEL, as you would the loader. It takes the stuck program's place and hands straight back to the shell. Nothing is broken and nothing on the card is lost. (`toshell` is in picocalc-extras.) It doesn't replace the loader: once the loader is installed, anything copied in BOOTSEL goes into the program slot, so you won't need to install the loader again.
+
+### A program goes to a black screen and stays there
+
+**What's going on.** Very often, the program has run out of stack: it called itself too deeply, or kept a big array on the stack, and wrote over memory it was using for something else. The stack is the area of memory where each function keeps its local variables while it runs. It grows with every call that hasn't finished yet and shrinks as calls return; on the PicoCalc it has 4 KB, and by default nothing stops it growing past that into memory used for other things. A function that calls itself (recursion) and doesn't stop soon enough is the classic way to use it up. The PicoCalc gives no message; it just stops.
+
+**What to do.** Get back to the shell (above). If it's your own program, build it with the stack guard turned on (picocalc-extras' `stackguard` example shows how), and the next time it overflows it says **STACK OVERFLOW** instead.
+
+### It stalls joining Wi-Fi
+
+**What's going on.** Programs that use Wi-Fi read the network from `/ntp/ntp.cfg`, the file the shell's `ntp` command uses (it sets the clock from a time server on the internet, using NTP, the Network Time Protocol).
+
+**What to do.**
+
+- Check `ssid`, `password` and `country` in `/ntp/ntp.cfg`. The name and password must match exactly, including capitals.
+- The Pico 2 W's radio works only on 2.4 GHz networks. If your router gives its 5 GHz network a separate name, use the 2.4 GHz one.
+- WPA2 passwords are at least 8 characters; a shorter one won't work.
+- Quit Wi-Fi programs with their own quit key rather than by switching off. Switching off part-way through can leave your router or access point holding on to the old connection for a while, so the next program has to wait before it can join.
+
+### A game won't save
+
+**What's going on.** Some programs save into a folder of their own on the card and don't make it if it isn't there, so saving fails. Blair Leduc's Rogue used to do this with `/Rogue`: "Save file?" went straight to "File name:".
+
+**What to do.** Make the folder in the shell (`mkdir /Rogue`) and save again. Blair's release doesn't do this yet; once he accepts a change that's waiting for him, Rogue makes its folder itself.
+
+## BASIC
+
+PicoMite's MMBasic, where most newcomers write their first program.
+
+### MMBasic says "Error: No matching LOOP" at the prompt
+
+**What's going on.** At the MMBasic prompt, each line runs as soon as you press Enter, so a `Do` on its own line has no `Loop` to pair with yet.
+
+**What to do.** Type `EDIT`, write the program there, and press F2 to save and run it. To leave PicoMite and get back to the shell, restart the PicoCalc and choose the shell from the loader.
+
+*Checked: the error message is "Error: No matching LOOP", and F2 saves and runs, in MMBasic 8.00.00b6.*
+
+### MMBasic says "Syntax error" and doesn't say where
+
+**What's going on.** MMBasic reports a syntax error for the whole line, with no marker showing where in the line it found the problem.
+
+**What to do.** Check these first, in this order:
+
+- **Brackets.** MMBasic uses only round brackets, `(` and `)`. On the PicoCalc's small font a curly `{` looks almost the same, and its key is right next to the round one.
+- **Quotes.** Every `"` needs a partner. And watch for a stray apostrophe ('): in MMBasic it starts a comment, so everything after it on the line is ignored.
+- **Commas.** A missing or extra comma in a list of arguments, such as `Circle`'s.
+
+If the line still won't run, split it in two at a colon and see which half the error follows.
+
+### The screen flickers every time the program redraws
+
+**What's going on.** `CLS` blanks the whole screen, and the screen is slow enough (tens of milliseconds for all of it) that you see the blank before the new picture arrives.
+
+**What to do.** Don't clear and redraw everything. Draw over the old picture, or redraw only the parts that changed. On a Pico 2 there's memory enough to draw into a frame buffer first and copy it to the screen in one go.
+
+*New, 7 Dec 2026, from the forum notes (UtahPilot, DigitalDreams, maple, picouser, Apr 2026).*
+
+## Your own wiring
+
+Only for things you've connected to the side header yourself. If you haven't wired anything, you can skip this section.
+
+### An input reads high when nothing is connected (early Pico 2 boards)
+
+**What's going on.** The first RP2350 chips (stepping A2, marked RP2350A0A2 on the chip) have a fault Raspberry Pi lists as erratum E9: an input pin with its internal pull-down turned on can stay high once something has driven it high and let go. It's fixed in later chips.
+
+**What to do.** Use an external pull-down resistor (around 8.2 kΩ or less) on that pin, or a pull-up and inverted logic. This matters only for your own wiring on the side header; the PicoCalc's own circuits aren't affected.
+
+*To check: the wording and resistor value against Raspberry Pi's RP2350 datasheet, section on errata.*
+
+Checked on: 4 December 2026, Pico 2 W and Pimoroni Pico Plus 2 W, picocalc-shell 1.3.

@@ -1,0 +1,38 @@
+name: Release the book
+
+# Push a tag such as v0.1 and the EPUB is built and attached to a new release.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  epub:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check links, pictures and chapter shape
+        run: python3 scripts/check.py
+      - name: Install pandoc and EPUBCheck (Java is on the runner)
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q pandoc
+          pip install --quiet epubcheck==5.4.0
+      - name: Build and validate the EPUB
+        run: |
+          scripts/build-epub.sh "$GITHUB_REF_NAME"
+          epubcheck "build/picocalc-handbook-$GITHUB_REF_NAME.epub"
+      - name: Make the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" \
+            "build/picocalc-handbook-$GITHUB_REF_NAME.epub" \
+            --title "The PicoCalc Unofficial Handbook $GITHUB_REF_NAME" \
+            --notes "The whole book as an EPUB. What changed is in CHANGELOG.md." \
+            --verify-tag
