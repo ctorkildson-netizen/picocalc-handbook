@@ -18,7 +18,7 @@ This is the **prompt**. Type a command after it and press **Enter**. Here's the 
 man
 ```
 
-`man`, short for *manual*, lists every command. `man cp` explains one.
+`man`, short for *manual*, lists every command. `man cp` explains the copy command.
 
 ## Typing at the prompt
 
@@ -33,12 +33,12 @@ The PicoCalc's keyboard is small, so the shell does a lot of typing for you.
 
 ## Finding your way round
 
-Chapter 5 met these three: `ls` lists the files in a folder, `cd` moves to another folder, and `df` shows how full the card is. Two more:
+You met these three commands in chapter 5: `ls` lists the files in a folder, `cd` moves to another folder, and `df` shows how full the card is. Two more:
 
 - `pwd` prints the folder you're in, for when the prompt is too long to read.
 - `cd ..` goes up one folder; `cd -` goes back to the one you were in before; `cd` on its own goes home, to `/home`.
 
-UNIX calls a folder a **directory**, and the shell's messages do too. They're the same thing.
+UNIX and Linux call a folder a **directory**, and the shell's messages do too. They're the same thing.
 
 ## Working with files
 
@@ -46,7 +46,7 @@ UNIX calls a folder a **directory**, and the shell's messages do too. They're th
 |---|---|
 | `cat notes.txt` | shows a file, a long file keeps scrolling |
 | `more notes.txt` | shows a long file a screen at a time: **Space** for the next screen, **q** to stop |
-| `cp notes.txt old.txt` | copies a file |
+| `cp notes.txt old.txt` | copies a file. In this case notes.txt to old.txt |
 | `mv old.txt older.txt` | renames a file, or moves it: `mv older.txt /home/archive` |
 | `rm older.txt` | removes a file. **There's no undo and no wastebasket** |
 | `mkdir archive` | makes a folder |
@@ -57,6 +57,8 @@ UNIX calls a folder a **directory**, and the shell's messages do too. They're th
 Names on the card don't care about capitals: `cat NOTES.TXT` shows `notes.txt`. A `*` stands for any letters, and a `?` for one, so `ls *.txt` lists every text file and `rm *.bak` removes every backup. Be sure of a `*` before you use it with `rm`: type `ls` with the same pattern first, and look.
 
 > **Folders and everything in them.** `cp -r` copies a folder with everything inside it, and `rm -r` removes one. `ls -l` shows sizes and dates, and `ls -a` shows the hidden names too. `head` and `tail` show the first and last ten lines of a file, `wc` counts its lines and words, and `sort` sorts them.
+
+> **The classic mistake.** `rm -r *` removes everything in the folder you're in, and everything inside the folders in it, without asking. Typed in the wrong folder, or at `/`, it empties the card. Before any `rm -r`, type `pwd` to see where you are.
 
 ## Running programs
 
@@ -80,7 +82,7 @@ Some programs take a file to open, given after the name, as on a PC:
 pico-oric -t game.tap
 ```
 
-That starts Blair's Oric emulator with the tape `game.tap` from the folder you're in. Each program's own notes say what it takes. A program that takes nothing says so (`pico-atom: takes no arguments`) instead of starting.
+That starts Blair's Oric emulator with the tape `game.tap` from the folder you're in. The `-t` stands for *tape*: the Oric loaded its programs from cassette, so the emulator treats `game.tap` as the tape in its recorder. By the same habit, `-d` names a disc. Each program's own notes say what it takes. A program that takes nothing says so (`pico-atom: takes no arguments`) instead of starting.
 
 > **What happens when you run a program.** The Pico has room for one program at a time in its flash memory. The shell checks that the file is really for an RP2350 and that it fits, writes it into flash, and restarts the Pico into it. If the power goes out halfway, the PicoCalc comes back to the shell next time. A program can't be given `>` or `|` (next box); those are for commands. And a program that keeps its own files in flash, as PicoMite and MicroPython can, loses them when another program is run: keep your files on the card.
 
@@ -100,7 +102,7 @@ That starts Blair's Oric emulator with the tape `game.tap` from the folder you'r
 | `usbdisk` | lets a computer use the card as a USB drive (chapter 9) |
 | `bootsel` | puts the Pico into BOOTSEL, for installing firmware (chapter 4) |
 
-The clock forgets the time when the PicoCalc is switched off, so the next section has the shell set it for you.
+The clock forgets the time when the PicoCalc is switched off (unless you've fitted a clock chip, the DS3231 mod in chapter 27), so the next section has the shell set it for you.
 
 ## Your settings: /etc/profile
 
@@ -130,7 +132,7 @@ The shell's editor, `vi`, is all you need to make the file. It's an old UNIX edi
    vi /etc/profile
    ```
 
-3. Press **i**. vi is now ready for typing (the bottom line says so).
+3. Press **i**. vi is now ready for typing (the bottom line says so). This command puts vi in insert mode.
 4. Type the lines above, pressing **Enter** at the end of each.
 5. Press **Esc** to stop typing.
 6. Type `:wq` and press **Enter** to save the file and leave vi.
@@ -175,6 +177,4 @@ The shell comes in two flavours, chosen when you install it (chapter 4). Everyth
 - Chapter 14: vi and EDIT properly.
 - Blair Leduc's user guides for the shell, one for each flavour, list every command: in the `docs` folder of [github.com/BlairLeduc/picocalc-shell](https://github.com/BlairLeduc/picocalc-shell).
 
-*From the shell's user guides for version 1.3 (November 2026). The examples haven't yet been typed in on a PicoCalc for this chapter.*
-
-*To check: the `/etc/profile` steps with vi, start to finish, on a PicoCalc.*
+*From the shell's user guides for version 1.3 (November 2026). The `/etc/profile` steps were typed in on a PicoCalc by Chris, 12 December 2026.*
