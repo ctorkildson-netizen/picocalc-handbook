@@ -24,11 +24,11 @@ Every system here is a single file you put on the Pico, usually a `.uf2`. Most c
 
 A small UNIX-like operating system by Alan Cox, for machines too small for Linux. ClockworkPi's PicoCalc build is on the kit's card, with the disk image it runs from.
 
-- **Boards:** Pico (the kit's card); a Pico 2 build is on ClockworkPi's GitHub.
+- **Boards:** Pico (the kit's card); a Pico 2 build, from Wez Furlong's FUZIX fork, is on ClockworkPi's GitHub.
 - **With the shell:** not yet tried. It needs its own disk image on the card (forum: pelrun).
 - **Get it:** the kit's card, or ClockworkPi's PicoCalc repository.
 - **Licence:** GPL-2.0 (FUZIX).
-- **Last release:** PicoCalc build 1.1 (Pico 2), 2026. *Not yet checked by its author.*
+- **Last release:** PicoCalc build 1.1 (Pico 2), 6 April 2025. *Not yet checked by its author.*
 
 ## Linux on a Luckfox Lyra
 
@@ -118,7 +118,7 @@ A Forth for the Pico family, by Travis Bemann, with its own editor (zeptoed), mu
 - **With the shell:** not yet tried.
 - **Get it:** github.com/tabemann/zeptoforth (see USING\_THE\_PICOCALC.md).
 - **Licence:** zeptoforth's own (see its LICENSE file).
-- **Last release:** 1.17.2.2, December 2026. *Not yet checked by its author.*
+- **Last release:** 1.17.2.1, 16 November 2026. *Not yet checked by its author.*
 
 ## A line each
 
