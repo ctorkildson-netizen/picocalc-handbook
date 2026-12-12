@@ -64,7 +64,7 @@ Power, the Pico, the PC and the card: the problems people meet in their first ho
 **What's going on.** Updating the keyboard chip's firmware with STM32CubeProgrammer fails in one of three ways, each with a known cause:
 
 - **No COM port, or "No DFU detected":** the PicoCalc wasn't switched on before the program started.
-- **"Operation exceeds memory limits":** the firmware file is damaged. A good one is 0x10000 bytes (64 KB).
+- **"Operation exceeds memory limits":** the firmware file is damaged. Compare its size with the one in chapter 6: version 1.7 is 40,604 bytes, and 1.2 and 1.4 are 65,536.
 - **The update fails part-way:** the browser saved the `.bin` file as text instead of as a binary file.
 
 **What to do.**

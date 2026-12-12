@@ -17,6 +17,7 @@ A free handbook for the [ClockworkPi PicoCalc](https://www.clockworkpi.com/picoc
 | 3 | [Your first five minutes](chapters/03-your-first-five-minutes.md) |
 | 4 | [Installing firmware](chapters/04-installing-firmware.md) |
 | 5 | [The SD card](chapters/05-the-sd-card.md) |
+| 6 | [The keyboard BIOS](chapters/06-the-keyboard-bios.md) |
 | 18 | [Other systems](chapters/18-other-systems.md) |
 | B | [Troubleshooting](chapters/appendix-b-troubleshooting.md) |
 | G | [Theory of operation](chapters/appendix-g-theory-of-operation.md) |
