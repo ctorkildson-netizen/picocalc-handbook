@@ -6,7 +6,7 @@
 
 ## Starting it, and getting back
 
-Hold **Up** while you switch the PicoCalc on, and the shell starts. (With the shell's own loader from chapter 4, switching on gives the shell without holding anything.) It shows the folder you're in, then a `>`, and waits:
+Switch the PicoCalc on, and the shell starts. (That's with the loader chapter 4 installs. With pelrun's original UF2 Loader, hold **Up** while you switch on.) It shows the folder you're in, then a `>`, and waits:
 
 ```
 /home>
@@ -70,7 +70,7 @@ The shell looks for `picopub.uf2` in `/pico2-apps/`, writes it into the Pico's f
 
 A program somewhere else on the card is run by its path: `/games/chess` or, from inside its folder, `./chess`.
 
-To come back to the shell, use the program's own way out if it has one (an *Exit* item in its menu, say). If it hasn't, switch the PicoCalc off, then on again holding **Up** (with the shell's own loader, just switch on). That always works, whatever the program.
+To come back to the shell, many programs written for it quit with **Ctrl+Esc**; others have their own way out, such as an *Exit* item in a menu. If a program has none, switch the PicoCalc off and on again (with pelrun's original loader, hold **Up** as you switch on). That always works, whatever the program.
 
 ### Giving a program a file
 

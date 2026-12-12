@@ -8,8 +8,9 @@ Each program comes from its own project: open the link, go to its
 Releases page, and take the newest release. If a project has moved
 on since this list was written, its own instructions win.
 
-Names in the card's top folder and in /pico2-apps/ must be 8.3:
-up to eight letters, a dot, up to three (chapter 5 says why).
+/BOOT2350.UF2 must have exactly that name, in the old 8.3 form
+(chapter 5 says why). Other names can be any length; short ones
+are just easier to type.
 
 
 THE CARD
