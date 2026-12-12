@@ -41,7 +41,7 @@ A release often has several files, one for each kind of board or each way of run
 - **`pico2`**, **`rp2350`** or **`2350`**: built for the RP2350. These are the ones you want.
 - **`w`**, as in `pico2w` or `shell-unix-w.uf2`: built for a board with Wi-Fi. Use it on a Pico 2 W or a Pico Plus 2 W; the plain one usually works too, without the wireless parts.
 - **`pico`**, **`pico1`**, **`rp2040`** or **`2040`**, without a 2: built for the older RP2040 boards, such as the Pico H the kit came with. They won't run on an RP2350; the shell says `not for this device` and refuses.
-- **`picocalc`**: built for the PicoCalc's screen and keyboard, as in PicoMite's PicoCalc build. A `.uf2` without it may be for a bare Pico, and will start with a blank screen.
+- **`picocalc`**: built for the PicoCalc's screen and keyboard. A `.uf2` without it may be for a bare Pico, or for another machine built around one, such as a PicoMite VGA board, and will start with a blank screen.
 
 If nothing in the names or the release notes makes it clear, the repo's README usually does. If that doesn't either, try the likeliest: a wrong guess can't harm the PicoCalc, and the shell refuses anything for the wrong chip.
 
