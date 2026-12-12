@@ -14,8 +14,8 @@ jobs:
   book:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Check links, pictures and chapter shape
@@ -29,7 +29,7 @@ jobs:
         run: scripts/build-epub.sh draft
       - name: Validate the EPUB
         run: epubcheck build/picocalc-handbook-draft.epub
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: picocalc-handbook-draft
           path: build/picocalc-handbook-draft.epub
@@ -37,8 +37,8 @@ jobs:
   starter-card:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Check every release the card needs
