@@ -20,6 +20,7 @@ A free handbook for the [ClockworkPi PicoCalc](https://www.clockworkpi.com/picoc
 | 6 | [The keyboard BIOS](chapters/06-the-keyboard-bios.md) |
 | 7 | [The shell](chapters/07-the-shell.md) |
 | 8 | [Getting programs](chapters/08-getting-programs.md) |
+| 9 | [Moving files](chapters/09-moving-files.md) |
 | 18 | [Other systems](chapters/18-other-systems.md) |
 | B | [Troubleshooting](chapters/appendix-b-troubleshooting.md) |
 | G | [Theory of operation](chapters/appendix-g-theory-of-operation.md) |
