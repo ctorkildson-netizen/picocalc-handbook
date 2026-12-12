@@ -74,7 +74,7 @@ You need:
 ## Updating on Windows or a Mac
 
 1. Switch the PicoCalc off.
-2. Take off the back cover.
+2. Take off the back cover: undo its six screws. The switches can't be reached any other way.
 3. Find the block of two small switches, labelled SW701, just below the SD card slot.
 4. Slide switch 1 to **ON**. Leave switch 2 alone.
 5. Plug the USB-C cable into the PicoCalc's upper port, the USB-C one, and into the computer.
@@ -128,6 +128,6 @@ Appendix B, *The keyboard firmware won't update*, covers the three usual failure
 - ClockworkPi's [PicoCalc repository](https://github.com/clockworkpi/PicoCalc): the BIOS files in `Bin`, the source in `Code/picocalc_keyboard`, and the wiki page on building the keyboard firmware yourself.
 - On the forum: *New Keyboard BIOS 1.4*, and *Custom PicoCalc BIOS/keyboard firmware*.
 
-*What the chip does, the versions and the switches are from ClockworkPi's source, repository and schematic, checked 11 December 2026. Updating with STM32CubeProgrammer on Windows was done by Chris, to 1.7, in October 2026; the Linux steps are ClockworkPi's and haven't yet been tried for this chapter.*
+*What the chip does, the versions and the switches are from ClockworkPi's source, repository and schematic, checked 11 December 2026. Updating with STM32CubeProgrammer on Windows was done by Chris, to 1.7, in October 2026, and `info` shows `0x16` on it (checked 11 December 2026). The Linux steps are ClockworkPi's and haven't yet been tried for this chapter.*
 
-*To check: what `info` shows on the PicoCalc with 1.7 (expected `0x16`); whether the back cover has to come off, or the switches can be reached another way; whether the screen stays dark in step 6; and which version the December 2026 kit came with.*
+*To check: whether the screen stays dark in step 6, and which version the December 2026 kit came with.*
