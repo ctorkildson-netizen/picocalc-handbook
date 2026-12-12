@@ -29,11 +29,11 @@ The PicoCalc's keyboard is small, so the shell does a lot of typing for you.
 - **Left** and **Right** move along the line. **Backspace** deletes before the cursor, **Del** under it.
 - **Esc** stops a command that's taking too long, such as a big copy.
 
-> **More keys.** **Home** is **Shift+Tab** and **End** is **Shift+Del**. **Ctrl+U** deletes the whole line before the cursor, **Ctrl+W** the word before it, and **Ctrl+L** clears the screen. `history` lists the lines you've typed; they're kept on the card when you run a program, so they're still there when you come back.
+> **More keys.** **Home** is **Shift+Tab** (it goes to the beginning of the line) and **End** is **Shift+Del** (it goes to the end). **Ctrl+U** deletes the whole line before the cursor, **Ctrl+W** the word before it, and **Ctrl+L** clears the screen. `history` lists the lines you've typed; they're kept on the card when you run a program, so they're still there when you come back.
 
 ## Finding your way round
 
-Chapter 5 met these three: `ls` lists a folder, `cd` moves to another, and `df` shows how full the card is. Two more:
+Chapter 5 met these three: `ls` lists the files in a folder, `cd` moves to another folder, and `df` shows how full the card is. Two more:
 
 - `pwd` prints the folder you're in, for when the prompt is too long to read.
 - `cd ..` goes up one folder; `cd -` goes back to the one you were in before; `cd` on its own goes home, to `/home`.
@@ -44,7 +44,7 @@ UNIX calls a folder a **directory**, and the shell's messages do too. They're th
 
 | Command | Does |
 |---|---|
-| `cat notes.txt` | shows a file |
+| `cat notes.txt` | shows a file, a long file keeps scrolling |
 | `more notes.txt` | shows a long file a screen at a time: **Space** for the next screen, **q** to stop |
 | `cp notes.txt old.txt` | copies a file |
 | `mv old.txt older.txt` | renames a file, or moves it: `mv older.txt /home/archive` |
@@ -82,7 +82,7 @@ pico-oric -t game.tap
 
 That starts Blair's Oric emulator with the tape `game.tap` from the folder you're in. Each program's own notes say what it takes. A program that takes nothing says so (`pico-atom: takes no arguments`) instead of starting.
 
-> **What happens when you run a program.** The Pico has room for one program at a time in its flash memory. The shell checks that the file is really for an RP2350 and that it fits, writes it into flash, and restarts the Pico into it. If the power goes halfway, the PicoCalc comes back to the shell next time. A program can't be given `>` or `|` (next box); those are for commands. And a program that keeps its own files in flash, as PicoMite and MicroPython can, loses them when another program is run: keep your files on the card.
+> **What happens when you run a program.** The Pico has room for one program at a time in its flash memory. The shell checks that the file is really for an RP2350 and that it fits, writes it into flash, and restarts the Pico into it. If the power goes out halfway, the PicoCalc comes back to the shell next time. A program can't be given `>` or `|` (next box); those are for commands. And a program that keeps its own files in flash, as PicoMite and MicroPython can, loses them when another program is run: keep your files on the card.
 
 ## The PicoCalc's own commands
 
@@ -95,7 +95,7 @@ That starts Blair's Oric emulator with the tape `game.tap` from the folder you'r
 | `ntp` | sets the clock from the internet, on a Pico 2 W (chapter 10) |
 | `phosphor amber` | the colour of the text, like an old monitor's: `white`, `green`, `amber` or `default` |
 | `poweroff` | switches the PicoCalc off, after a few seconds |
-| `reboot` | starts the shell again |
+| `reboot` | starts the shell again, as if you'd just switched on: to try a change to `/etc/profile`, say, or when something seems stuck |
 | `menu` | the loader's own menu, from chapter 4 |
 | `usbdisk` | lets a computer use the card as a USB drive (chapter 9) |
 | `bootsel` | puts the Pico into BOOTSEL, for installing firmware (chapter 4) |
