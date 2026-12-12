@@ -27,7 +27,12 @@ for f in md_files:
         if bad in text:
             problems.append(f"{rel}: export leftover {bad!r}")
     if f.parent.name == "chapters":
-        titles = [l for l in text.splitlines() if l.startswith("# ")]
+        titles, fenced = [], False
+        for line in text.splitlines():
+            if line.lstrip("> ").startswith("```"):
+                fenced = not fenced
+            elif not fenced and line.startswith("# "):
+                titles.append(line)
         if len(titles) != 1:
             problems.append(f"{rel}: {len(titles)} top-level titles, want 1")
         if not f.name.startswith(("00-", "appendix-")) and "**Summary.**" not in text:
