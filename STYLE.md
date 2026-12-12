@@ -19,6 +19,7 @@
 ## Words
 
 - **program** is the everyday word. **firmware** only for the big systems (MicroPython, PicoMite) and the keyboard's BIOS.
+- **the Pico** is the board plugged into the mainboard; **a Pico 2 W**, **a Pico Plus 2 W** and so on when it matters which. **the chip**, or **the RP2350** (**RP2040**), is the chip on it. **the keyboard chip** is the STM32 (chapter 6). Not *processor*, *CPU*, *MCU* or *microcontroller* for any of them, except in Appendix G, which explains them. **board** on its own only when comparing kinds of Pico.
 - **command**: something the shell does itself (`ls`, `vi`). **system utility**: a small program that looks after the PicoCalc (`btpair`, `toshell`).
 - **PicoMite (MMBasic)**, always together.
 - Exact names for hardware: Pico 2 W, not "the Pico" when it matters which.

@@ -115,6 +115,19 @@ sudo mkfs.vfat -F 32 -n PICOCALC /dev/sdb1
 
 Check the name twice before the second command: the wrong one formats a different disk. (`mkfs.vfat` comes in the dosfstools package, which most distributions install already.)
 
+## Keeping a copy of the card
+
+Everything that matters on a PicoCalc lives on its card: the shell, your programs, your settings and your files. Cards wear out, and sometimes fail without warning, so keep a copy on a computer and make a new one now and then.
+
+1. Put the card where the computer can see it: in a card reader, or with the shell's `usbdisk` (chapter 9).
+2. On the computer, make a folder with the date in its name, such as `PicoCalc card 2026-12-12`.
+3. Select everything on the card and copy it into that folder.
+4. Eject the card.
+
+To put a copy back, on the same card or a new one, format the card FAT32 (above), then copy everything from the folder onto it. Check that `BOOT2350.UF2` is at the top of the card, and it's ready.
+
+> **A plain copy is enough.** The PicoCalc doesn't need anything copied but the files: the loader finds the shell by its name, not by where it sits on the card, so there's no special imaging program to learn. The copy includes the shell's hidden `.shell` folder, with your command history; that's fine.
+
 ## Buying cards
 
 As with the batteries, buy name-brand cards from the maker's own shop or a seller you trust. Fake cards are common, and they lie about their size: a card sold as 128 GB may really hold 8 GB, and quietly lose everything written past that. Nothing warns you; files just come back damaged weeks later.
