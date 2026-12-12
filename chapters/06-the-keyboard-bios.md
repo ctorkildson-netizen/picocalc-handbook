@@ -54,6 +54,8 @@ If it says `0x00`, an update is worth it when:
 
 An update won't fix keys that sometimes don't register, or that register twice. On the forum that's been traced to the rubber key mat, not the BIOS (pelrun and tabemann, October 2025 to January 2026).
 
+> **The easy moment.** The back has to come off for an update, so the forum's advice is to do it when the back is off anyway: while you build the kit (chapter 1 has a box at the right step), or when you change the Pico.
+
 > **A word of caution.** When 1.4 came out in 2025, a few programs were reported not to work with it: an older MicroPython (1.25) and uLisp among them. Most have been updated since. If you depend on a particular program, look at its own notes before you update.
 
 ## Before you start
@@ -62,7 +64,7 @@ You need:
 
 - **A computer:** Windows, Mac or Linux.
 - **A USB-C cable that carries data.** Some cheap cables only charge; if the computer never sees the PicoCalc, try another cable first.
-- **A small Phillips screwdriver,** to open the back.
+- **The hex key from the kit,** to open the back.
 - **The BIOS file.** It's in the `Bin` folder of ClockworkPi's PicoCalc repository on GitHub (Going further). Open `PicoCalc_BIOS_v1.7.bin` there and press the **Download raw file** button. Don't right-click the link and save it: that saves a web page with the file's name, which looks right and isn't (Appendix B).
 - **The updating program.** On Windows and Mac, STM32CubeProgrammer, free from STMicroelectronics' website. On Linux, `stm32flash`, which most distributions carry as a package.
 - **Charged batteries.** A power cut halfway is harmless, as the next box explains, but it means starting again.
@@ -74,7 +76,7 @@ You need:
 ## Updating on Windows or a Mac
 
 1. Switch the PicoCalc off.
-2. Take off the back cover: undo its six screws. The switches can't be reached any other way.
+2. Take off the back cover: undo its six screws with the hex key. The switches can't be reached any other way.
 3. Find the block of two small switches, labelled SW701, just below the SD card slot.
 4. Slide switch 1 to **ON**. Leave switch 2 alone.
 5. Plug the USB-C cable into the PicoCalc's upper port, the USB-C one, and into the computer.

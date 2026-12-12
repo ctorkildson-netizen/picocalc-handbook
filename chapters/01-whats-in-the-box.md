@@ -91,6 +91,8 @@ ClockworkPi's assembly sheet letters its steps A to L. The steps here follow the
 
 *The mainboard in the case: the card in its slot on the left, and the ribbon cable through its slot and into the connector.*
 
+> **Updating the keyboard BIOS? Do it now.** The switch an update needs is under the back shell, so this is the easy moment, as the forum advises. If you want the latest BIOS (chapter 6 says how to tell and why), put the batteries in now (step 12), update it as chapter 6 describes from its step 3, then carry on with step 11. It's optional: the PicoCalc works without it, and you can still do it later with the back off.
+
 ### Closing up
 
 11. (H) Check that the screen is still in its frame and the board still over its posts, then put the back shell on and fit its six screws with the hex key. Snug, not tight: an overtightened screw strains the case and the screen under it.
