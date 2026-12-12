@@ -41,7 +41,11 @@ Chapter 18 links each of the other systems to its own home, and Part 3 does the 
 
 ## Testing without a PicoCalc
 
-- **PicoCalcEmu,** by Antonio, of Scalar Soft: announced and updated in the forum's [Pico Calc Emulator](https://forum.clockworkpi.com/t/pico-calc-emulator/20856) thread, which says where to get the current version (chapter 22).
+- **PicoCalcEmu,** by Antonio, of Scalar Soft: [scalarcalc.itch.io/picocalc-emulator](https://scalarcalc.itch.io/picocalc-emulator). News of each version goes to the forum's [Pico Calc Emulator](https://forum.clockworkpi.com/t/pico-calc-emulator/20856) thread (chapter 22).
+
+## Things to read
+
+- **Project Gutenberg:** [gutenberg.org](https://www.gutenberg.org/). Over 75,000 free ebooks whose copyright has run out in the United States, from Austen to early science fiction, ready for PicoPub (chapter 15). Each book offers several kinds of EPUB; the one marked **no images, older E-readers** is the smallest, and the PicoCalc's screen loses nothing by it.
 
 ## This book
 
