@@ -21,8 +21,10 @@ A free handbook for the [ClockworkPi PicoCalc](https://www.clockworkpi.com/picoc
 | 7 | [The shell](chapters/07-the-shell.md) |
 | 8 | [Getting programs](chapters/08-getting-programs.md) |
 | 9 | [Moving files](chapters/09-moving-files.md) |
+| 10 | [Wi-Fi and the clock](chapters/10-wifi-and-the-clock.md) |
 | 18 | [Other systems](chapters/18-other-systems.md) |
 | B | [Troubleshooting](chapters/appendix-b-troubleshooting.md) |
+| D | [Where to find things](chapters/appendix-d-where-to-find-things.md) |
 | G | [Theory of operation](chapters/appendix-g-theory-of-operation.md) |
 | H | [BBC BASIC and MMBasic](chapters/appendix-h-bbc-basic-and-mmbasic.md) |
 
