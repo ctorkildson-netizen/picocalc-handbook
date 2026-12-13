@@ -2,7 +2,7 @@
 
 *Draft, 12 December 2026.*
 
-**Summary.** The PicoCalc plays games two ways. Some are ports: a game rewritten to run on the PicoCalc itself, such as Rogue or Colossal Cave Adventure. Others are emulators: a whole old computer or games console, recreated in software, running its own programs as it always did. This chapter is a map of both, from the classic games of the 1970s up to a 386 PC running DOS and Windows.
+**Summary.** The PicoCalc plays games two ways. Some are ports: a game rewritten to run on the PicoCalc itself, such as Rogue, Colossal Cave Adventure or Doom, or written in PicoMite's BASIC. Others are emulators: a whole old computer or games console, recreated in software, running its own programs as it always did. This chapter is a map of both, from the classic games of the 1970s up to a 386 PC running DOS and Windows.
 
 ## Before you start
 
@@ -21,10 +21,18 @@
 
 Empire and Colossal Cave Adventure keep their `.uf2` in the `bin` folder of their repositories, not on a Releases page.
 
+**Doom**, the 1993 shooter, ported by Blair Leduc from FRANK DOOM: [github.com/BlairLeduc/picocalc-doom](https://github.com/BlairLeduc/picocalc-doom). It needs a board with 8 MB of memory on it: a Pimoroni Pico Plus 2 or Plus 2 W, or a Pico LiPo 2, not a plain Pico 2. Doom's game data, its WAD, isn't included: use one from your own copy of Doom, the free shareware `doom1.wad`, or [Freedoom](https://freedoom.github.io), a complete free replacement. Put it in a folder `/doom`. Started from the shell, quitting Doom comes back to it. Heretic, Hexen and Strife, Doom's cousins, run on other RP2350 boards in FRANK idTech1, but not yet on the PicoCalc; DOS Doom also runs in Pico-386, below.
+
+**Games in BASIC.** PicoMite (chapter 18) has a library of games of its own, written in MMBasic and run with `RUN "name.bas"`. A few to start with:
+
+- **Pitman**, a 1985 puzzle game from the Sharp MZ-700, ported by AlekseiTinkov, with all 50 levels: [github.com/AlekseiTinkov/pitman-picocalc](https://github.com/AlekseiTinkov/pitman-picocalc).
+- **Z-MIM**, thwill's Z-machine written in MMBasic, which plays Infocom-style games, slowly, from inside PicoMite: [github.com/thwill1000/mmbasic-zmim](https://github.com/thwill1000/mmbasic-zmim).
+- **Many more**, in Michael Adcock's index of MMBasic programs tried on the PicoCalc, linked from the forum thread "Collecting MMBasic code examples for PicoCalc".
+
 ## Whole machines
 
 | Machine | Program | By | Board |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Nintendo NES | [picocalc-nes](https://github.com/ctorkildson-netizen/shapones/releases) | ShapoNES by shapoco, ported by this book's authors | Pico 2 |
 | Commodore 64 | [PicoC64](https://github.com/geoffwolf98/PicoC64) | geoffwolf98 | Pico 2 W |
 | ZX Spectrum 48K | [zx-picocalc](https://github.com/rog77/zx-picocalc) | rog77, from antirez's zx2040 | Pico |
@@ -35,8 +43,8 @@ Empire and Colossal Cave Adventure keep their `.uf2` in the `bin` folder of thei
 | TRS-80 Model 100, Tandy 200 | [VirtualT](https://github.com/ctorkildson-netizen/picocalc-virtualt) | VirtualT by Ken Pettit, ported by this book's authors | Pico 2 |
 | IBM PC (8086) | [PicoCalc x86](https://github.com/shtirlic/picocalc_x86) | shtirlic, from 8086tiny | Pico 2 |
 | 386 PC | [Pico-386](https://github.com/hexadevti/pico-386) | hexadevti, from tiny386 | Pico 2, or an ESP32-P4 |
-| Game Boy | inside Picoware (chapter 18) | jblanked | |
-| Commodore VIC-20 | inside RPPicoOS (chapter 18) | pbeffrey | |
+| Game Boy | inside Picoware (chapter 18) | jblanked |  |
+| Commodore VIC-20 | inside RPPicoOS (chapter 18) | pbeffrey |  |
 
 A few notes on them:
 
@@ -61,6 +69,6 @@ It doesn't use the shell's loader: it goes on with **BOOTSEL** (chapter 4), whic
 - Chapter 18: Picoware and RPPicoOS.
 - Each project's README, for its keys, the ROMs it wants and where they go.
 
-*From each project's README and its latest release, December 2026: Rogue 1.3.1, Frotz 1.3, pico-oric 1.1, pico-atom 1.3, pico-jupiter-ace 1.1, PicoC64 v61, Pico-386 0.4.2, PicoCalc x86 0.0.5, picocalc-nes 1.0, trs80 0.13-alpha, VirtualT 0.1-alpha2. zx-picocalc has no releases; its code is from November 2025.*
+*From each project's README and its latest release, December 2026: Rogue 1.3.1, PicoCalc Doom 1.1, Frotz 1.3, pico-oric 1.1, pico-atom 1.3, pico-jupiter-ace 1.1, PicoC64 v61, Pico-386 0.4.2, PicoCalc x86 0.0.5, picocalc-nes 1.0, trs80 0.13-alpha, VirtualT 0.1-alpha2. zx-picocalc has no releases; its code is from November 2025. Pitman and Z-MIM from their posts on the forum.*
 
 *To check: which of these come back to the shell, and how; PicoCalc x86 and zx-picocalc from the shell.*
