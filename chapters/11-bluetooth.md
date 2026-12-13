@@ -6,7 +6,9 @@
 
 ## What Bluetooth is for, here
 
-- **A keyboard.** For writing in Diamond or working in calcterm, a full-size or folding Bluetooth keyboard is far quicker than the PicoCalc's own. Both keyboards work at once, so you can still reach for the little one.
+Bluetooth is short-range radio for linking two devices directly, with no cable and no Wi-Fi network between them. Its range is about ten metres, a room or two.
+
+- **A keyboard.** For writing in Diamond or working in calcterm, a full-size or folding Bluetooth keyboard is far quicker than the PicoCalc's own. The two work at once, so you can still reach for the built-in one.
 - **A mouse,** for the programs that can use one, and a keyboard's own trackpad works as one too.
 - **A gamepad,** for games and emulators that look for one.
 - **Speakers and headphones,** in the music players that support them (chapter 16).
@@ -23,7 +25,7 @@ It's up to each program whether it uses Bluetooth, and most don't yet. The shell
 6. Press the number of yours. A keyboard may show as *(asking its name...)* for a moment before its name appears, or only as an address like `A1:B2:C3:D4:E5:F6`; either way, you can choose it.
 7. If a number appears on the PicoCalc's screen, type it on the Bluetooth keyboard and press that keyboard's **Enter**.
 
-btpair says when the keyboard is paired and connected, and you can try it out on its screen. Then leave btpair, as its screen shows, and you're back at the shell.
+btpair says when the keyboard is paired and connected, and you can try it out on its screen. Then press **Esc** to leave btpair, and you're back at the shell.
 
 From then on, a program that uses Bluetooth connects to the keyboard by itself: press a key on it, and within a few seconds it's working.
 
@@ -67,5 +69,3 @@ The Pico 2 W has one small radio chip, and Wi-Fi and Bluetooth share it. That's 
 - The README in picocalc-extras' `bluetooth` folder, for programmers who want Bluetooth in their own programs (chapter 21).
 
 *From picocalc-extras' Bluetooth README and calcterm's README, December 2026. Pairing the K380 and the ProtoArc keyboard with btpair, and using them in calcterm and Diamond, was done by Chris in November 2026.*
-
-*To check: that the latest picocalc-extras release has `btpair.uf2` attached (2.3 had it); and how btpair is left.*
