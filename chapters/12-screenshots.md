@@ -41,6 +41,6 @@ Copy them off as you would any file (chapter 9): `usbdisk`, FTP, or the card in 
 - Chapter 9: getting files off the card.
 - Chapter 21: picocalc-extras' screenshot code, to add Shift+F5 to a program of your own.
 
-*From the READMEs of picocalc-extras, calcterm, calcftp and Diamond, December 2026. The picture viewer, as of 0.9.1-beta, has no screenshots.*
+*From the READMEs of picocalc-extras, calcterm, calcftp and Diamond, December 2026. The picture viewer, as of 0.9.1-beta, has no screenshots. F5 in Diamond was tried by Chris in December 2026: it saved both files.*
 
 *To check: PicoMite's `SAVE IMAGE` on the PicoCalc; and whether the forum takes a BMP after all.*
