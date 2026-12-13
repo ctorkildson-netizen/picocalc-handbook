@@ -179,6 +179,6 @@ If calcterm's SSH won't connect, sshprobe says at which step it failed. It's an 
 - Chapter 12: screenshots, with Alt+F4.
 - calcterm's [README](https://github.com/ctorkildson-netizen/calcterm#readme), for the rest of the keys and the setup menu, the Linux details, and a telnet server.
 
-*From calcterm's README and the release notes for 0.6-alpha (28 November 2026), and the sources of picocalc-extras' ping and sshprobe (v2.7), December 2026. calcterm's SSH was tried against Ubuntu's OpenSSH and Windows 11's, and a BBS by SSH by Chris in December 2026.*
+*From calcterm's README and the release notes for 0.6-alpha (28 November 2026), and the sources of picocalc-extras' ping and sshprobe (v2.7), December 2026. calcterm's SSH was tried against Ubuntu's OpenSSH and Windows 11's, and a BBS by both telnet and SSH by Chris in December 2026.*
 
 *To check: the Mac and Windows quick tests; the Raspberry Pi wiring; the Mac's Remote Login with calcterm.*
