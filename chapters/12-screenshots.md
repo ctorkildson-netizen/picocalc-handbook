@@ -2,7 +2,7 @@
 
 *Draft, 12 December 2026.*
 
-**Summary.** Many PicoCalc programs can save a picture of the screen as a file on the card: press **Shift+F5**. This chapter shows which programs do it, where the pictures go, and how to get them onto a computer to keep or share. A photo of the screen is never as clear, so a screenshot is the thing to send with a question on the forum.
+**Summary.** Many PicoCalc programs can save a picture of the screen as a file on the card: press **Shift+F5**. This chapter shows which programs do it, where the pictures go, and how to view them on the PicoCalc or get them onto a computer to keep or share. A photo of the screen is never as clear, so a screenshot is the thing to send with a question on the forum.
 
 ## Taking one
 
@@ -10,7 +10,8 @@ In a program that supports it, press **Shift+F5**. The PicoCalc beeps once the p
 
 Not every program has screenshots; it's up to each one's author. As of December 2026, they work in:
 
-- **Shift+F5:** Diamond, the picture viewer, calcftp, and the ports of Empire, Colossal Cave Adventure and Rogue that use the shared screenshot code.
+- **Shift+F5:** calcftp, and the ports of Empire, Colossal Cave Adventure and Rogue that use the shared screenshot code.
+- **F5** in Diamond, the word processor, which saves the screen's text alongside the picture.
 - **Alt+F4** in calcterm, because every F key there goes to the computer you're connected to. calcterm saves the picture, the screen's text, and the last of what the computer sent, for when something draws wrongly.
 - **F5** in btpair, which saves the screen as text, with a log of what Bluetooth was doing (chapter 11).
 - **PicoMite** has its own command for it: `SAVE IMAGE "name"` saves the screen as a picture file (chapter 18).
@@ -24,7 +25,7 @@ Screenshots go in `/screenshots` on the card, made the first time if it isn't th
 - With the clock set (chapter 10), the name has the date and time: `diamond-2026-12-12_143045.bmp`.
 - Without it, a number: `diamond-001.bmp`, then `-002`, and so on.
 
-Each is a BMP picture of the whole screen, 320 by 320 dots, about 300 KB.
+Each is a BMP (Windows bitmap) picture of the whole screen, 320 by 320 dots, about 300 KB. The picture viewer (chapter 15) shows them on the PicoCalc itself.
 
 ## Getting them onto a computer
 
@@ -40,6 +41,6 @@ Copy them off as you would any file (chapter 9): `usbdisk`, FTP, or the card in 
 - Chapter 9: getting files off the card.
 - Chapter 21: picocalc-extras' screenshot code, to add Shift+F5 to a program of your own.
 
-*From the READMEs of picocalc-extras, calcterm and calcftp, December 2026.*
+*From the READMEs of picocalc-extras, calcterm, calcftp and Diamond, December 2026. The picture viewer, as of 0.9.1-beta, has no screenshots.*
 
-*To check: Shift+F5 in Diamond and the viewer; PicoMite's `SAVE IMAGE` on the PicoCalc; and whether the forum takes a BMP after all.*
+*To check: PicoMite's `SAVE IMAGE` on the PicoCalc; and whether the forum takes a BMP after all.*
