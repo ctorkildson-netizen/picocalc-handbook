@@ -25,7 +25,7 @@ Screenshots go in `/screenshots` on the card, made the first time if it isn't th
 - With the clock set (chapter 10), the name has the date and time: `diamond-2026-12-12_143045.bmp`.
 - Without it, a number: `diamond-001.bmp`, then `-002`, and so on.
 
-Each is a BMP (Windows bitmap) picture of the whole screen, 320 by 320 dots, about 300 KB. The picture viewer (chapter 15) shows them on the PicoCalc itself.
+Each is a BMP (Windows bitmap) picture of the whole screen, 320 by 320 dots, about 300 KB. The picture viewer (chapter 15) shows them on the PicoCalc itself, all but PicoMite's compressed ones.
 
 ## Getting them onto a computer
 

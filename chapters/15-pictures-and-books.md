@@ -1,0 +1,102 @@
+# Chapter 15: Pictures and books
+
+*Draft, 12 December 2026.*
+
+**Summary.** The PicoCalc's screen is small, but sharp and bright, and good for a photo or a novel. This chapter covers the picture viewer, which shows photos and runs slide shows, and PicoPub, which reads ebooks straight from the card. Both are by this book's authors. It ends with where to find books, and the other readers there are.
+
+## Pictures
+
+The picture viewer shows JPEG, PNG and BMP pictures from the card, fitted to the screen. Get `viewer.uf2` from the Releases page of [the viewer](https://github.com/ctorkildson-netizen/picocalc-viewer), copy it into `/pico2-apps`, and put your pictures in a folder called `/pictures`. Folders inside it are fine. Then:
+
+```
+viewer
+```
+
+The viewer opens with a list of the folder: folders first, then pictures, with a small preview of each one on the right as you move down the list. **Enter** opens a picture, and then:
+
+| Key | Does |
+|---|---|
+| **Right** or **Space** | the next picture |
+| **Left** | the one before |
+| **Tab** | ten ahead |
+| **r** | turn it a quarter, clockwise |
+| **+** and **−** | brighter or darker |
+| **s** | a slide show, from here |
+| **?** | the keys |
+| **Esc** | back to the list, and from the list, back to the shell |
+
+The release comes with a `samples` folder, with one picture of each kind. Photos taken with the camera on its side stand up by themselves.
+
+### Slide shows, and a picture frame
+
+**s** starts a slide show of the folder, each picture for ten seconds, and any key but the arrows stops it. A folder is a slide show's playlist, so a folder each for Christmas or a holiday does the job.
+
+A file `/viewer/viewer.cfg` changes the details:
+
+```
+delay = 20                   # seconds for each picture
+order = shuffle              # a random order, each picture once
+folder = /pictures/Christmas # the folder to start in
+autostart = yes              # start the show at once
+```
+
+With `autostart = yes`, and `viewer` as the last line of `/etc/profile` (chapter 7), the PicoCalc becomes a picture frame as soon as it's switched on. Keep it on its charger.
+
+### Pictures that load slowly, or not at all
+
+A photo straight from a camera, 4000 by 3000, takes two or three seconds. A big PNG takes much longer, because PNGs can't be shrunk as they load, so save big pictures as JPEGs. A picture made to the screen's size, 320 by 320, shows in a blink, and if you're putting a lot of photos on the card, shrinking them first on a computer saves space as well as time.
+
+Three kinds it can't show, and says so: progressive JPEGs, which some web pages use; interlaced or 16-bit PNGs; and compressed BMPs, such as the screenshots PicoMite makes (chapter 12). Opening one in a picture editor and saving it again as an ordinary JPEG or PNG fixes it.
+
+## Books
+
+PicoPub reads ebooks straight from the card: EPUB, the usual format for ebooks, as well as plain text (`.txt`) and web pages (`.htm`, `.html`). Nothing needs converting on a computer first. Get `picopub.uf2` from the Releases page of [PicoPub](https://github.com/ctorkildson-netizen/picopub), copy it into `/pico2-apps`, and put your books in a folder called `/books`. Then:
+
+```
+picopub
+```
+
+Each release has two books to start with, `sample-books.zip`: Edgar Rice Burroughs's *A Princess of Mars* and Mark Twain's *A Connecticut Yankee in King Arthur's Court*. Unzip it onto the card, and they land in `/books`.
+
+The list of books shows the first 24 characters of each name, in order, so name your books the same way each time. **Author - Title** works well: `Gibson, William - Neuromancer.epub`. The panel on the right shows the whole title, when you last read the book, and the page you reached.
+
+| Key | Does |
+|---|---|
+| **Space**, **Right** or **Down** | the next page |
+| **Left** or **Up** | the page before |
+| **<** and **>** | ten pages back or forward |
+| **C** | the contents, to choose a chapter |
+| **G** | go to a page by number |
+| **/** | find words; **/** and **Enter** again for the next place |
+| **+** and **−** | larger and smaller text |
+| **I** | dark text on light, or light on dark |
+| **?** | the keys |
+| **Esc** | back to the list of books, and from the list, back to the shell |
+
+You never need to save your place. PicoPub remembers it two seconds after each page turn, so you can just switch the PicoCalc off, and the next time you start PicoPub it opens the book at that page. If you forget to switch off, PicoPub does it for you after ten minutes, with keyboard BIOS 1.4 or later (chapter 6). With `picopub` as the last line of `/etc/profile`, the PicoCalc opens your book as soon as it's switched on.
+
+The first time you open a book, PicoPub takes a few seconds to get it ready, and keeps what it worked out in `/books/.picopub`. It keeps paragraphs, headings, italic and bold. Pictures show as *[illustration]*. Books locked with DRM, the copy protection on most bought ebooks, can't be read, and PicoPub says so. Neither can PDFs, or books in alphabets other than the Latin one.
+
+## Where to find books
+
+- **[Project Gutenberg](https://www.gutenberg.org/)** has over 75,000 free ebooks whose copyright has run out in the United States. Each book comes in several kinds of EPUB; the one marked **no images, older E-readers** is the smallest, and the PicoCalc loses nothing by it.
+- **[Standard Ebooks](https://standardebooks.org/)** takes books from Project Gutenberg and others whose copyright has run out, and makes careful new editions of them, free.
+- **Your own books**, if they're EPUBs without DRM. Many publishers and authors sell them that way. [Calibre](https://calibre-ebook.com/), a free program for computers, converts other unlocked formats to EPUB.
+
+Chapter 9 shows how to get them onto the card.
+
+## Other readers
+
+- **astennumero's PicoCalc eBook Reader**, from October 2025, came first. It reads books converted on a computer to its own `.book` format, by a converter for Windows that comes with it. It's for the Pico 2 W: [github.com/A-I-nstein/PicoCalc-eBook-Reader](https://github.com/A-I-nstein/PicoCalc-eBook-Reader).
+- **Inside other systems** (chapter 18): RPPicoOS has an e-book reader of its own, and Picoware a picture viewer.
+
+## Going further
+
+- Chapter 7: `/etc/profile`, for starting a program at switch-on.
+- Chapter 9: getting pictures and books onto the card.
+- Chapter 12: screenshots, which the viewer can show.
+- The README of each, for the details: [the viewer](https://github.com/ctorkildson-netizen/picocalc-viewer) (`VIEWER.TXT`) and [PicoPub](https://github.com/ctorkildson-netizen/picopub).
+
+*From the viewer's VIEWER.TXT (0.9.1-beta, 31 October 2026), PicoPub's README (1.0, 10 December 2026), the pages of Project Gutenberg, Standard Ebooks and Calibre, and astennumero's post on the forum, December 2026.*
+
+*To check: a slide show with `autostart = yes` from `/etc/profile`; PicoPub opening at your page after switching off and on.*
