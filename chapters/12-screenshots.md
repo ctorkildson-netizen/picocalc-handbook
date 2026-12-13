@@ -32,7 +32,7 @@ Each is a BMP (Windows bitmap) picture of the whole screen, 320 by 320 dots, abo
 Copy them off as you would any file (chapter 9): `usbdisk`, FTP, or the card in a card reader. Then:
 
 - **To keep:** any computer opens a BMP as it is.
-- **To put on the forum:** the forum takes PNG and JPEG pictures, not BMP, so convert it first. On Windows, open it in Paint and use **Save as**, **PNG picture**. On a Mac, open it in Preview and use **File**, **Export**, **PNG**. A PNG is much smaller, too.
+- **To put on the forum:** the forum takes PNG, JPEG, GIF and other web formats, but not BMP, so convert it first. On Windows, open it in Paint and use **Save as**, **PNG picture**. On a Mac, open it in Preview and use **File**, **Export**, **PNG**. A PNG is much smaller, too.
 
 > **Why Shift+F5?** The PicoCalc has five F keys, and **Shift** gives F6 to F10, so **Shift+F5** is F10, which few programs need for anything else. A screen can't be read back from the display itself, so each program redraws its own copy of the screen into the file; that's why it has to be built into each program, and why the cursor doesn't show.
 
@@ -41,6 +41,4 @@ Copy them off as you would any file (chapter 9): `usbdisk`, FTP, or the card in 
 - Chapter 9: getting files off the card.
 - Chapter 21: picocalc-extras' screenshot code, to add Shift+F5 to a program of your own.
 
-*From the READMEs of picocalc-extras, calcterm, calcftp and Diamond, December 2026. The picture viewer, as of 0.9.1-beta, has no screenshots. F5 in Diamond and PicoMite's SAVE IMAGE were tried by Chris in December 2026, and SAVE IMAGE in PicoCalcEmu with PicoMite 8.00.00b6.*
-
-*To check: whether the forum takes a BMP after all.*
+*From the READMEs of picocalc-extras, calcterm, calcftp and Diamond, December 2026. The picture viewer, as of 0.9.1-beta, has no screenshots. F5 in Diamond and PicoMite's SAVE IMAGE were tried by Chris in December 2026, and SAVE IMAGE in PicoCalcEmu with PicoMite 8.00.00b6. The forum's list of picture formats is as of 12 December 2026.*
