@@ -54,7 +54,7 @@ A foreword, 27 chapters in five parts, and eight appendices. Numbers may still m
 - **25. Choosing a Pico.** The boards that fit and what each is for: Pico and Pico W (RP2040), Pico 2 and Pico 2 W (RP2350), Pimoroni's Pico Plus 2 and 2 W with extra PSRAM, an ESP32-S3 board in the Pico's footprint (Wi-Fi, BLE and PSRAM, but not the RP chips' programs or the UF2 Loader: nanoFramework runs on it), and the Luckfox Lyra, which isn't a Pico at all and runs Linux. Their limits: Wi-Fi and Bluetooth only on a W, why a program built for one chip won't run on the other, and which firmware runs on which board. The numbers are in Appendix E.
 - **25a. State of the art (a dated box at the start of chapter 25).** For the owner whose kit came with the original Pico: how far things moved in a year or two, from the RP2040 to the RP2350's doubled memory, then PSRAM boards and the larger RP2350B. What a Pico 2 W swap gains, and what the RP2040 still runs perfectly well. Dated, and refreshed with each edition.
 - **26. Repairs.** Replacing the screen and the Pico.
-- **27. Mods.** What people have added, with links.
+- **27. Mods.** What people have added, with links. A DS3231 clock chip two ways: on the side connector's GP4/GP5, which the shell reads but which takes calcterm's second serial port; or soldered inside the case on the keyboard's bus, GP6/GP7 (forum thread "RTC inside the case", posts 83–96), which PicoMite reads and the shell, as of 1.3, doesn't.
 
 ### Appendices
 
