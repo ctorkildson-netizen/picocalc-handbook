@@ -99,7 +99,7 @@ mothpad, by brackishmeadows, is an editor in the style of Windows Notepad: you t
 | **Ctrl+Z** | undo |
 | **Ctrl+Q** | start mothpad again, asking first if there's unsaved work |
 
-mothpad was written for pelrun's loader, and doesn't know about the shell: to get back to it, save, then switch the PicoCalc off and on (chapter 4). It wraps long lines, keeps a draft while you work in case of trouble, and can keep the last version as a `.bak` file. Its authors say it was written by an AI working with them, and tested on a PicoCalc. It has no licence yet, which means its authors haven't yet given anyone the right to change it and pass it on.
+mothpad was written for pelrun's loader, and doesn't know about the shell: to get back to it, save, then switch the PicoCalc off and on (chapter 4). It wraps long lines, keeps a draft while you work in case of trouble, and can keep the last version as a `.bak` file. Left alone for a while, it moves a bar of light around the screen, a "scrubber" meant to keep the screen from holding a ghost of the text; press a key to come back. Its authors say it was written by an AI working with them, and tested on a PicoCalc. It has no licence yet, which means its authors haven't yet given anyone the right to change it and pass it on.
 
 ## Inside other systems
 
@@ -122,6 +122,6 @@ A Lyra in place of the Pico runs Linux (chapter 18), and Linux has editors to sp
 - Chapter 18: the other systems, and how to get them.
 - The shell's user guides, one for each flavour, for every key in vi and EDIT: in the `docs` folder of [github.com/BlairLeduc/picocalc-shell](https://github.com/BlairLeduc/picocalc-shell).
 
-*From the shell's user guides (version 1.3), the READMEs of Diamond (0.3.2-alpha) and mothpad (0.1.4, 8 August 2026), PicoMite's manual, the pye in zenodante's MicroPython, zeptoforth's zeptoed guide, the PicoEdit announcement on the forum, and LyraCalc OS's user guide (0.7.0-beta), December 2026. mothpad was started from the shell by Chris in December 2026.*
+*From the shell's user guides (version 1.3), the READMEs of Diamond (0.3.2-alpha) and mothpad (0.1.4, 8 August 2026), PicoMite's manual, the pye in zenodante's MicroPython, zeptoforth's zeptoed guide, the PicoEdit announcement on the forum, and LyraCalc OS's user guide (0.7.0-beta), December 2026. mothpad was started from the shell, and left by switching off and on, by Chris in December 2026.*
 
 *To check: EDIT's Alt menus on the PicoCalc.*
