@@ -6,7 +6,7 @@
 
 ## calcterm
 
-calcterm is a terminal in the old sense: what you type goes to the other computer, and what it sends back is drawn on the screen. It behaves as a DEC VT100 did, the terminal most programs still expect, with the colours and line drawing that Linux programs add today. The screen is 32 rows of 64 columns, or of 80 in a smaller font.
+calcterm is a terminal in the old sense: what you type goes to the other computer, and what it sends back is drawn on the screen. It behaves as a DEC VT100 did, the terminal protocol most programs still expect, with the colours and line drawing that Linux programs add today. The screen is 32 rows of 64 columns, or of 80 in a smaller font.
 
 It runs on a Pico 2 or Pico 2 W. A cable works with either; telnet and SSH need the W, for Wi-Fi.
 
@@ -19,7 +19,7 @@ calcterm
 These keys belong to calcterm itself; everything else goes to the other computer.
 
 | Key | Does |
-|---|---|
+| --- | --- |
 | Alt+F1 | 64 or 80 columns |
 | Alt+F2 | the list of hosts, for telnet and SSH |
 | Alt+F4 | a screenshot (chapter 12) |
@@ -68,6 +68,8 @@ The port goes away when the PicoCalc is unplugged or switched off, and the login
 
 > **Log out before you leave.** A cable can't tell Linux that you've gone. If you quit calcterm, or pull the cable, while logged in, the login stays open, and whoever next opens that port is in your account without a password. Type `exit` before you quit calcterm. calcterm's README also shows how to have Linux log you out after fifteen minutes with nothing typed.
 
+Windows and the Mac have no built-in way to offer a login over a cable. For those, use SSH, below; it needs a Pico 2 W.
+
 ## By cable: the side connector
 
 calcterm's second port uses two pins on the side connector, GP4 and GP5. Choose it with **P** in the setup menu. It's for a real RS-232 port, the 9-pin kind on old computers and modems, through a small MAX3232 board that changes the PicoCalc's 3.3 volts into RS-232's. They cost a few dollars.
@@ -75,7 +77,7 @@ calcterm's second port uses two pins on the side connector, GP4 and GP5. Choose 
 The pins are the upper of the two rows of eight holes on the PicoCalc's left side, which ClockworkPi's assembly guide calls the "Core GPIOs". Counting from the end nearest the volume knob:
 
 | Hole | Pin | To the MAX3232 board |
-|---|---|---|
+| --- | --- | --- |
 | 1 | 3V3 OUT | VCC (3.3 V, not 5 V) |
 | 4 | GP4 | RXD, on most boards (calcterm sends on GP4) |
 | 5 | GP5 | TXD, on most boards (calcterm listens on GP5) |
@@ -94,7 +96,7 @@ On a Pico 2 W, calcterm can reach a computer over the network instead. It joins 
 **Alt+F2** opens the list of hosts. Choose one, and calcterm joins the network and connects; **Alt+F2** again hangs up. To add a host, choose **Type an address...** and type it in: one that connects is kept in the list for next time. There are three forms:
 
 | You type | Means |
-|---|---|
+| --- | --- |
 | `192.168.1.50` | telnet, to that address |
 | `bbs.example.org:2323` | telnet, on port 2323 |
 | `chris@192.168.1.50` | SSH, as the user `chris` |
@@ -116,9 +118,9 @@ SSH is the one to use. Everything it sends is encrypted, your password included,
 
 The first time calcterm reaches a computer by SSH, it shows that computer's key, a long string beginning `SHA256:`, and asks whether to trust it. Say yes, and calcterm keeps the key in `/calcterm/known_hosts`. Each time after that it checks the key, and if it has changed, calcterm says so and doesn't connect: either the computer has been reinstalled, in which case delete its line from `known_hosts`, or something is pretending to be it.
 
-Then it asks for your password, three tries, each time; it doesn't keep it. Logging in takes well under a second at home.
+Then it asks for your password, three tries, each time; it doesn't keep it. Logging in takes well under a second on a home network.
 
-To give a computer an SSH server:
+To start an SSH server on a computer:
 
 - **Ubuntu and its relatives:** `sudo apt install -y openssh-server && sudo systemctl enable --now ssh`
 - **Windows 11:** in Settings, under **System**, **Optional features**, add **OpenSSH Server**, then start it from an administrator's PowerShell with `Start-Service sshd`.
@@ -157,7 +159,7 @@ Then colour, line drawing and the function keys work in `htop`, `vim` and the re
 
 Each release of [picocalc-extras](https://github.com/ctorkildson-netizen/picocalc-extras) has two small programs for when the network won't do what you expect. Copy them into `/pico2-apps` as usual. Both need a Pico 2 W, and use `/ntp/ntp.cfg`.
 
-- **ping** joins the network, says what address the PicoCalc was given, and asks for an address or name. It sends four pings and says how many came back and how long they took, as `ping` does on a PC. **q** quits.
+- **ping** checks whether another computer can be reached, and how quickly it answers. The name comes from sonar, which sends out a pulse and listens for the echo. It joins the network, says what address the PicoCalc was given, and asks for an address or name. It sends four pings and says how many came back and how long they took, as `ping` does on a PC. It's the first thing to try when nothing connects: it shows whether the network works at all, and whether the other computer is there. **q** quits.
 - **sshprobe** logs in to one computer by SSH, runs one command, and shows what came back and how long each step took. It reads `/ssh/probe.cfg`, which you write; the password isn't in quotes here, and can't contain a `#`:
 
 ```
@@ -177,6 +179,6 @@ If calcterm's SSH won't connect, sshprobe says at which step it failed. It's an 
 - Chapter 12: screenshots, with Alt+F4.
 - calcterm's [README](https://github.com/ctorkildson-netizen/calcterm#readme), for the rest of the keys and the setup menu, the Linux details, and a telnet server.
 
-*From calcterm's README and the release notes for 0.6-alpha (28 November 2026), and the sources of picocalc-extras' ping and sshprobe (v2.7), December 2026. calcterm's SSH was tried against Ubuntu's OpenSSH and Windows 11's.*
+*From calcterm's README and the release notes for 0.6-alpha (28 November 2026), and the sources of picocalc-extras' ping and sshprobe (v2.7), December 2026. calcterm's SSH was tried against Ubuntu's OpenSSH and Windows 11's, and a BBS by telnet by Chris in December 2026.*
 
-*To check: the Mac and Windows quick tests; the Raspberry Pi wiring; a BBS from the Telnet BBS Guide at 80 columns; the Mac's Remote Login with calcterm.*
+*To check: the Mac and Windows quick tests; the Raspberry Pi wiring; the Mac's Remote Login with calcterm.*
