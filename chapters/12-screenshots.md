@@ -14,7 +14,7 @@ Not every program has screenshots; it's up to each one's author. As of December 
 - **F5** in Diamond, the word processor, which saves the screen's text alongside the picture.
 - **Alt+F4** in calcterm, because every F key there goes to the computer you're connected to. calcterm saves the picture, the screen's text, and the last of what the computer sent, for when something draws wrongly.
 - **F5** in btpair, which saves the screen as text, with a log of what Bluetooth was doing (chapter 11).
-- **PicoMite** has its own command for it: `SAVE IMAGE "name"` saves the screen as a picture file (chapter 18).
+- **PicoMite** has its own command for it: `SAVE IMAGE "name"` saves the screen as a small, compressed BMP, about 9 KB. It goes on the current drive, which is A:, the Pico's own flash, unless you've changed it: type `DRIVE "B:"` first to put it on the card (chapter 18).
 
 The shell itself has no screenshot key. To show someone what the shell said, copy the line by hand, or send the output of a command to a file with `>` (chapter 7).
 
@@ -41,6 +41,6 @@ Copy them off as you would any file (chapter 9): `usbdisk`, FTP, or the card in 
 - Chapter 9: getting files off the card.
 - Chapter 21: picocalc-extras' screenshot code, to add Shift+F5 to a program of your own.
 
-*From the READMEs of picocalc-extras, calcterm, calcftp and Diamond, December 2026. The picture viewer, as of 0.9.1-beta, has no screenshots. F5 in Diamond was tried by Chris in December 2026: it saved both files.*
+*From the READMEs of picocalc-extras, calcterm, calcftp and Diamond, December 2026. The picture viewer, as of 0.9.1-beta, has no screenshots. F5 in Diamond and PicoMite's SAVE IMAGE were tried by Chris in December 2026, and SAVE IMAGE in PicoCalcEmu with PicoMite 8.00.00b6.*
 
-*To check: PicoMite's `SAVE IMAGE` on the PicoCalc; and whether the forum takes a BMP after all.*
+*To check: whether the forum takes a BMP after all.*
