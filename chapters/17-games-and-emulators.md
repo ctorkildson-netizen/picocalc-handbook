@@ -66,6 +66,10 @@ It comes with FreeDOS, ready to boot, and disks can be images on the card, or a 
 
 It doesn't use the shell's loader: it goes on with **BOOTSEL** (chapter 4), which replaces the loader and the shell, or with its own PicoMultiLoader. To see it first without changing anything, try it in a web browser at [386.hexadevit.com](https://386.hexadevit.com/).
 
+## Many more
+
+This chapter is a sampler, not a catalogue. New games turn up on the forum every week or two, many of them small and charming: checkers, snake, a Game & Watch, an aquarium to watch. The forum's [game tag](https://forum.clockworkpi.com/tag/game/225) gathers them. If you've written one and would like it mentioned here, say so with the book's [correction form](https://github.com/ctorkildson-netizen/picocalc-handbook/issues/new?template=correction.yml).
+
 ## Going further
 
 - Chapter 4: BOOTSEL, and the loader.
