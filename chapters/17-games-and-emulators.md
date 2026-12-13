@@ -25,6 +25,8 @@ Empire and Colossal Cave Adventure keep their `.uf2` in the `bin` folder of thei
 
 **Games in BASIC.** PicoMite (chapter 18) has a library of games of its own, written in MMBasic and run with `RUN "name.bas"`. A few to start with:
 
+- **Poker**, by pelmen, against a computer opponent trained as a small neural network, for the Pico 2: [github.com/pelmen-sketch/poker-on-picocalc](https://github.com/pelmen-sketch/poker-on-picocalc). Esc starts the author's own launcher, `explorer`; its README says how to make it end the program instead.
+- **Video Poker**, by delpozzo, written on the PicoCalc itself: `poker.bas` from [github.com/delpozzo/picocalc](https://github.com/delpozzo/picocalc).
 - **Pitman**, a 1985 puzzle game from the Sharp MZ-700, ported by AlekseiTinkov, with all 50 levels: [github.com/AlekseiTinkov/pitman-picocalc](https://github.com/AlekseiTinkov/pitman-picocalc).
 - **Z-MIM**, thwill's Z-machine written in MMBasic, which plays Infocom-style games, slowly, from inside PicoMite: [github.com/thwill1000/mmbasic-zmim](https://github.com/thwill1000/mmbasic-zmim).
 - **Many more**, in Michael Adcock's index of MMBasic programs tried on the PicoCalc, linked from the forum thread "Collecting MMBasic code examples for PicoCalc".
@@ -54,6 +56,8 @@ A few notes on them:
 - **The TRS-80 Model I** has Level II BASIC and two disk drives, and its 64-column screen fits the PicoCalc's across. **F2** goes back to the shell.
 - **The Model 100** was one of the first notebook computers, from 1983. VirtualT comes with 55 of its programs, tried and working.
 
+> **PICO-8.** PICO-8 is a "fantasy console": a made-up games machine with its own tiny games, called carts, thousands of them free on its makers' site. It doesn't run on a Pico. regevt's picocalc-pico8 runs the real PICO-8 on a Raspberry Pi Zero 2 W fitted in the PicoCalc in place of the Pico (chapter 25), starting straight into it: [github.com/regevt/picocalc-pico8](https://github.com/regevt/picocalc-pico8). PICO-8 itself is bought from Lexaloffle, its maker, for about 15 dollars.
+
 ## A 386 PC
 
 Pico-386, by hexadevti, is a whole 386 PC with a VGA card and a Sound Blaster, built on the tiny386 emulator. It runs MS-DOS 6.22, FreeDOS 1.3, Windows 3.11 and DOS games, Doom and Prince of Persia among them. On a Pico 2, it uses the PicoCalc's own memory chip, the 8 MB of PSRAM on the mainboard that most programs never touch, to give the PC 4 MB of memory. On an ESP32-P4 board (chapter 25) it's faster, and has more.
@@ -69,6 +73,6 @@ It doesn't use the shell's loader: it goes on with **BOOTSEL** (chapter 4), whic
 - Chapter 18: Picoware and RPPicoOS.
 - Each project's README, for its keys, the ROMs it wants and where they go.
 
-*From each project's README and its latest release, December 2026: Rogue 1.3.1, PicoCalc Doom 1.1, Frotz 1.3, pico-oric 1.1, pico-atom 1.3, pico-jupiter-ace 1.1, PicoC64 v61, Pico-386 0.4.2, PicoCalc x86 0.0.5, picocalc-nes 1.0, trs80 0.13-alpha, VirtualT 0.1-alpha2. zx-picocalc has no releases; its code is from November 2025. Pitman and Z-MIM from their posts on the forum.*
+*From each project's README and its latest release, December 2026: Rogue 1.3.1, PicoCalc Doom 1.1, Frotz 1.3, pico-oric 1.1, pico-atom 1.3, pico-jupiter-ace 1.1, PicoC64 v61, Pico-386 0.4.2, PicoCalc x86 0.0.5, picocalc-nes 1.0, trs80 0.13-alpha, VirtualT 0.1-alpha2. zx-picocalc has no releases; its code is from November 2025. Pitman, Z-MIM, both pokers and picocalc-pico8 from their posts on the forum, the last two of 11 and 12 December 2026.*
 
 *To check: which of these come back to the shell, and how; PicoCalc x86 and zx-picocalc from the shell.*

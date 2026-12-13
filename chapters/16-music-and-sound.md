@@ -14,7 +14,7 @@ The PicoCalc makes its sound the simplest way a Pico can. A program switches two
 
 ## Playing music
 
-To play the music you have, MP3s, FLACs and the rest, use simimod. PicoMite and Picoware can play music too (below).
+To play the music you have, MP3s, FLACs and the rest, use simimod. For a library of MP3s, or Bluetooth headphones, there's PicoPod. PicoMite and Picoware can play music too (below).
 
 ### simimod
 
@@ -48,10 +48,11 @@ Without a key or a tune for five minutes, simimod switches the PicoCalc off.
 
 ### Other players
 
+- **PicoPod**, by yashturkar, is a music player in the style of an iPod, for MP3s: songs, albums and artists to browse, covers, shuffle, repeat and a sleep timer. Its Bluetooth build, `PicoPod-Pico2W-Bluetooth.uf2`, also plays to Bluetooth headphones and speakers on a Pico 2 W, pairing them from its own Settings. Its author calls it an experimental alpha: [github.com/yashturkar/picopod](https://github.com/yashturkar/picopod).
 - **PicoMite** plays MP3, WAV, FLAC and MOD files, as above, from a program or straight from the prompt.
 - **Picoware** (chapter 18) has an MP3 and WAV player of its own.
 
-> **Bluetooth speakers and headphones.** As of December 2026, we know of no PicoCalc player that sends its sound to a Bluetooth speaker or headphones. The Pico 2 W's radio can do it, so it's a matter of someone writing one.
+> **Bluetooth speakers and headphones.** As of December 2026, PicoPod is the one PicoCalc player that sends its sound to a Bluetooth speaker or headphones, for MP3s only, and still as an experiment: it forgets the pairing each time it restarts.
 
 ## Making music
 
