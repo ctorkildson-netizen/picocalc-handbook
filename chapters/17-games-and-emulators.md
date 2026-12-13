@@ -1,0 +1,66 @@
+# Chapter 17: Games and emulators
+
+*Draft, 12 December 2026.*
+
+**Summary.** The PicoCalc plays games two ways. Some are ports: a game rewritten to run on the PicoCalc itself, such as Rogue or Colossal Cave Adventure. Others are emulators: a whole old computer or games console, recreated in software, running its own programs as it always did. This chapter is a map of both, from the classic games of the 1970s up to a 386 PC running DOS and Windows.
+
+## Before you start
+
+- **ROMs are yours to find.** An emulator needs the old machine's built-in software, its ROM, and most of those are still their makers' copyright. So nearly every emulator here comes without one, and its README says which files it wants and where they go. This book doesn't say where to get them.
+- **Games, too.** An emulator plays the old machine's games, from tape, disk or cartridge images on the card. Many are still someone's property; some have been released free by their owners, and the projects' pages point to those.
+- **Getting back to the shell.** Most of these were written before the shell, for pelrun's loader menu. Start them by name like any program (chapter 8). The ones that know about the shell say how to go back, such as **Ctrl+Esc** or **F2**; for the rest, switch the PicoCalc off and on (chapter 4).
+- **Gamepads.** A few take a Bluetooth gamepad as well as the keyboard: pair it once with btpair (chapter 11).
+
+## Games
+
+**Rogue**, the 1980 dungeon game that gave a whole family of games its name, ported by Blair Leduc: [github.com/BlairLeduc/picocalc-rogue](https://github.com/BlairLeduc/picocalc-rogue). You explore a dungeon a level at a time, drawn in letters and symbols, looking for the Amulet of Yendor. The arrow keys move, and **y**, **u**, **b** and **n** move diagonally; **?** lists the commands. Saving ends the game, and coming back deletes the save, so each character has one life.
+
+**Text adventures.** Blair Leduc's port of Frotz plays Z-machine games, the format Infocom wrote its adventures in, from a folder `/Stories` on the card: [github.com/BlairLeduc/picocalc-frotz](https://github.com/BlairLeduc/picocalc-frotz). Infocom's own games belong to Microsoft today, but thousands of free ones, old and new, are at the [Interactive Fiction Archive](https://www.ifarchive.org/). And **Colossal Cave Adventure**, the first adventure game of all, from the 1970s, is ported by this book's authors from Eric S. Raymond's Open Adventure: [github.com/ctorkildson-netizen/picocalc-adventure](https://github.com/ctorkildson-netizen/picocalc-adventure). Type one or two words, such as `east` or `get lamp`.
+
+**Empire**, Chuck Simmons' 1987 war game: you and the computer each start with one city on a map of islands, and build armies, fleets and planes to take the world. Ported by this book's authors: [github.com/ctorkildson-netizen/picocalc-empire](https://github.com/ctorkildson-netizen/picocalc-empire). The map is smaller than the original's, 64 by 40, to fit the Pico's memory. It saves by itself every ten turns, and carries on from there next time.
+
+Empire and Colossal Cave Adventure keep their `.uf2` in the `bin` folder of their repositories, not on a Releases page.
+
+## Whole machines
+
+| Machine | Program | By | Board |
+|---|---|---|---|
+| Nintendo NES | [picocalc-nes](https://github.com/ctorkildson-netizen/shapones/releases) | ShapoNES by shapoco, ported by this book's authors | Pico 2 |
+| Commodore 64 | [PicoC64](https://github.com/geoffwolf98/PicoC64) | geoffwolf98 | Pico 2 W |
+| ZX Spectrum 48K | [zx-picocalc](https://github.com/rog77/zx-picocalc) | rog77, from antirez's zx2040 | Pico |
+| Oric-1 and Oric Atmos | [pico-oric](https://github.com/BlairLeduc/pico-oric) | Blair Leduc | Pico 2 |
+| Acorn Atom | [pico-atom](https://github.com/BlairLeduc/pico-atom) | Blair Leduc | Pico 2 |
+| Jupiter Ace | [pico-jupiter-ace](https://github.com/BlairLeduc/pico-jupiter-ace) | Blair Leduc | Pico 2 |
+| TRS-80 Model I | [trs80](https://github.com/ctorkildson-netizen/picocalc-trs80) | this book's authors | Pico 2 W |
+| TRS-80 Model 100, Tandy 200 | [VirtualT](https://github.com/ctorkildson-netizen/picocalc-virtualt) | VirtualT by Ken Pettit, ported by this book's authors | Pico 2 |
+| IBM PC (8086) | [PicoCalc x86](https://github.com/shtirlic/picocalc_x86) | shtirlic, from 8086tiny | Pico 2 |
+| 386 PC | [Pico-386](https://github.com/hexadevti/pico-386) | hexadevti, from tiny386 | Pico 2, or an ESP32-P4 |
+| Game Boy | inside Picoware (chapter 18) | jblanked | |
+| Commodore VIC-20 | inside RPPicoOS (chapter 18) | pbeffrey | |
+
+A few notes on them:
+
+- **The NES** plays Super Mario Bros., Mega Man and Zelda, with sound. ROMs go in `/nes`. `shapones_picocalc_bt.uf2` takes a Bluetooth gamepad too. **Ctrl+Esc** goes back to the shell.
+- **The Commodore 64** is the fullest of them: disks (`.d64`), cartridges, a true 1541 drive for games with fast loaders, PAL and NTSC, and Bluetooth gamepads. It grew from whatskenmaking's PicoCalc port of MCUME's C64.
+- **Blair Leduc's three British machines** each run the original ROMs in real time, with sound, tapes and snapshots. The Jupiter Ace is the odd one: it ran Forth instead of BASIC.
+- **The TRS-80 Model I** has Level II BASIC and two disk drives, and its 64-column screen fits the PicoCalc's across. **F2** goes back to the shell.
+- **The Model 100** was one of the first notebook computers, from 1983. VirtualT comes with 55 of its programs, tried and working.
+
+## A 386 PC
+
+Pico-386, by hexadevti, is a whole 386 PC with a VGA card and a Sound Blaster, built on the tiny386 emulator. It runs MS-DOS 6.22, FreeDOS 1.3, Windows 3.11 and DOS games, Doom and Prince of Persia among them. On a Pico 2, it uses the PicoCalc's own memory chip, the 8 MB of PSRAM on the mainboard that most programs never touch, to give the PC 4 MB of memory. On an ESP32-P4 board (chapter 25) it's faster, and has more.
+
+It comes with FreeDOS, ready to boot, and disks can be images on the card, or a folder or a `.zip` straight from it, so a game needs no installing. Snapshots save the running PC to start from next time.
+
+It doesn't use the shell's loader: it goes on with **BOOTSEL** (chapter 4), which replaces the loader and the shell, or with its own PicoMultiLoader. To see it first without changing anything, try it in a web browser at [386.hexadevit.com](https://386.hexadevit.com/).
+
+## Going further
+
+- Chapter 4: BOOTSEL, and the loader.
+- Chapter 11: Bluetooth gamepads.
+- Chapter 18: Picoware and RPPicoOS.
+- Each project's README, for its keys, the ROMs it wants and where they go.
+
+*From each project's README and its latest release, December 2026: Rogue 1.3.1, Frotz 1.3, pico-oric 1.1, pico-atom 1.3, pico-jupiter-ace 1.1, PicoC64 v61, Pico-386 0.4.2, PicoCalc x86 0.0.5, picocalc-nes 1.0, trs80 0.13-alpha, VirtualT 0.1-alpha2. zx-picocalc has no releases; its code is from November 2025.*
+
+*To check: which of these come back to the shell, and how; PicoCalc x86 and zx-picocalc from the shell.*
