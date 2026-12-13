@@ -25,6 +25,7 @@ A free handbook for the [ClockworkPi PicoCalc](https://www.clockworkpi.com/picoc
 | 11 | [Bluetooth](chapters/11-bluetooth.md) |
 | 12 | [Screenshots](chapters/12-screenshots.md) |
 | 13 | [Reaching other computers](chapters/13-reaching-other-computers.md) |
+| 14 | [Writing](chapters/14-writing.md) |
 | 18 | [Other systems](chapters/18-other-systems.md) |
 | B | [Troubleshooting](chapters/appendix-b-troubleshooting.md) |
 | D | [Where to find things](chapters/appendix-d-where-to-find-things.md) |
