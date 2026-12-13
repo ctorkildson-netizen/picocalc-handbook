@@ -25,7 +25,7 @@ The viewer opens with a list of the folder: folders first, then pictures, with a
 | **?** | the keys |
 | **Esc** | back to the list, and from the list, back to the shell |
 
-The release comes with a `samples` folder, with one picture of each kind. Photos taken with the camera on its side stand up by themselves.
+The release comes with a `samples` folder, with one picture of each kind. Photos taken in portrait or landscape are turned the right way up by themselves, from the note the camera keeps of which way it was held.
 
 ### Slide shows, and a picture frame
 
@@ -83,6 +83,7 @@ The first time you open a book, PicoPub takes a few seconds to get it ready, and
 
 - **[Project Gutenberg](https://www.gutenberg.org/)** has over 75,000 free ebooks whose copyright has run out in the United States. Each book comes in several kinds of EPUB; the one marked **no images, older E-readers** is the smallest, and the PicoCalc loses nothing by it.
 - **[Standard Ebooks](https://standardebooks.org/)** takes books from Project Gutenberg and others whose copyright has run out, and makes careful new editions of them, free.
+- **[Open Library](https://openlibrary.org/)**, run by the Internet Archive, has millions of books. Those whose copyright has run out can be downloaded as EPUBs; the ones it lends come locked, and won't open in PicoPub.
 - **Your own books**, if they're EPUBs without DRM. Many publishers and authors sell them that way. [Calibre](https://calibre-ebook.com/), a free program for computers, converts other unlocked formats to EPUB.
 
 Chapter 9 shows how to get them onto the card.
@@ -99,6 +100,4 @@ Chapter 9 shows how to get them onto the card.
 - Chapter 12: screenshots, which the viewer can show.
 - The README of each, for the details: [the viewer](https://github.com/ctorkildson-netizen/picocalc-viewer) (`VIEWER.TXT`) and [PicoPub](https://github.com/ctorkildson-netizen/picopub).
 
-*From the viewer's VIEWER.TXT (0.9.1-beta, 31 October 2026), PicoPub's README (1.0, 10 December 2026), the pages of Project Gutenberg, Standard Ebooks and Calibre, and astennumero's post on the forum, December 2026.*
-
-*To check: PicoPub opening at your page after switching off and on.*
+*From the viewer's VIEWER.TXT (0.9.1-beta, 31 October 2026), PicoPub's README (1.0, 10 December 2026), the pages of Project Gutenberg, Standard Ebooks and Calibre, and astennumero's post on the forum, December 2026. PicoPub opening at the page after switching off and on was checked by Chris in December 2026.*
