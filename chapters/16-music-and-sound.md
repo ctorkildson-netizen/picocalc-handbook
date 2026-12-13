@@ -10,9 +10,13 @@ The PicoCalc makes its sound the simplest way a Pico can. A program switches two
 
 - **The speakers**, each smaller than a fingernail, sit inside the top corners of the case, with no holes in front of them. They're fine for game sounds and a tune in a quiet room.
 - **Headphones** sound much better, and in stereo. Plug them into the socket on the top edge, which silences the speakers.
-- **The volume wheel**, at the top left corner, turns the sound up and down before it reaches either. With the wheel very low, one channel can drop out; turn it up, and the program's own volume down. At full volume, it costs a little battery.
+- **The volume wheel**, at the top left corner, turns the sound up and down. With the wheel very low, one channel can drop out; turn it up, and the program's own volume down. At full volume, it costs a little battery.
 
-## simimod
+## Playing music
+
+To play the music you have, MP3s, FLACs and the rest, use simimod. PicoMite and Picoware can play music too (below).
+
+### simimod
 
 simimod, by geoffwolf98, plays almost everything: tracker modules (`.mod`, `.s3m`, `.xm`, `.it`), Commodore 64 SID tunes (`.sid`), MIDI files (`.mid`), and recordings (`.mp3`, `.flac`, `.wav`). It shows the cover of an album when it can find one, and it has a tracker for writing music of its own (below).
 
@@ -23,7 +27,7 @@ simimod
 ```
 
 | Key | Does |
-|---|---|
+| --- | --- |
 | **Up** and **Down** | move in the list |
 | **Enter** | open a folder, or play |
 | **Esc** | up a folder; while playing, back to the list, still playing |
@@ -42,21 +46,21 @@ Without a key or a tune for five minutes, simimod switches the PicoCalc off.
 
 > **Why the first play of a big file waits.** The Pico has only 520 KB of memory. simimod copies a big module or a SoundFont into the Pico's spare flash memory the first time it plays it, which takes a few seconds a megabyte, and then plays from there. After another program has run, it may need to copy it again. It checks, so this is only ever a short wait.
 
-## Making music
-
-- **simimod's tracker.** **E** on a `.mod` opens it in an editor, and **Ctrl+N** starts a new one. A tracker is the music program of the Amiga and of 1990s games: a grid of notes, one column per instrument, scrolling up as it plays. The PicoCalc's keyboard becomes a piano keyboard, two rows to an octave. **Ctrl+S** saves, and **F5** shows the keys.
-- **PicoMite's PLAY.** In PicoMite (chapter 18), `PLAY TONE 440, 440` plays a note, `PLAY SOUND` up to four notes at once on each side in different waveforms, and `PLAY MP3`, `PLAY WAV`, `PLAY FLAC` and `PLAY MODFILE` play files from the card. A BASIC program can make its own music, and play it while the program goes on.
-
-## Other players
+### Other players
 
 - **PicoMite** plays MP3, WAV, FLAC and MOD files, as above, from a program or straight from the prompt.
 - **Picoware** (chapter 18) has an MP3 and WAV player of its own.
 
 > **Bluetooth speakers and headphones.** As of December 2026, we know of no PicoCalc player that sends its sound to a Bluetooth speaker or headphones. The Pico 2 W's radio can do it, so it's a matter of someone writing one.
 
+## Making music
+
+- **simimod's tracker.** **E** on a `.mod` opens it in an editor, and **Ctrl+N** starts a new one. A tracker is the music program of the Amiga and of 1990s games: a grid of notes, one column per instrument, scrolling up as it plays. The PicoCalc's keyboard becomes a piano keyboard, two rows to an octave. **Ctrl+S** saves, and **F5** shows the keys.
+- **PicoMite's PLAY.** In PicoMite (chapter 18), `PLAY TONE 440, 440` plays a note, `PLAY SOUND` up to four notes at once on each side in different waveforms, and `PLAY MP3`, `PLAY WAV`, `PLAY FLAC` and `PLAY MODFILE` play files from the card. A BASIC program can make its own music, and play it while the program goes on.
+
 ## Which formats to use
 
-The PicoCalc's sound can't tell a FLAC from a good MP3, so if card space matters, MP3 is the one to use. A FLAC is four or five times the size. To make an MP3 from a FLAC on a computer with ffmpeg:
+The PicoCalc's sound capability can't distinguish a FLAC from a good MP3, so if card space matters, MP3 is the one to use. A FLAC is four or five times the size. To make an MP3 from a FLAC on a computer with ffmpeg:
 
 ```
 ffmpeg -i "song.flac" -b:a 192k "song.mp3"
