@@ -115,7 +115,7 @@ Without a `TZ` line, the PicoCalc shows UTC. Names of places, such as `America/L
 
 The clock keeps going while programs run and through a `reboot`, but switching the PicoCalc off loses it. Then `ntp` in `/etc/profile` sets it again the next time you switch on, if there's Wi-Fi about.
 
-To keep the time with the power off, fit a clock chip: a DS3231 module, a few dollars, on the side connector. Chapter 27 shows how. With one fitted, the shell reads the time from it at power-on and writes the network's time to it, so a PicoCalc away from Wi-Fi still knows the time. The chip drifts a few seconds a month; `ntp -f` now and then puts it right.
+To keep the time with the power off, fit a clock chip: a DS3231 module, a few dollars, on the side connector. Chapter 27 shows how. It takes two of the connector's pins, GP4 and GP5, and answers on them at address 0x68. Another module that talks the same way (I²C) can share those two pins, as long as it answers at a different address; anything that uses GP4 or GP5 another way, such as a serial device, can't be fitted alongside it. With one fitted, the shell reads the time from it at power-on and writes the network's time to it, so a PicoCalc away from Wi-Fi still knows the time. The chip drifts a few seconds a month; `ntp -f` now and then puts it right.
 
 With a clock chip, change the `ntp` line in `/etc/profile` so the network is used only when the chip has lost the time:
 
@@ -145,5 +145,3 @@ date > /dev/null || ntp || echo set the clock: date mmddHHMM
 - The shell's user guide, under `ntp` and `date`, for every detail.
 
 *From the shell's user guide for version 1.3 (November 2026). The iPhone setting is Apple's name for it as of December 2026.*
-
-*To check: the ntp.cfg steps and `ntp` on a Pico 2 W, start to finish.*
