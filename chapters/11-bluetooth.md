@@ -11,7 +11,7 @@ Bluetooth is short-range radio for linking two devices directly, with no cable a
 - **A keyboard.** For writing in Diamond or working in calcterm, a full-size or folding Bluetooth keyboard is far quicker than the PicoCalc's own. The two work at once, so you can still reach for the built-in one.
 - **A mouse,** for the programs that can use one, and a keyboard's own trackpad works as one too.
 - **A gamepad,** for games and emulators that look for one.
-- **Speakers and headphones,** in the music players that support them (chapter 16).
+- **Speakers and headphones,** one day: as of December 2026, no PicoCalc music player sends sound to them yet (chapter 16).
 
 It's up to each program whether it uses Bluetooth, and most don't yet. The shell itself doesn't: at the shell prompt, use the PicoCalc's keyboard. Programs that do, as of December 2026, include calcterm and Diamond. They're built on the same shared piece, from picocalc-extras, so a keyboard paired once works in every one; each program's README says whether it uses Bluetooth.
 
@@ -65,7 +65,7 @@ The Pico 2 W has one small radio chip, and Wi-Fi and Bluetooth share it. That's 
 
 - Chapter 13: calcterm, with a Bluetooth keyboard.
 - Chapter 14: Diamond, which is where a real keyboard pays off most.
-- Chapter 16: Bluetooth speakers.
+- Chapter 16: music and sound.
 - The README in picocalc-extras' `bluetooth` folder, for programmers who want Bluetooth in their own programs (chapter 21).
 
 *From picocalc-extras' Bluetooth README and calcterm's README, December 2026. Pairing the K380 and the ProtoArc keyboard with btpair, and using them in calcterm and Diamond, was done by Chris in November 2026.*
