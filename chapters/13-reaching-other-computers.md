@@ -124,7 +124,7 @@ To start an SSH server on a computer:
 
 - **Ubuntu and its relatives:** `sudo apt install -y openssh-server && sudo systemctl enable --now ssh`
 - **Windows 11:** in Settings, under **System**, **Optional features**, add **OpenSSH Server**, then start it from an administrator's PowerShell with `Start-Service sshd`.
-- **Mac:** in System Settings, under **General**, **Sharing**, turn on **Remote Login**.
+- **Mac:** in System Settings, under **General**, **Sharing**, turn on **Remote Login**; on macOS 12 Monterey and earlier, it's in **System Preferences**, under Sharing.
 
 Two limits, as of calcterm 0.6: it logs in with a password, not with a key; and it can't reach a computer that offers only the newest kind of key, ed25519. The three above offer older kinds as well, so they work.
 
@@ -136,7 +136,7 @@ Telnet is SSH's ancestor, and sends everything as it is, password included. Keep
 
 Before the web, people dialled each other's computers: bulletin board systems, run from spare bedrooms, with messages, files and games. Hundreds still run, and most now answer telnet instead of the phone. The [Telnet BBS Guide](https://www.telnetbbsguide.com/) lists over a thousand, with their addresses and ports, and adds new ones every month.
 
-Choose one, and in calcterm type its address and port at **Type an address...**: `bbs.example.org:2323`, say. Most boards ask you to make an account the first time.
+Choose one, and in calcterm type its address and port at **Type an address...**: `bbs.example.org:2323`, say. Most boards ask you to make an account the first time. Many answer SSH as well, which the guide also lists: use the `name@address` form, with the name the board asks for.
 
 BBSes are drawn for an 80-column screen, so press **Alt+F1** for 80 columns first. calcterm draws their ANSI art, the coloured blocks and shading, whether it comes in today's UTF-8 or in the IBM PC's own characters, which many boards still send. Their screens are 25 rows, and the PicoCalc has 32, so the bottom few rows are often left empty.
 
@@ -179,6 +179,6 @@ If calcterm's SSH won't connect, sshprobe says at which step it failed. It's an 
 - Chapter 12: screenshots, with Alt+F4.
 - calcterm's [README](https://github.com/ctorkildson-netizen/calcterm#readme), for the rest of the keys and the setup menu, the Linux details, and a telnet server.
 
-*From calcterm's README and the release notes for 0.6-alpha (28 November 2026), and the sources of picocalc-extras' ping and sshprobe (v2.7), December 2026. calcterm's SSH was tried against Ubuntu's OpenSSH and Windows 11's, and a BBS by telnet by Chris in December 2026.*
+*From calcterm's README and the release notes for 0.6-alpha (28 November 2026), and the sources of picocalc-extras' ping and sshprobe (v2.7), December 2026. calcterm's SSH was tried against Ubuntu's OpenSSH and Windows 11's, and a BBS by SSH by Chris in December 2026.*
 
 *To check: the Mac and Windows quick tests; the Raspberry Pi wiring; the Mac's Remote Login with calcterm.*
