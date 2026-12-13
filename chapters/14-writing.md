@@ -2,14 +2,14 @@
 
 *Draft, 12 December 2026.*
 
-**Summary.** The PicoCalc has an editor wherever you are: one built into the shell, word processors started from it, and one inside each of the other systems in chapter 18. This chapter takes them in that order, says how to get out of each, and keeps to the ones that save ordinary text files, which any computer can read.
+**Summary.** The PicoCalc has an editor that can be used wherever you are: one built into the shell, word processors started from it, and one inside each of the other systems in chapter 18. This chapter takes them in that order, says how to get out of each, and keeps to the ones that save ordinary text files, which any computer can read.
 
 ## Which one
 
 | You want to | Use |
-|---|---|
-| change a settings file, or write a short script | the shell's own editor: `vi`, or `EDIT` in the DOS flavour |
-| write notes, letters or a long piece | Diamond, or mothpad |
+| --- | --- |
+| change a settings file, or write a short script, or make a note | the shell's own editor: `vi`, or `EDIT` in the DOS flavour |
+| write notes, letters or a long piece with text formatting | Diamond, or mothpad |
 | write a program in PicoMite, MicroPython, zeptoforth or uLisp | that system's own editor |
 | work on a Luckfox Lyra | micro, which comes with it |
 
@@ -28,8 +28,9 @@ vi /etc/profile
 vi starts in **normal mode**, where keys are commands. **i** switches to **insert mode**, where they type; **Esc** goes back. The bottom line says which mode you're in. These few are enough to get going:
 
 | Keys | Do |
-|---|---|
+| --- | --- |
 | **i** | start typing, before the cursor |
+| **a** | start typing, after the cursor |
 | **o** | start typing on a new line below |
 | **Esc** | stop typing |
 | arrows | move |
@@ -41,6 +42,8 @@ vi starts in **normal mode**, where keys are commands. **i** switches to **inser
 | `:q!` then **Enter** | leave without saving |
 
 Lines longer than the screen don't wrap: the view slides sideways to follow the cursor. `view file`, or `vi -R`, opens a file without letting it be changed. The shell's user guide has the rest of vi's keys.
+
+> **Coming from vi?** The shell's vi follows the original's keys, counts included (`3dd`, `12G`), and borrows three things from Vim: visual mode, with **v** and **V**; undo as many times as you like; and **Ctrl+R** to redo. Of the colon commands, it has `:w`, `:q`, `:wq`, `:x` and `:q!`, line numbers and ranges, and `:d`, `:s`, `:m` and `:t`. It leaves out `:e`, `:r`, `:!` and `:set`, named registers and macros, and tag files. It has no marks of your own, only the one that **\`** and **'** use to jump back. Long lines scroll sideways instead of wrapping, and a file can be at most 64 KB.
 
 > **Lost in vi?** Press **Esc** a couple of times, then type `:q!` and **Enter**. You're out, and the file is as it was.
 
@@ -62,7 +65,7 @@ These are programs in `/pico2-apps`, started by name like any other (chapter 8).
 
 ### Diamond
 
-Diamond is a word processor with WordStar's keys, for writing at length. It's by this book's authors. It saves documents as Markdown, a plain text file in which `**bold**` means bold and `# Title` a heading, so anything can read them. While you write, the marks are hidden: bold shows as bold, and headings in colour.
+Diamond is a word processor with WordStar's keys, for writing formatted text at length. It's by this book's authors. It saves documents as [Markdown](https://www.markdownguide.org/), a plain text file in which `**bold**` means bold and `# Title` a heading, so anything can read them. While you write, the marks are hidden: bold shows as bold, and headings in colour.
 
 Get `diamond.uf2` from the Releases page of [Diamond](https://github.com/ctorkildson-netizen/diamond), make a folder `/documents` on the card, and copy `welcome.md` into it from the `testdocs` folder of Diamond's repository. Then:
 
@@ -73,7 +76,7 @@ diamond
 Open `welcome.md`: it's a short tutorial, read in Diamond itself. The keys you need first:
 
 | Keys | Do |
-|---|---|
+| --- | --- |
 | **Ctrl+K**, then **S** | save, and carry on |
 | **Ctrl+K**, then **X** | save, and go back to the shell |
 | **Ctrl+K**, then **Q** | close without saving |
@@ -89,7 +92,7 @@ Diamond keeps the previous version of each document as a `.bak` file when it sav
 mothpad, by brackishmeadows, is an editor in the style of Windows Notepad: you type, and the menus are on **F1** to **F4**. **F5** opens a small calculator. Get `mothpad_pico.uf2` from the Releases page of [mothpad](https://github.com/brackishmeadows/mothpad) and start it with `mothpad_pico`.
 
 | Keys | Do |
-|---|---|
+| --- | --- |
 | **Ctrl+S** | save |
 | **Ctrl+O** | open, from a list of the card's files |
 | **Ctrl+F** | find |
@@ -104,12 +107,12 @@ Each of the systems in chapter 18 has its own editor, made for writing programs 
 
 - **PicoMite (MMBasic).** `EDIT` opens the program in memory in a full-screen editor. **F1** saves, **F2** saves and runs it, and **Esc** leaves without saving. **Ctrl+Q** does what F1 does.
 - **MicroPython.** In zenodante's builds, `edit("notes.txt")` opens a file in pye, a small editor for MicroPython. **Ctrl+S** saves, and **Ctrl+Q** or **Esc** leaves.
-- **zeptoforth.** zeptoed edits files on the card, with several open at once. It's loaded once from a computer, and then the word `zed` opens a file by its path; zeptoforth's PicoCalc guide shows both. **Ctrl+W** saves, **Ctrl+V** leaves, and **Ctrl+?** shows the keys.
+- **zeptoforth.** zeptoed edits files on the card, and can have several open at once. It's loaded once from a computer, and then the word `zed` opens a file by its path; zeptoforth's PicoCalc guide shows both. **Ctrl+W** saves, **Ctrl+V** leaves, and **Ctrl+?** shows the keys.
 - **uLisp.** The PicoCalc version has a line editor built in. PicoEdit, announced on the forum in February 2026, is a full-screen editor for it: a separate `.uf2` of uLisp for the Pico 2, which can run a line, a selection or the whole program from inside the editor. It's at [github.com/ErsatzMoco/ulisp-picoedit](https://github.com/ErsatzMoco/ulisp-picoedit).
 
 ## On a Luckfox Lyra
 
-A Lyra in place of the Pico runs Linux (chapter 18), and Linux has editors to spare. LyraCalc OS comes with **micro**, an easy editor with the usual keys (**Ctrl+S** saves, **Ctrl+Q** leaves) that colours program code and checks it each time you save. Its `apps` command installs any other Ubuntu program over the network: **nano**, the plainest of them, or **WordGrinder**, a word processor that works in a terminal.
+A Lyra in place of the Pico runs Linux (chapter 18), and Linux has editors to spare. LyraCalc OS comes with **micro**, an easy editor with the usual keys (**Ctrl+S** saves, **Ctrl+Q** leaves) that colours program code and checks it each time you save. Its `apps` command installs any other Ubuntu program over the network. For example, **nano**, the plainest editor of them, or **WordGrinder**, a word processor that works in a terminal.
 
 ## Going further
 
