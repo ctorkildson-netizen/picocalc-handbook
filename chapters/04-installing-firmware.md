@@ -76,6 +76,8 @@ Turn the PicoCalc off and on again. You should see the shell's prompt.
 
 The BASIC this book uses from here on is BBC BASIC, and it starts from the shell like any other program. Download `bbcbasic.uf2` from the Releases page of [our PicoBB fork](https://github.com/ctorkildson-netizen/picobb/releases), copy it into `/pico2-apps/`, and type `bbcbasic`. Try `PRINT "Hello"` to see it work.
 
+From the same page, unzip `bbcbasic-card.zip` onto the card as well. It makes a folder, `/bbcbasic`, with BBC BASIC's libraries and over forty example programs, games among them. Try one with `CHAIN "/bbcbasic/examples/wumpus"`.
+
 `bbcbasic name` runs the program saved as `name.bbc` and offers to go back to the shell when it ends. **Ctrl+Esc** goes back at any time, asking first if the program in memory has changes not saved. Appendix H sets out what's different from PicoMite.
 
 It's Memotech-Bill's PicoBB, with changes for the shell that we've offered back to him. When he takes them, this will point at his own releases.
