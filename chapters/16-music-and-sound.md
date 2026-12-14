@@ -37,8 +37,9 @@ simimod
 | **S** | find a name |
 | **F5** | the keys, for the screen you're on |
 | **Shift+O** | switch off |
+| **Shift+M** | Back to the shell |
 
-Without a key or a tune for five minutes, simimod switches the PicoCalc off.
+Without a key or a tune for five minutes, simimod switches the PicoCalc off. Through headphones, it plays in stereo.
 
 **MIDI** files hold notes, not sounds: the sounds come from a SoundFont, a `.sf2` file. simimod has a plain one of its own, and a better one, up to about 1.9 MB, can go in the `SIMIMOD` folder. Its README suggests some.
 
@@ -76,6 +77,4 @@ simimod plays both, so there's nothing to convert unless you want the room. Chap
 - Chapter 18: PicoMite and Picoware.
 - simimod's [README](https://github.com/geoffwolf98/simimod#readme), for every key, the tracker's effects, and how its sound works.
 
-*From simimod's README (0.12.1, 4 December 2026), PicoMite's manual, and the forum's "Music on the PicoCalc" thread, December 2026.*
-
-*To check: simimod from the shell, and where its Shift+M goes; the headphones in stereo.*
+*From simimod's README (0.12.1, 4 December 2026), PicoMite's manual, and the forum's "Music on the PicoCalc" thread, December 2026; simimod 0.12.1 tried on a PicoCalc, from the shell and through headphones.*
