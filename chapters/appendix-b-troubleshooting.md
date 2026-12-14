@@ -55,7 +55,7 @@ Power, the Pico, the PC and the card: the problems people meet in their first ho
 
 **What's going on.** The Pico isn't pushed fully into its socket, so some of its pins don't connect.
 
-**What to do.** Switch off, open the back, and press the Pico firmly and evenly into the socket along its whole length. If it has to come out, rock it gently from end to end rather than levering one side.
+**What to do.** Switch off, open the back, lift the mainboard out, and press the Pico firmly and evenly into the socket along its whole length. If it has to come out, rock it gently from end to end rather than levering one side. Never press on the Pico with the board still in the case: the pressure goes straight through to the screen and can crack it.
 
 *New, 7 Dec 2026, from the forum notes (rikiwarren, May 2025).*
 
@@ -121,7 +121,7 @@ The batteries, the charging light and the power button.
 
 **What's going on.** Very light backgrounds (above about 240 out of 255 in each colour) show bright horizontal bands on the screen, though not in screenshots. Several owners see it. The likeliest cause is the screen's start-up voltage settings, which programs copy from other screens.
 
-**What to do.** Nothing yet, beyond using a slightly darker background: PicoPub's light page is 245, 244, 238.
+**What to do.** Nothing yet, beyond keeping at least one of red, green and blue below about 240. For instance, PicoPub's light page is 245, 244, 238 (red, green, blue): an off-white whose blue is just under the line.
 
 *New, 7 Dec 2026, from the forum notes (maple, Nov 2025). To check: whether PicoPub's light page bands on Chris's screen.*
 
@@ -151,9 +151,9 @@ The batteries, the charging light and the power button.
 
 ### A screw thread has broken in a 3D-printed back
 
-**What's going on.** The screw insert was forced into a printed part made slightly too small.
+**What's going on.** The screw insert, a threaded brass sleeve melted into the plastic (a heat-set insert), was set into a printed part made slightly too small.
 
-**What to do.** Glue the insert back and reinforce it, or ask the back's maker for a replacement.
+**What to do.** Glue the insert back and reinforce it, or ask the back's maker (whoever designed or sold it: ClockworkPi's own back is moulded, not printed) for a replacement.
 
 *New, 7 Dec 2026, from the forum notes (Dec 2025).*
 
@@ -218,7 +218,7 @@ If the line still won't run, split it in two at a colon and see which half the e
 
 **What's going on.** `CLS` blanks the whole screen, and the screen is slow enough (tens of milliseconds for all of it) that you see the blank before the new picture arrives.
 
-**What to do.** Don't clear and redraw everything. Draw over the old picture, or redraw only the parts that changed. On a Pico 2 there's memory enough to draw into a frame buffer first and copy it to the screen in one go.
+**What to do.** For the programmer, don't clear and redraw everything. Draw over the old picture, or redraw only the parts that changed. On a Pico 2 there's memory enough to draw into a frame buffer first and copy it to the screen in one go.
 
 *New, 7 Dec 2026, from the forum notes (UtahPilot, DigitalDreams, maple, picouser, Apr 2026).*
 

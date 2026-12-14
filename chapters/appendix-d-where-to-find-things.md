@@ -33,7 +33,19 @@ The book's two authors wrote these, and they're described like everyone else's.
 | Diamond | word processor | [github.com/ctorkildson-netizen/diamond](https://github.com/ctorkildson-netizen/diamond) |
 | PicoPub | ebook reader | [github.com/ctorkildson-netizen/picopub](https://github.com/ctorkildson-netizen/picopub) |
 | viewer | picture viewer | [github.com/ctorkildson-netizen/picocalc-viewer](https://github.com/ctorkildson-netizen/picocalc-viewer) |
+| BBC BASIC | Memotech-Bill's PicoBB, set up to start from the shell, with a card kit of libraries and examples | [github.com/ctorkildson-netizen/PicoBB/releases](https://github.com/ctorkildson-netizen/PicoBB/releases) (chapter 4) |
+| Empire | the strategy game of conquest, in Chuck Simmons' version | [github.com/ctorkildson-netizen/picocalc-empire/releases](https://github.com/ctorkildson-netizen/picocalc-empire/releases) (chapter 17) |
+| Adventure | Colossal Cave, the first text adventure | [github.com/ctorkildson-netizen/picocalc-adventure/releases](https://github.com/ctorkildson-netizen/picocalc-adventure/releases) (chapter 17) |
 | picocalc-extras | shared pieces for programmers: the clock, the network, SSH, Bluetooth, screenshots | [github.com/ctorkildson-netizen/picocalc-extras](https://github.com/ctorkildson-netizen/picocalc-extras) (chapter 22) |
+
+## BBC BASIC's guides
+
+- **The tutorial:** Peter Nairn's [An Introduction to Programming](https://www.bbcbasic.co.uk/bbcsdl/tutorial/), for someone who has never programmed.
+- **The manual:** R.T. Russell's [BBC BASIC for SDL 2.0](https://www.bbcbasic.co.uk/bbcsdl/manual/) manual, the full reference.
+- **PicoBB's notes:** Memotech-Bill's [BBC BASIC on the Raspberry Pi Pico Family](https://memotech-bill.github.io/PicoBB/), what's different on a Pico.
+- **PicoBB itself:** [github.com/Memotech-Bill/PicoBB](https://github.com/Memotech-Bill/PicoBB), the original that our build follows.
+
+Appendix I says which to read for what.
 
 ## Other systems and programs
 
