@@ -87,7 +87,7 @@ Boards don't agree on how they label TX and RX, so if nothing comes through, swa
 
 A clock chip (chapter 10) uses GP4 and GP5 too, so the two can't be fitted together.
 
-> **A Raspberry Pi, with no board at all.** A Raspberry Pi's serial pins work at 3.3 volts, as the PicoCalc's do, so three wires are enough: the Pi's pin 6 (ground) to hole 8, the Pi's pin 8 (it sends) to hole 5, and the Pi's pin 10 (it listens) to hole 4. Leave the power pins unconnected. On the Pi, `sudo raspi-config`, then **Interface Options**, **Serial Port**, and answer yes to a login shell over serial. After a reboot, press Enter in calcterm for the Pi's login prompt.
+> **A Raspberry Pi, with no board at all.** A Raspberry Pi's serial pins work at 3.3 volts, as the PicoCalc's do, so three wires are enough: the Pi's pin 6 (ground) to hole 8, the Pi's pin 8 (it sends) to hole 5, and the Pi's pin 10 (it listens) to hole 4. Leave the power pins unconnected. On the Pi, `sudo raspi-config`, then **Interface Options**, **Serial Port**, and answer yes to a login shell over serial. After a reboot, press Enter in calcterm for the Pi's login prompt. Count the pins carefully: on a Pi 400 they're on the back edge and easy to miscount from behind, so type `pinout` on the Pi first, which draws them the way round they really are.
 
 ## Over Wi-Fi: telnet and SSH
 
@@ -179,6 +179,4 @@ If calcterm's SSH won't connect, sshprobe says at which step it failed. It's an 
 - Chapter 12: screenshots, with Alt+F4.
 - calcterm's [README](https://github.com/ctorkildson-netizen/calcterm#readme), for the rest of the keys and the setup menu, the Linux details, and a telnet server.
 
-*From calcterm's README and the release notes for 0.6-alpha (28 November 2026), and the sources of picocalc-extras' ping and sshprobe (v2.7), December 2026. calcterm's SSH was tried against Ubuntu's OpenSSH and Windows 11's, a BBS by both telnet and SSH, and a Mac on macOS 12 Monterey, which was tried by cable too, by Chris in December 2026.*
-
-*To check: the Raspberry Pi wiring.*
+*From calcterm's README and the release notes for 0.6-alpha (28 November 2026), and the sources of picocalc-extras' ping and sshprobe (v2.7), December 2026. calcterm's SSH was tried against Ubuntu's OpenSSH and Windows 11's, a BBS by both telnet and SSH, and a Mac on macOS 12 Monterey, which was tried by cable too, and a Raspberry Pi 400 on the side connector, by Chris in December 2026.*
