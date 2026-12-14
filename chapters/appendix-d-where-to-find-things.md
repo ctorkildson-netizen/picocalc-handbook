@@ -18,22 +18,22 @@ The places this book sends you, in one list. Addresses change; if one has moved,
 
 - **The shell,** by Blair Leduc: [github.com/BlairLeduc/picocalc-shell](https://github.com/BlairLeduc/picocalc-shell). Its `docs` folder has the user guides for both flavours (chapter 7).
 - **UF2 Loader,** by pelrun: [github.com/pelrun/uf2loader](https://github.com/pelrun/uf2loader) (chapter 4).
-- **The PicoCalc text starter,** Blair Leduc's drivers for programmers: [github.com/BlairLeduc/picocalc-text-starter](https://github.com/BlairLeduc/picocalc-text-starter) (chapter 20).
-- **Raspberry Pi's documentation for the Pico:** [raspberrypi.com/documentation/microcontrollers](https://www.raspberrypi.com/documentation/microcontrollers/). The boards, the chips, and the Pico SDK (chapter 19).
+- **The PicoCalc text starter,** Blair Leduc's drivers for programmers: [github.com/BlairLeduc/picocalc-text-starter](https://github.com/BlairLeduc/picocalc-text-starter) (chapter 21).
+- **Raspberry Pi's documentation for the Pico:** [raspberrypi.com/documentation/microcontrollers](https://www.raspberrypi.com/documentation/microcontrollers/). The boards, the chips, and the Pico SDK (chapter 20).
 
 ## Our programs
 
 The book's two authors wrote these, and they're described like everyone else's.
 
 | Program | What it does | Where |
-|---|---|---|
+| --- | --- | --- |
 | calcterm | terminal: serial, telnet, SSH, ZMODEM | [github.com/ctorkildson-netizen/calcterm](https://github.com/ctorkildson-netizen/calcterm) |
 | calcftp | FTP server for the card | [github.com/ctorkildson-netizen/calcftp](https://github.com/ctorkildson-netizen/calcftp) |
 | calczip | `unzip` and `zip` | [github.com/ctorkildson-netizen/calczip](https://github.com/ctorkildson-netizen/calczip) |
 | Diamond | word processor | [github.com/ctorkildson-netizen/diamond](https://github.com/ctorkildson-netizen/diamond) |
 | PicoPub | ebook reader | [github.com/ctorkildson-netizen/picopub](https://github.com/ctorkildson-netizen/picopub) |
 | viewer | picture viewer | [github.com/ctorkildson-netizen/picocalc-viewer](https://github.com/ctorkildson-netizen/picocalc-viewer) |
-| picocalc-extras | shared pieces for programmers: the clock, the network, SSH, Bluetooth, screenshots | [github.com/ctorkildson-netizen/picocalc-extras](https://github.com/ctorkildson-netizen/picocalc-extras) (chapter 21) |
+| picocalc-extras | shared pieces for programmers: the clock, the network, SSH, Bluetooth, screenshots | [github.com/ctorkildson-netizen/picocalc-extras](https://github.com/ctorkildson-netizen/picocalc-extras) (chapter 22) |
 
 ## Other systems and programs
 
@@ -41,7 +41,7 @@ Chapter 18 links each of the other systems to its own home, and Part 3 does the 
 
 ## Testing without a PicoCalc
 
-- **PicoCalcEmu,** by Antonio, of Scalar Soft: [scalarcalc.itch.io/picocalc-emulator](https://scalarcalc.itch.io/picocalc-emulator). News of each version goes to the forum's [Pico Calc Emulator](https://forum.clockworkpi.com/t/pico-calc-emulator/20856) thread (chapter 22).
+- **PicoCalcEmu,** by Antonio, of Scalar Soft: [scalarcalc.itch.io/picocalc-emulator](https://scalarcalc.itch.io/picocalc-emulator). News of each version goes to the forum's [Pico Calc Emulator](https://forum.clockworkpi.com/t/pico-calc-emulator/20856) thread (chapter 23).
 
 ## Things to read
 

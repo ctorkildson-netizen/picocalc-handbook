@@ -42,12 +42,12 @@ A foreword, 27 chapters in five parts, and eight appendices. Numbers may still m
 
 ### Part 4 — Writing your own
 
-- **19. Setting up.** The Pico SDK, building a first program, putting it on the card.
-- **20. The text starter.** A tour of Blair's drivers: screen, keyboard, SD, audio.
-- **21. picocalc-extras.** The shared pieces: clock, network, SSH, Bluetooth, screenshots.
-- **22. Testing without the hardware.** PicoCalcEmu and its headless runner, said plainly up front: it's Antonio's, closed source and paid (with a free demo), and we use it because nothing open does the job as well today. Any open alternatives, with what they can and can't do. Nothing else in the book requires it: every program can be tried on a real PicoCalc instead.
-- **23. House rules.** The keys every program shares, version numbers, releases.
-- **24. Giving back.** Pull requests and patches upstream.
+- **19. Writing in BASIC: Rail, three ways.** Chris's 1980 Commodore PET game, a railyard of trains that never stop, taken apart in its three versions side by side: the PET original squeezed into 8K with PEEKs and POKEs, the PicoMite port, and a BBC BASIC port. What each machine asked of it, what changed and why. Appendix H is the quick reference; this is the worked example.
+- **20. Setting up.** The Pico SDK, building a first program, putting it on the card.
+- **21. The text starter.** A tour of Blair's drivers: screen, keyboard, SD, audio.
+- **22. picocalc-extras.** The shared pieces: clock, network, SSH, Bluetooth, screenshots.
+- **23. Testing without the hardware.** PicoCalcEmu and its headless runner, said plainly up front: it's Antonio's, closed source and paid (with a free demo), and we use it because nothing open does the job as well today. Any open alternatives, with what they can and can't do. Nothing else in the book requires it: every program can be tried on a real PicoCalc instead.
+- **24. House rules and giving back.** The keys every program shares, version numbers, releases; then pull requests and patches upstream.
 
 ### Part 5 — Hardware
 

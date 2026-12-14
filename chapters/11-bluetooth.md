@@ -66,6 +66,6 @@ The Pico 2 W has one small radio chip, and Wi-Fi and Bluetooth share it. That's 
 - Chapter 13: calcterm, with a Bluetooth keyboard.
 - Chapter 14: Diamond, which is where a real keyboard pays off most.
 - Chapter 16: music and sound.
-- The README in picocalc-extras' `bluetooth` folder, for programmers who want Bluetooth in their own programs (chapter 21).
+- The README in picocalc-extras' `bluetooth` folder, for programmers who want Bluetooth in their own programs (chapter 22).
 
 *From picocalc-extras' Bluetooth README and calcterm's README, December 2026. Pairing the K380 and the ProtoArc keyboard with btpair, and using them in calcterm and Diamond, was done by Chris in November 2026.*

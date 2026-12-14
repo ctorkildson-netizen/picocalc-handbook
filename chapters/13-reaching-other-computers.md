@@ -169,7 +169,7 @@ password = your password
 command  = uname -a
 ```
 
-If calcterm's SSH won't connect, sshprobe says at which step it failed. It's an example for programmers too (chapter 21), which is why the password is in the file; delete the file when you're done.
+If calcterm's SSH won't connect, sshprobe says at which step it failed. It's an example for programmers too (chapter 22), which is why the password is in the file; delete the file when you're done.
 
 ## Going further
 
