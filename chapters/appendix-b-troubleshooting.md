@@ -32,7 +32,7 @@ Power, the Pico, the PC and the card: the problems people meet in their first ho
 **What to do.**
 
 - Use the lower port.
-- Try another cable. Many USB leads, especially ones that came with chargers, carry power but no data, and a PC can't see anything through them. Micro-USB leads seem to fail most often, perhaps because they come with the cheapest gadgets, so keep one you know works.
+- Try another cable. Many USB leads, especially ones that came with chargers, carry power but no data, and a PC can't see anything through them. Micro-USB leads seem to fail most often, perhaps because they come with the cheapest gadgets, so keep one you know works. With a drawer full of them, a USB cable tester (about $15) shows at a glance which ones carry data: test them all once and mark the good ones.
 - For BOOTSEL, hold the button down *before* plugging the lead in, and keep holding it until the drive appears.
 
 ### Reaching BOOTSEL with the case closed
