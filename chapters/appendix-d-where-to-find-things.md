@@ -41,7 +41,7 @@ Chapter 18 links each of the other systems to its own home, and Part 3 does the 
 
 ## Testing without a PicoCalc
 
-- **PicoCalcEmu,** by Antonio, of Scalar Soft: [scalarcalc.itch.io/picocalc-emulator](https://scalarcalc.itch.io/picocalc-emulator). News of each version goes to the forum's [Pico Calc Emulator](https://forum.clockworkpi.com/t/pico-calc-emulator/20856) thread (chapter 23).
+- **PicoCalcEmu,** by Antonio, of Scalar Soft: [scalarcalc.itch.io/picocalc-emulator](https://scalarcalc.itch.io/picocalc-emulator). News of each version goes to the forum's [PicoCalcEmu - A Great PicoCalc Emulator](https://forum.clockworkpi.com/t/picocalcemu-a-great-picocalc-emulator/24102) thread (chapter 23).
 
 ## Things to read
 
