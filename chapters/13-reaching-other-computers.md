@@ -28,7 +28,7 @@ These keys belong to calcterm itself; everything else goes to the other computer
 
 The setup menu has the port, the speed and the rest, each with a highlighted letter that changes it in one key. **Save these settings** keeps them in `/calcterm/calcterm.cfg`. **Q** quits calcterm and goes back to the shell.
 
-> **Ctrl on its own.** Tap Ctrl and let go, and the next key you press is a Ctrl key: a small `^` in the top-right corner shows it's waiting. It saves stretching across the PicoCalc's keyboard for Ctrl+C.
+> **Ctrl on its own.** Tap Ctrl and let go, and the next key you press is a Ctrl key: a small `^` in the top-right corner shows it's waiting. It saves stretching across the PicoCalc's keyboard for Ctrl+P.
 
 ## By cable: the USB-C socket
 
