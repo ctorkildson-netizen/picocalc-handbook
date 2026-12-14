@@ -9,7 +9,7 @@
 The Pico runs your programs; the keyboard chip runs the machine around them. It's always on while the PicoCalc has power, whatever the Pico is doing, which is why the green light by the screen (the chip's own) is on even when a program has stopped.
 
 - **The keys.** It scans the keyboard and keeps the last few presses in a queue until the Pico asks for them. The Pico has to ask; the chip never interrupts it.
-- **The backlights.** **Alt+<** dims the screen and **Alt+>** brightens it. **Alt+Space** steps the keyboard's light through its levels. The chip handles these itself, so they work in every program.
+- **The backlights.** **Alt+,** dims the screen and **Alt+.** brightens it. No Shift: the < and > printed on those keys are just a reminder of down and up. **Alt+Space** steps the keyboard's light through its levels. The chip handles these itself, so they work in every program.
 - **The batteries.** It works with the power chip to charge them, keeps the battery gauge, and runs the charging light. **Alt+B** flashes the light once, twice or three times for low, half and nearly full (chapter 1).
 - **The power button.** Hold it to switch on. A short press while the PicoCalc is on is passed to the Pico as a key, which a program may use; a long hold switches off, whatever the program is doing.
 - **Switching off when asked.** A program can tell the chip to switch the PicoCalc off after a few seconds. That's how PicoPub turns itself off after ten minutes without a key, and how the shell's `poweroff` works.
