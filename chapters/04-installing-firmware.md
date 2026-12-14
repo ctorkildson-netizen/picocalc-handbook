@@ -72,6 +72,14 @@ Then:
 
 Turn the PicoCalc off and on again. You should see the shell's prompt.
 
+## BBC BASIC, the first program to add
+
+The BASIC this book uses from here on is BBC BASIC, and it starts from the shell like any other program. Download `bbcbasic.uf2` from the Releases page of [our PicoBB fork](https://github.com/ctorkildson-netizen/picobb/releases/latest), copy it into `/pico2-apps/`, and type `bbcbasic`. Try `PRINT "Hello"` to see it work.
+
+`bbcbasic name` runs the program saved as `name.bbc` and offers to go back to the shell when it ends. **Ctrl+Esc** goes back at any time, asking first if the program in memory has changes not saved. Appendix H sets out what's different from PicoMite.
+
+It's Memotech-Bill's PicoBB, with changes for the shell that we've offered back to him. When he takes them, this will point at his own releases.
+
 ## Getting back to the shell
 
 - **From a program:** Ctrl+Esc, in many programs written for the shell.
