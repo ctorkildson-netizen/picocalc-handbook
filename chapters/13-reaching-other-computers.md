@@ -34,10 +34,10 @@ The setup menu has the port, the speed and the rest, each with a highlighted let
 
 The PicoCalc's USB-C socket is a serial port as well as the charger (chapter 2). calcterm uses it unless told otherwise, at 115200 bits a second, so a USB cable to another computer is all it takes.
 
-To see that it works, start calcterm and open a terminal program on the computer at the other end, at 115200. What you type at either end appears at the other.
+To see that it works, start calcterm and open a terminal program on the computer at the other end, at 115200. What you type at either end appears at the other. If no new port turns up, try another cable: many USB cables carry power but no data.
 
 - **Linux:** the port is `/dev/ttyUSB0` (`dmesg | tail` says for certain). Then `picocom -b 115200 /dev/ttyUSB0`, and Ctrl+A Ctrl+X leaves it. On Ubuntu, if the port disappears a moment after it appears, the service for braille displays has taken it: `sudo apt remove brltty`.
-- **Mac:** `ls /dev/cu.usbserial*` gives the port's name, then `screen /dev/cu.usbserial-110 115200` with that name. Ctrl+A, then K, then Y leaves it.
+- **Mac:** `ls /dev/cu.usbserial*` gives the port's name, then `screen /dev/cu.usbserial-1410 115200` with that name. Ctrl+A, then K, then Y leaves it. The driver is built in, at least from macOS 12 Monterey.
 - **Windows:** Device Manager, under **Ports (COM & LPT)**, shows the port as **USB-SERIAL CH340** with its COM number. In PuTTY, choose **Serial**, that COM port, and speed 115200.
 
 ### Logging in to Linux over the cable
@@ -179,6 +179,6 @@ If calcterm's SSH won't connect, sshprobe says at which step it failed. It's an 
 - Chapter 12: screenshots, with Alt+F4.
 - calcterm's [README](https://github.com/ctorkildson-netizen/calcterm#readme), for the rest of the keys and the setup menu, the Linux details, and a telnet server.
 
-*From calcterm's README and the release notes for 0.6-alpha (28 November 2026), and the sources of picocalc-extras' ping and sshprobe (v2.7), December 2026. calcterm's SSH was tried against Ubuntu's OpenSSH and Windows 11's, and a BBS by both telnet and SSH by Chris in December 2026.*
+*From calcterm's README and the release notes for 0.6-alpha (28 November 2026), and the sources of picocalc-extras' ping and sshprobe (v2.7), December 2026. calcterm's SSH was tried against Ubuntu's OpenSSH and Windows 11's, a BBS by both telnet and SSH, and a Mac on macOS 12 Monterey, which was tried by cable too, by Chris in December 2026.*
 
-*To check: the Mac and Windows quick tests; the Raspberry Pi wiring; the Mac's Remote Login with calcterm.*
+*To check: the Raspberry Pi wiring.*
