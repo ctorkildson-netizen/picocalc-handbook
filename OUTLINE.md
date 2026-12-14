@@ -66,3 +66,4 @@ A foreword, 27 chapters in five parts, and eight appendices. Numbers may still m
 - **F. Safety.** The 18650 cells: choosing, fitting, charging, storing.
 - **G. Theory of operation.** Where everything lives (boot ROM, flash, SRAM, PSRAM, the always-on registers, the card, the keyboard chip) and what survives a reset or a power-off; and "Where's my Ctrl-Alt-Del?": the ladder from a program's quit to BOOTSEL, and why a Pico can't be bricked.
 - **H. BBC BASIC and MMBasic.** For anyone moving between the two, in either direction: what each is built for, where they think differently, the everyday equivalents, and the traps.
+- **I. Learning BBC BASIC.** One table of contents across BBC BASIC's three guides (Nairn's tutorial, Russell's manual, PicoBB's notes), by what you want to do, with the PicoCalc's differences; then the tutorial chapter by chapter, noting only what differs on a PicoCalc.
