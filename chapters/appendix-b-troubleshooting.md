@@ -117,13 +117,13 @@ The batteries, the charging light and the power button.
 
 ## Screen and case
 
-### Bright bands on near-white backgrounds
+### Streaks beside text on light backgrounds
 
-**What's going on.** Very light backgrounds (above about 240 out of 255 in each colour) show bright horizontal bands on the screen, though not in screenshots. Several owners see it. The likeliest cause is the screen's start-up voltage settings, which programs copy from other screens.
+**What's going on.** On a light background, a row of the screen that holds dark text is brighter from the end of the text to the right edge, and the rows between lines of text look a shade darker, edge to edge. Screenshots don't show it: it's the screen, not the picture. Several owners see it. The likeliest cause is the screen's start-up voltage settings, which programs copy from other screens.
 
-**What to do.** Nothing yet, beyond keeping at least one of red, green and blue below about 240. For instance, PicoPub's light page is 245, 244, 238 (red, green, blue): an off-white whose blue is just under the line.
+**What to do.** Nothing sure yet. A slightly darker background isn't enough: PicoPub's light page is 245, 244, 238 (red, green, blue), and it streaks too.
 
-*New, 7 Dec 2026, from the forum notes (maple, Nov 2025). To check: whether PicoPub's light page bands on Chris's screen.*
+*New, 7 Dec 2026, from the forum notes (maple, Nov 2025). Seen on Chris's PicoCalc with PicoPub's light page, 14 Dec 2026.*
 
 ### Bright edges that fade after a while
 
