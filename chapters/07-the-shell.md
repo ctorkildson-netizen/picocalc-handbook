@@ -43,7 +43,7 @@ UNIX and Linux call a folder a **directory**, and the shell's messages do too. T
 ## Working with files
 
 | Command | Does |
-|---|---|
+| --- | --- |
 | `cat notes.txt` | shows a file, a long file keeps scrolling |
 | `more notes.txt` | shows a long file a screen at a time: **Space** for the next screen, **q** to stop |
 | `cp notes.txt old.txt` | copies a file. In this case notes.txt to old.txt |
@@ -89,7 +89,7 @@ That starts Blair's Oric emulator with the tape `game.tap` from the folder you'r
 ## The PicoCalc's own commands
 
 | Command | Does |
-|---|---|
+| --- | --- |
 | `battery` | how charged the batteries are, and `charging` when they are |
 | `backlight` | the screen's and keyboard's brightness; `backlight 200` sets the screen's, `backlight kbd 0` turns the keyboard's off |
 | `info` | the shell's version, the Pico, its memory, the clock, the keyboard's BIOS (chapter 6), the card and the battery |
@@ -125,13 +125,11 @@ The shell's editor, `vi`, is all you need to make the file. It's an old UNIX edi
    ```
    mkdir -p /etc
    ```
-
 2. Open the file in vi:
 
    ```
    vi /etc/profile
    ```
-
 3. Press **i**. vi is now ready for typing (the bottom line says so). This command puts vi in insert mode.
 4. Type the lines above, pressing **Enter** at the end of each.
 5. Press **Esc** to stop typing.
@@ -155,7 +153,7 @@ If vi gets confusing, **Esc**, then `:q!` and **Enter** leaves without saving, a
 The shell comes in two flavours, chosen when you install it (chapter 4). Everything in this chapter is the UNIX flavour. The DOS flavour does the same jobs with DOS's names, its prompt is `C:\>`, and it works the way PCs did in the 1980s:
 
 | UNIX flavour | DOS flavour |
-|---|---|
+| --- | --- |
 | `ls` | `DIR` |
 | `cd`, `pwd` | `CD` |
 | `cat`, `more` | `TYPE`, `MORE` |

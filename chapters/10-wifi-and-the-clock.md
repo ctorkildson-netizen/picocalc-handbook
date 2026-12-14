@@ -14,7 +14,7 @@ The Pico's radio uses the older 2.4 GHz band only. Most home routers offer both 
 
 Your network's name and password go in one file, `/ntp/ntp.cfg`. It's in a folder called `ntp` because setting the clock was its first job; now every program that uses Wi-Fi reads it from there, so you only ever write it once.
 
-1. At the shell, make the folder:
+1. At the shell, make the folder (the `-p` means no complaint if it's there already):
 
    ```
    mkdir -p /ntp

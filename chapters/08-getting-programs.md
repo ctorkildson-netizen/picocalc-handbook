@@ -70,7 +70,7 @@ Now `nes` starts it. Long names work; they're just tiresome on a small keyboard.
 
 A release labelled **Pre-release** in orange, or with `alpha` or `beta` in its version, is one the author thinks works but wants more people to try. They're usually fine, and some of the best PicoCalc programs have stayed in beta for months. If something goes wrong, the author would like to know: the repo's **Issues** tab is where to tell them, and a GitHub account (free) lets you post there.
 
-> **Hearing about new versions.** With a GitHub account, a repo's **Watch** button, then **Custom** and **Releases**, emails you each time that program has a new release. Without one, the program's forum thread might get a post.
+> **Hearing about new versions.** With a GitHub account, a repo's **Watch** button, then **Custom** and **Releases**, emails you each time that program has a new release. Without one, keeping an eye on the program's forum thread is a good way to find out.
 
 ## Programs that aren't on GitHub
 

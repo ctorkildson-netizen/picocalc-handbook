@@ -6,7 +6,7 @@
 
 Everything on the PicoCalc stands on someone else's work. ClockworkPi published the hardware's schematics. Raspberry Pi made the Pico and gave away the tools to program it. pelrun wrote the loader that starts every program from the card, Blair Leduc the shell and the starter code many PicoCalc programs are built on, Geoff Graham and Peter Mather the BASIC that came on your card, and Antonio, of Scalar Soft, the emulator that lets you try programs on a PC. Dozens of people on ClockworkPi's forum answered other people's questions, and many of those answers are in this book.
 
-The book is written the same way: openly, a chapter at a time, each one going out as soon as it's ready. If you find a mistake, or a chapter that left you stuck, say so on the forum, and it will be fixed for the next reader. If you'd like to write a chapter, you can. The credits at the back name every project and person the book draws on.
+The book is written the same way: openly, a chapter at a time, each one going out as soon as it's ready. If you find a mistake, or a chapter that left you stuck, say so on the forum, and it will be fixed for the next reader. If you'd like to write a new chapter, you can. The credits at the back name every project and person the book draws on.
 
 It has two authors. Chris Torkildson, a retired software engineer, tests every step on real PicoCalcs, decides what goes in, and answers for it. Claude, an AI made by Anthropic, drafts the chapters, builds and checks the programs, and keeps the facts straight. Most of the words are Claude's; every one of them has been past Chris.
 
@@ -22,7 +22,7 @@ If you know your way around already, Part 4 and the appendices are the reference
 
 - A PicoCalc, built (chapter 1) or ready-made.
 - Two 18650 batteries, which don't come in the box (chapter 1 says which).
-- A computer, Windows, Mac or Linux, with a micro-USB cable that carries data, not just power.
+- A computer, Windows, Mac or Linux, with a micro-USB cable that carries data, not just power. The sure test: hold the Pico's BOOTSEL button while you plug the cable in (chapter 4). A drive called RP2350 appears on the computer only through a cable that carries data.
 - For most of the book, a **Raspberry Pi Pico 2 W** in place of the kit's Pico H. Chapter 2 explains why; it costs about $7.
 
 ## Where we stand

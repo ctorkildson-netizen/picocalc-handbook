@@ -2,7 +2,7 @@
 
 *Draft, 2 December 2026. Photos and diagrams to come.*
 
-**Summary.** You'll rarely need anything in this chapter. Day to day, a program goes on the PicoCalc by copying it to the SD card and typing its name at the shell. The fiddly part, BOOTSEL and the USB cable, is only for installing the loader once, or for rescuing a PicoCalc that has got itself stuck.
+**Summary.** You'll rarely need anything in this chapter. Day to day, a program goes on the PicoCalc by copying it to the SD card and typing its name at the shell. The fiddly part, BOOTSEL and the USB cable, is only for installing the loader once (and again when you update it), or for rescuing a PicoCalc that has got itself stuck.
 
 **What you get for it.** Once this chapter is done, every program lives on the card and starts when you type its name. Most come back to the shell with **Ctrl+Esc**. Your files stay on the card, where the next program can't overwrite them. And you won't need the BOOTSEL button again unless something goes wrong. It's an evening's work at most, once.
 
@@ -63,7 +63,7 @@ This is the step that goes wrong, almost always for one of these reasons:
 
 Then:
 
-1. With the PicoCalc off, find the **BOOTSEL** button on the Pico. On most cases it's reached through a vent; a straightened paper clip or a SIM-tray tool works.
+1. With the PicoCalc off, find the **BOOTSEL** button on the Pico. On the kit's case it's reached through a vent; a wooden toothpick or the plastic spudger from chapter 1 works. Nothing metal: the board is live once the cable is in.
 2. Hold BOOTSEL down, and keep holding it while you plug the micro-USB cable into the computer. Let go the button once the cable is in.
 3. You should hear a beep from the PC and a drive called **RP2350** appears on the computer. Copy the loader's `.uf2` file onto it. The drive disappears by itself when the copy is done; that's normal.
 4. Unplug the cable.
@@ -99,3 +99,11 @@ The first row was checked on a Pico 2 W in December 2026; the others are from th
 ## What BOOTSEL does with a program
 
 With the loader installed, a program copied in BOOTSEL goes into the program slot, not over the loader. That's why `toshell.uf2` can rescue a stuck PicoCalc: it simply replaces the program that's stuck. The one file that does replace the loader is the loader itself.
+
+## Going further
+
+- Chapter 5: the card's folders, and why `BOOT2350.UF2` has to be an 8.3 name.
+- Chapter 7: the shell itself.
+- Chapter 9: getting programs onto the card from a computer.
+- Appendix B: when the PicoCalc won't start, or a program won't come back.
+- The loader's and the shell's own pages: [github.com/pelrun/uf2loader](https://github.com/pelrun/uf2loader) and [github.com/BlairLeduc/picocalc-shell](https://github.com/BlairLeduc/picocalc-shell).

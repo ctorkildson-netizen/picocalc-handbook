@@ -9,13 +9,13 @@
 The Pico runs your programs; the keyboard chip runs the machine around them. It's always on while the PicoCalc has power, whatever the Pico is doing, which is why the green light by the screen (the chip's own) is on even when a program has stopped.
 
 - **The keys.** It scans the keyboard and keeps the last few presses in a queue until the Pico asks for them. The Pico has to ask; the chip never interrupts it.
-- **The backlights.** **Alt+,** dims the screen and **Alt+.** brightens it. **Alt+Space** steps the keyboard's light through its levels. The chip handles these itself, so they work in every program.
+- **The backlights.** **Alt+<** dims the screen and **Alt+>** brightens it. **Alt+Space** steps the keyboard's light through its levels. The chip handles these itself, so they work in every program.
 - **The batteries.** It works with the power chip to charge them, keeps the battery gauge, and runs the charging light. **Alt+B** flashes the light once, twice or three times for low, half and nearly full (chapter 1).
 - **The power button.** Hold it to switch on. A short press while the PicoCalc is on is passed to the Pico as a key, which a program may use; a long hold switches off, whatever the program is doing.
 - **Switching off when asked.** A program can tell the chip to switch the PicoCalc off after a few seconds. That's how PicoPub turns itself off after ten minutes without a key, and how the shell's `poweroff` works.
 - **The headphones.** It turns the speakers off when headphones are plugged in.
 
-> **Why "BIOS"?** It's ClockworkPi's name for the keyboard chip's firmware, and the files are called `PicoCalc_BIOS_v1.7.bin` and so on. It has nothing to do with a PC's BIOS, and it doesn't start the Pico or load programs. The chip is an STM32F103R8 from STMicroelectronics; ClockworkPi's schematic of the v2.0 mainboard shows a CKS32F103, a compatible part, in its place: in chapter 1's photo of the board, it's the square chip marked CKS, to the right of the screen's connector. It talks to the Pico over I²C, at address `0x1F`, at 10 kHz. Appendix G shows how the two chips share the work.
+> **Why "BIOS"?** It's ClockworkPi's name for the keyboard chip's firmware, and the files are called `PicoCalc_BIOS_v1.7.bin` and so on. It has nothing to do with a PC's BIOS (Basic Input/Output System), and it doesn't start the Pico or load programs. The chip is an STM32F103R8 from STMicroelectronics; ClockworkPi's schematic of the v2.0 mainboard shows a CKS32F103, a compatible part, in its place: in chapter 1's photo of the board, it's the square chip marked CKS, to the right of the screen's connector. It talks to the Pico over I²C (Inter-Integrated Circuit, a two-wire bus for chips on the same board), at address `0x1F`, at 10 kHz. Appendix G shows how the two chips share the work.
 
 ## Which version you have
 
@@ -35,7 +35,7 @@ Without the shell, one clue is enough: if a program that switches the PicoCalc o
 > **The versions, as of December 2026.** Dates are when each file appeared in ClockworkPi's repository.
 >
 > | Version | Date | What changed |
-> |---|---|---|
+> | --- | --- | --- |
 > | 1.1, 1.2 | spring 2025 | the first releases, on early kits |
 > | 1.4 | August 2025 | programs can switch the PicoCalc off; the power button's short press reaches the Pico as a key; the reset command works |
 > | 1.6 | April 2026 | reports its version; better backlight handling; if the Pico stops talking to it for 2.5 seconds, it restarts its end of the link, so a stuck keyboard recovers by itself. Written by ernst, from the forum |
@@ -64,9 +64,9 @@ You need:
 
 - **A computer:** Windows, Mac or Linux.
 - **A USB-C cable that carries data.** Some cheap cables only charge; if the computer never sees the PicoCalc, try another cable first.
-- **The hex key from the kit,** to open the back.
+- **The hex key from the kit, or another the same size,** to open the back.
 - **The BIOS file.** It's in the `Bin` folder of ClockworkPi's PicoCalc repository on GitHub (Going further). Open `PicoCalc_BIOS_v1.7.bin` there and press the **Download raw file** button. Don't right-click the link and save it: that saves a web page with the file's name, which looks right and isn't (Appendix B).
-- **The updating program.** On Windows and Mac, STM32CubeProgrammer, free from STMicroelectronics' website. On Linux, `stm32flash`, which most distributions carry as a package.
+- **The updating program.** On Windows and Mac, STM32CubeProgrammer, free from STMicroelectronics' website once you've registered there. Be patient with the registration: there are no shortcuts, and it can take a while. On Linux, `stm32flash`, which most distributions carry as a package.
 - **Charged batteries.** A power cut halfway is harmless, as the next box explains, but it means starting again.
 
 > **Why it can't be broken.** The keyboard chip has a small loader of its own, built into read-only memory at the factory. Switch 1 on the mainboard tells the chip to start that loader instead of the BIOS, and also connects the USB-C port's serial line to the chip instead of to the Pico. The loader can't be overwritten, so however an update fails, you can always switch it back on and try again.
@@ -82,7 +82,7 @@ You need:
 5. Plug the USB-C cable into the PicoCalc's upper port, the USB-C one, and into the computer.
 6. Hold the power button to switch the PicoCalc on. The screen may stay dark: the keyboard chip runs the backlight, and right now it's waiting in its loader.
 7. Start STM32CubeProgrammer. Start it only now, after the PicoCalc is on, or it won't find the port.
-8. In the panel on the right, choose **UART** from the list.
+8. In the panel on the of the program, choose **UART** from the list.
 9. Choose the port: on Windows it's a **COM** number (Device Manager calls it USB-SERIAL CH340); on a Mac, a name with `usbserial` in it.
 10. Select **Connect**. The program reads the chip and shows its memory.
 11. Select **Open file**, and choose `PicoCalc_BIOS_v1.7.bin`.
@@ -101,13 +101,11 @@ Steps 1 to 6 are the same as above. Then:
    ```
    sudo apt install stm32flash
    ```
-
 2. Write the new BIOS. The PicoCalc is usually `/dev/ttyUSB0`; if you're not sure, unplug and replug the cable and look at the end of `sudo dmesg`.
 
    ```
    sudo stm32flash -w PicoCalc_BIOS_v1.7.bin -v -S 0x08000000 /dev/ttyUSB0
    ```
-
 3. Wait for `Wrote and verified address ... (100.00%) Done.`
 4. Finish with steps 14 to 16 above.
 
@@ -121,7 +119,7 @@ Steps 1 to 6 are the same as above. Then:
 
 Appendix B, *The keyboard firmware won't update*, covers the three usual failures: no port, a file the program refuses, and an update that stops part way. Almost always it's the order of steps 6 and 7, or a file saved as a web page.
 
-> **Other BIOSes.** ClockworkPi's is the one most programs are written for, and the one this book uses. There's at least one alternative: JackCarterSmith's picocalc_BIOS, begun in May 2025 from ClockworkPi's 1.2, which adds settings that are kept when the PicoCalc is off, a lower drain on the batteries when idle, and a sleep mode. Its author calls it "an alternative, not a replacement": most programs work with it, but its backlight levels are numbered differently. It's at git.jcsmith.fr/jackcartersmith/picocalc_BIOS, and it installs exactly as above.
+> **Other BIOSes.** ClockworkPi's is the one most programs are written for, and the one this book uses. There's at least one alternative: JackCarterSmith's picocalc\_BIOS, begun in May 2025 from ClockworkPi's 1.2, which adds settings that are kept when the PicoCalc is off, a lower drain on the batteries when idle, and a sleep mode. Its author calls it "an alternative, not a replacement": most programs work with it, but its backlight levels are numbered differently. It's at git.jcsmith.fr/jackcartersmith/picocalc\_BIOS, and it installs exactly as above.
 
 ## Going further
 

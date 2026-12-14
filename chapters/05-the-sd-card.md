@@ -29,7 +29,7 @@ Once the shell is installed (chapter 4), the card's top folder holds these, from
 | `/BOOT2350.UF2` | The shell |
 | `/BOOT2350.ORG` | The loader's own menu, which the `menu` command runs |
 | `/pico2-apps/` | Programs, run by typing their names |
-| `/etc/profile` | Commands the shell runs each time it starts |
+| `/etc/profile` | Commands the shell runs each time it starts, one to a line, such as setting the time zone (chapter 7) |
 | `/home/` | Your own files; the shell starts here |
 | `/ntp/ntp.cfg` | Your Wi-Fi network, for setting the clock (Pico 2 W) |
 | `/.shell/` | The shell's own: your command history, and the words given to a program |
@@ -54,7 +54,7 @@ cd /
 ls
 ```
 
-The shell's short, clipped command names come from UNIX, where they were chosen in the 1970s to save typing on slow terminals. If you chose the DOS-style shell instead, the commands have DOS's names (`DIR` for `ls`); chapter 7 covers both.
+The shell's short, clipped command names come from UNIX, where they were chosen in the 1970s to save typing on slow terminals: Teletype Model 33s, which printed ten characters a second. If you chose the DOS-style shell instead, the commands have DOS's names (`DIR` for `ls`); chapter 7 covers both.
 
 Two things you may notice:
 
@@ -151,7 +151,7 @@ Speed ratings hardly matter. The PicoCalc reads the card far more slowly than ev
 
 ## The starter card
 
-The book's GitHub repository has a short list, [`starter-card.txt`](https://github.com/ctorkildson-netizen/picocalc-handbook/blob/main/starter-card.txt), of what to put on a freshly formatted card to follow this book: every folder and file, what each is for, and the project each program comes from. It's a list, not a download: you take each program from its own project's Releases page, so you always get the newest. The list is dated, and if a project has moved on since, its own instructions win.
+The book's GitHub repository has a short list, `starter-card.txt`, of what to put on a freshly formatted card to follow this book: every folder and file, what each is for, and the project each program comes from. It's a list, not a download: you take each program from its own project's Releases page, so you always get the newest. The list is dated, and if a project has moved on since, its own instructions win.
 
 ## Going further
 
