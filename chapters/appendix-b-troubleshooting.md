@@ -121,9 +121,9 @@ The batteries, the charging light and the power button.
 
 **What's going on.** On a light background, a row of the screen that holds dark text is brighter from the end of the text to the right edge, and the rows between lines of text look a shade darker, edge to edge. Screenshots don't show it: it's the screen, not the picture. Several owners see it. The likeliest cause is the screen's start-up voltage settings, which programs copy from other screens.
 
-**What to do.** Nothing sure yet. A slightly darker background isn't enough: PicoPub's light page is 245, 244, 238 (red, green, blue), and it streaks too.
+**What to do.** Use a light grey instead of white: at 224 or darker (in each of red, green and blue, out of 255) the streaks go. Off-white isn't enough: PicoPub's light page is 245, 244, 238 (red, green, blue), and it streaks too.
 
-*New, 7 Dec 2026, from the forum notes (maple, Nov 2025). Seen on Chris's PicoCalc with PicoPub's light page, 14 Dec 2026.*
+*New, 7 Dec 2026, from the forum notes (maple, Nov 2025). Seen on Chris's PicoCalc with PicoPub's light page, and tested there with strips of 255, 245, 224 and 200 grey: only the top two streaked, 14 Dec 2026.*
 
 ### Bright edges that fade after a while
 
