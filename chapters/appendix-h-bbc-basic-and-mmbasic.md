@@ -125,8 +125,11 @@ The ones that catch people moving a program from one to the other:
 9. **Text files.** For text, use `BPUT#` and `GET$#` in BBC BASIC. Its `PRINT#` writes numbers in BBC BASIC's own binary form, and ends strings with a carriage return alone, which suits BBC BASIC reading them back but not much else.
 10. **Long lines.** The two split a long line in opposite ways. MMBasic joins the pieces back together: with `OPTION CONTINUATION LINES ON` set, a line that ends in a space and an underscore (`  _ `) carries on to the next, the pieces become one line when the program is saved, and the 255-character limit applies to the joined line. BBC BASIC keeps the pieces apart: end a line with `\` and start the next with `\`, and each piece stays a line of its own, with its own line number and its own limit of 255 bytes, so one statement can run longer than any line. That limit is counted after PicoBB has turned the keywords into codes, and LOAD stops quietly at a line too long for it, so split long lines in a file before they get near it.
 11. **Long strings.** Going the other way, an MMBasic string holds at most 255 characters; a BBC BASIC program that builds longer ones has to be reworked.
+12. **Empty brackets.** MMBasic writes a function without arguments as `FUNCTION Battery()` and calls it as `Battery()`. In BBC BASIC both are a syntax error: write `DEF FN_Battery` and call `FN_Battery`, with no brackets at all.
+13. **Programs kept as text.** MMBasic's `RUN "other"` runs a program saved as text. BBC BASIC's CHAIN takes only programs BBC BASIC saved itself (its `.bbc` form) and says "Bad program" to a text file. LOAD the text file, then RUN it, and SAVE it once to make the `.bbc`.
+14. **SYS names.** BBC BASIC's SYS calls a function in the firmware by its C name, and the name has to match exactly, capitals and all: `SYS "pc_request"` works, `SYS "PC_Request"` gives "No such system call". Copy names from PicoBB's notes.
 
-*From the two manuals; trap 10 also from PicoBB's source and Richard Russell's own programs. Long lines found by Chris moving programs between the two, and names that start with a keyword found by his caret.*
+*From the two manuals; trap 10 also from PicoBB's source and Richard Russell's own programs. Long lines found by Chris moving programs between the two, and names that start with a keyword found by his caret. Traps 12 to 14 found fixing PicoBB's PicoCalc library, December 2026.*
 
 ## Programs and libraries from elsewhere
 
