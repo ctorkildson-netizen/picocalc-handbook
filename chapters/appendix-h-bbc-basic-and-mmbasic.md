@@ -192,6 +192,6 @@ One thing to know while you're working on a library: once installed, it stays in
 
 ## Going further
 
-- **BBC BASIC:** R.T. Russell's manual for [BBC BASIC for SDL 2.0](https://www.bbcbasic.co.uk/bbcsdl/manual/), which PicoBB follows, and PicoBB's own notes on [GitHub](https://github.com/Memotech-Bill/PicoBB). The [stardot](https://stardot.org.uk/forums/) forums are where BBC BASIC people gather.
+- **BBC BASIC:** R.T. Russell's manual for [BBC BASIC for SDL 2.0](https://www.bbcbasic.co.uk/bbcsdl/manual/), which PicoBB follows, and PicoBB's own notes on [GitHub](https://github.com/Memotech-Bill/PicoBB). The [stardot](https://stardot.org.uk/forums/) forums are where BBC BASIC people gather. Appendix I maps all of these, and Peter Nairn's tutorial, by what you want to do.
 - **MMBasic:** the PicoMite User Manual, from Geoff Graham's website, and [The Back Shed](https://www.thebackshed.com/forum/) forum, where MMBasic is written and discussed.
 - On the PicoCalc itself: chapter 18 for switching between PicoMite and the shell.
