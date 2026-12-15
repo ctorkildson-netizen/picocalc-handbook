@@ -111,7 +111,7 @@ The batteries, the charging light and the power button.
 
 **What's going on.** The button's front pads only hold it in place; its electrical joints are behind. Pressing hard can lift it off the board.
 
-**What to do.** Reflow its joints with flux, then brace it with a dab of hot glue. Doing the glue before it comes loose is a reasonable precaution.
+**What to do.** Reflow its joints with flux, then brace it with a dab of hot glue. Doing the glue before it comes loose is a reasonable precaution. Chapter 26 has the steps.
 
 *New, 7 Dec 2026, from the forum notes (Oct 2025; doug.huffman).*
 
@@ -153,7 +153,7 @@ The batteries, the charging light and the power button.
 
 **What's going on.** The screw insert, a threaded brass sleeve melted into the plastic (a heat-set insert), was set into a printed part made slightly too small.
 
-**What to do.** Glue the insert back and reinforce it, or ask the back's maker (whoever designed or sold it: ClockworkPi's own back is moulded, not printed) for a replacement.
+**What to do.** Glue the insert back and reinforce it, or ask the back's maker (whoever designed or sold it: ClockworkPi's own back is moulded, not printed) for a replacement. Chapter 26 has the repair, which works for a moulded back too.
 
 *New, 7 Dec 2026, from the forum notes (Dec 2025).*
 

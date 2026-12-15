@@ -2,14 +2,14 @@
 
 *Draft, 14 December 2026.*
 
-**Summary.** Two parts of the PicoCalc are worth replacing yourself: the screen, which cracks if it's pressed, and the Pico, which you may want to upgrade (chapter 25). Both jobs are chapter 1's assembly in reverse and then forwards again. This chapter adds what chapter 1 doesn't: telling a broken screen from a software fault, taking the screen out, swapping the Pico, and fitting a Pimoroni Pico Plus 2 W, which comes without its pins and with a USB socket the case's hole doesn't fit.
+**Summary.** Two parts of the PicoCalc are worth replacing yourself: the screen, which cracks if it's pressed, and the Pico, which you may want to upgrade (chapter 25). Both jobs are chapter 1's assembly in reverse and then forwards again. This chapter adds what chapter 1 doesn't: telling a broken screen from a software fault, taking the screen out, swapping the Pico, and fitting a Pimoroni Pico Plus 2 W, which comes without its pins and with a USB socket the case's hole doesn't fit. Two smaller repairs follow: a loose power button and a broken screw post.
 
 ## Before you start
 
 - **Switch off and take the batteries out** (Appendix F).
 - **Chapter 1's tools:** the hex key, a toothpick or plastic spudger for the screen connector's latch, and tape for the screen.
 - **Work face down on something soft and clean.** The screen lies under the mainboard, so pressing on the board presses on the glass.
-- **Take a photo of each stage before you undo it.** It's the easiest way to put things back as they were.
+- **Take a photo of each stage before you undo it.** It's the easiest way to put things back as they were. Even professionals do this.
 
 ## Is it really the screen?
 
@@ -44,8 +44,8 @@ ClockworkPi sells spare screens. In September 2026 ours cost about $18 each, ord
 The Pico sits in a socket on the mainboard, and comes out on the table, not in the case: pressing on the board in the case presses on the screen.
 
 1. Take the back shell off and the mainboard out, as for the screen (steps 1 to 3 above).
-2. Rock the old Pico out a little at a time, from end to end. Levering one end up can tear the socket off the board. An inexpensive chip puller does it more evenly.
-3. Line the new Pico's pins up with the socket, its USB socket at the same end as the board's other sockets, check none is bent, and press evenly until it sits flat.
+2. Rock the old Pico out a little at a time, from end to end. Levering one end up can tear the socket off the board or bend the pins. An inexpensive chip puller does it more evenly.
+3. Line the new Pico's pins up with the socket, its USB socket at the same end as the board's other sockets, check none is bent, and press evenly until it sits flat. New boards sometimes come with their two rows of pins splayed slightly outwards; squeeze the rows gently towards each other until the pins point straight down.
 4. Put everything back (step 6 above).
 5. A new Pico has nothing on it yet. Install the loader through its USB socket (chapter 4), and the shell comes from the card as before.
 
@@ -53,7 +53,7 @@ The Pico sits in a socket on the mainboard, and comes out on the table, not in t
 
 The Pico Plus 2 W needs two things the Picos don't: pins soldered on, and room for its USB-C plug.
 
-**Soldering the pins.** It comes without pins, so you'll need two 20-pin header strips. A breadboard holds them straight while you solder: push the strips into it, long ends down, as far apart as the board's two rows of holes, and lay the board on top so the short ends come up through its holes. Then solder each pin to its pad. The breadboard keeps every pin square to the board, which is what the PicoCalc's socket needs.
+**Soldering the pins.** It comes without pins, so you'll need two 20-pin header strips. Most 40-pin headers are made to snap into two. A breadboard holds them straight while you solder: push the strips into it, long ends down, as far apart as the board's two rows of holes, and lay the board on top so the short ends come up through its holes. Then solder each pin to its pad. The breadboard keeps every pin square to the board, which is what the PicoCalc's socket needs.
 
 ![The board and its pins on the breadboard](../images/ch26/pins-before.jpg)
 
@@ -75,6 +75,27 @@ The Pico Plus 2 W needs two things the Picos don't: pins soldered on, and room f
 
 You can skip the hole altogether, at one cost. The Pico's USB socket is used twice: to install the loader (chapter 4), and by the shell's `usbdisk`, which lets a computer use the card as a USB drive (chapter 9). Install the loader before the back shell goes on, and move files with the card in a card reader instead of `usbdisk`. The shell, its programs and their updates all come on the card.
 
+## The power button
+
+The power button is a small switch on the board's top edge. Its front pads only hold it in place; its electrical joints are small pads behind it, and a hard press or a drop can lift it off the board. It's a soldering job, a small one:
+
+1. Take the back shell off and the mainboard out (steps 1 to 3 under *Replacing the screen*).
+2. Use a chisel or knife tip on the iron, not a fine conical one: a fine tip doesn't carry enough heat. Put plenty of flux on the joints.
+3. Hold the switch down in place and reheat each joint, adding a little leaded solder (60/40 or 63/37). The board's solder is lead-free, and mixing in leaded solder makes it melt and flow more easily. Clear any bridge between pads with solder wick. A good joint is shiny, not dull or cracked.
+4. Brace the switch with a dab of hot glue behind it, and keep the glue well away from the screen.
+
+The glue is worth adding before anything goes wrong.
+
+## A broken screw post
+
+The back shell's screws go into brass threaded inserts, set in plastic posts. A screw done up too tight, or forced into a post that's slightly too small, cracks the post and the insert comes loose.
+
+- **Ask ClockworkPi first.** Write to help@clockworkpi.com. At least one owner was sent a replacement shell free, paying only the postage.
+- **If the broken pieces still fit together,** glue them with an adhesive made for plastics, let it cure fully, and set the insert back in.
+- **If they don't,** plug the insert's thread with wax or Blu Tack, so nothing gets in it, and glue it in place with superglue. Then build the post up round it with an epoxy putty for plastics, such as JB Weld PlasticWeld. Clear the thread with a pin once it's set.
+
+Prevention is the screws in chapter 1: snug, not tight.
+
 ## Going further
 
 - Chapter 1: the assembly steps this chapter refers to.
@@ -82,4 +103,4 @@ You can skip the hole altogether, at one cost. The Pico's USB socket is used twi
 - Chapter 25: choosing the board.
 - Appendix B: troubleshooting, including charge-only cables. Appendix F: the batteries.
 
-*From Chris Torkildson's screen replacement on his first PicoCalc (September and October 2026), and the Pico Plus 2 W fitted to his second (November and December 2026).*
+*From Chris Torkildson's screen replacement on his first PicoCalc (September and October 2026), and the Pico Plus 2 W fitted to his second (November and December 2026); the power button and screw posts from the forum's "Be careful with your power buttons" and "Broken screw thread" threads (arbitar, pelrun, maple, Codiator, Questarian, Katie, sweacco and cjstoddard).*
