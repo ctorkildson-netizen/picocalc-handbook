@@ -18,6 +18,7 @@ Lay the parts out on the table and check you have them all:
 - **The back shell** and its **battery cover**.
 - **An SD card** with ClockworkPi's programs on it (32 GB in our kit).
 - **A bag of screws** and **the hex key** that fits them.
+- **Tape for the screen**, easy to miss among the papers in the box. Look before you throw any out.
 
 ![The kit laid out](../images/ch01/kit.jpg)
 
@@ -31,7 +32,7 @@ What's not in the box: the two batteries. Buy them before you start (next sectio
 - **A soft, clear space.** A table with good light, and a cloth or mat to lay the front shell on, so the screen side never rests on anything hard. An antistatic mat, as shown, is a bonus; without one, touch something metal before you handle the boards.
 - **Something thin and soft** for the screen connector's latch: a wooden toothpick or a plastic spudger. Never a screwdriver.
 - **A magnifier** if close work is hard on your eyes. The screen's ribbon connector is small.
-- **Tape for the screen.** The sheet asks for it, but none comes in the kit. Black electrical tape is what most owners use; Kapton tape works too. The yellow in our photos is ordinary electrical tape in another colour.
+- **Tape for the screen.** It comes in the kit, tucked among the papers. If yours has gone missing, black electrical tape is what most owners use, and Kapton tape works too. The yellow in our photos is ordinary electrical tape in another colour.
 
 > **Which 18650s.** Buy a matched pair: the same brand, model and capacity, bought together, and put in at the same charge. Samsung and Panasonic are the safe names; specialist torch and vape shops sell genuine cells, and cheap online listings often don't. Real cells hold 3000 to 3500 mAh, so distrust anything claiming 4000 or more. The holder takes cells up to 69 mm long. The PicoCalc has its own protection circuit, so unprotected cells are fine, and protected ones fit if they're within that length. Appendix F has the rest.
 
