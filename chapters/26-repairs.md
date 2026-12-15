@@ -73,7 +73,7 @@ The Pico Plus 2 W needs two things the Picos don't: pins soldered on, and room f
 
 *The hole, wide and tall enough for a USB-C plug.*
 
-You can skip the hole altogether. The Pico's USB socket is needed only to install the loader (chapter 4). Do that before the back shell goes on, and the shell, its programs and their updates all come on the card from then on.
+You can skip the hole altogether, at one cost. The Pico's USB socket is used twice: to install the loader (chapter 4), and by the shell's `usbdisk`, which lets a computer use the card as a USB drive (chapter 9). Install the loader before the back shell goes on, and move files with the card in a card reader instead of `usbdisk`. The shell, its programs and their updates all come on the card.
 
 ## Going further
 

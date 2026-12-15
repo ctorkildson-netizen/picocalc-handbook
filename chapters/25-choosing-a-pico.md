@@ -50,7 +50,7 @@ A blank means we haven't found a build, not that one can't exist.
 
 ## Which to buy
 
-- **For this book: a Pico 2 WH.** It runs everything in Parts 2 and 3, and Raspberry Pi's price for the Pico 2 W is $7 as of December 2026, a little more with the pins fitted.
+- **For this book: a Pico 2 W.** It runs everything in Parts 2 and 3, and Raspberry Pi's price for the Pico 2 W is $7 as of December 2026. Buy it as the Pico 2 WH, with its pins already soldered on, for a little more, unless you're happy to solder them yourself.
 - **For Doom and other big programs: a Pimoroni Pico Plus 2 W.** It needs its pins soldered on, and the case's USB hole widened (chapter 26).
 - **For Linux: a Luckfox Lyra.** It's a different machine, with its own systems and its own way of working (chapter 18).
 - **The kit's Pico H** is worth keeping. FUZIX, uLisp and the kit's own card run on it, and it's a spare if a board ever fails. Swapping means taking the back off each time, though, so you'll probably settle on one board and leave it in.
