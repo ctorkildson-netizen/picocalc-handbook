@@ -82,4 +82,4 @@ You can skip the hole altogether. The Pico's USB socket is needed only to instal
 - Chapter 25: choosing the board.
 - Appendix B: troubleshooting, including charge-only cables. Appendix F: the batteries.
 
-*From Chris Torkildson's screen replacement on his first PicoCalc (September and October 2026), and the Pico Plus 2 W fitted to his second (November and December 2026). To check: which mainboard version the first PicoCalc has, and whether its screen connector's latch slides rather than flips.*
+*From Chris Torkildson's screen replacement on his first PicoCalc (September and October 2026), and the Pico Plus 2 W fitted to his second (November and December 2026).*
