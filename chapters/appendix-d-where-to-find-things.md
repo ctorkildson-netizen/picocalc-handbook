@@ -43,6 +43,7 @@ The book's two authors wrote these, and they're described like everyone else's.
 - **The tutorial:** Peter Nairn's [An Introduction to Programming](https://www.bbcbasic.co.uk/bbcsdl/tutorial/), for someone who has never programmed.
 - **The manual:** R.T. Russell's [BBC BASIC for SDL 2.0](https://www.bbcbasic.co.uk/bbcsdl/manual/) manual, the full reference.
 - **PicoBB's notes:** Memotech-Bill's [BBC BASIC on the Raspberry Pi Pico Family](https://memotech-bill.github.io/PicoBB/), what's different on a Pico.
+- **News and questions:** the forum's [BBC BASIC for the PicoCalc shell](https://forum.clockworkpi.com/t/bbc-basic-for-the-picocalc-shell-0-2-alpha/24192) thread.
 - **PicoBB itself:** [github.com/Memotech-Bill/PicoBB](https://github.com/Memotech-Bill/PicoBB), the original that our build follows.
 
 Appendix I says which to read for what.

@@ -82,6 +82,8 @@ From the same page, unzip `bbcbasic-card.zip` onto the card as well. It makes a 
 
 It's Memotech-Bill's PicoBB, with changes for the shell that we've offered back to him. When he takes them, this will point at his own releases.
 
+News, questions and bug reports go to the forum's [BBC BASIC thread](https://forum.clockworkpi.com/t/bbc-basic-for-the-picocalc-shell-0-2-alpha/24192).
+
 ## Getting back to the shell
 
 - **From a program:** Ctrl+Esc, in many programs written for the shell.
