@@ -79,7 +79,7 @@ The PicoCalc's brain is a Raspberry Pi Pico, plugged into the mainboard, and it'
 
 *Three boards that fit: from left, a Pico H (RP2040, the one in the kit), a Pico 2 W (RP2350, with Wi-Fi), and Pimoroni's Pico Plus 2 W (RP2350, with extra PSRAM).*
 
-If yours is a Pico H and you want to do what this book describes, a Pico 2 W is a straight swap, and one of the cheapest upgrades you'll ever make (Raspberry Pi's price is $7 as of December 2026). Chapter 25 compares the boards, including Pimoroni's Pico Plus 2 W with extra memory, and chapter 26 shows the swap. The Pico Plus 2 W has a USB-C socket where the others have micro-USB, and a USB-C plug won't go through the case's micro-USB hole until you widen it slightly; chapter 26 shows how, with a rotary tool.
+If yours is a Pico H and you want to do what this book describes, a Pico 2 W is a straight swap, and one of the cheapest upgrades you'll ever make (Raspberry Pi's price is $7 as of December 2026). Chapter 25 compares the boards, including Pimoroni's Pico Plus 2 W with extra memory, and chapter 26 shows the swap. The Pico Plus 2 W has a USB-C socket where the others have micro-USB, and a USB-C plug won't go through the case's micro-USB hole until you widen it slightly; chapter 26 shows how, or how to do without.
 
 > **One more chip worth knowing.** The mainboard also carries 8 MB of PSRAM, extra memory that programs can use for storage like a disk whichever Pico you use. Appendix G explains how it differs from the PSRAM some Pico boards have on board.
 
