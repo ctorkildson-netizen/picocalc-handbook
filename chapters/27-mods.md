@@ -52,12 +52,13 @@ If the clock starts gaining minutes a day, change the coin cell: a weak one did 
 
 ## Bigger mods
 
-A short tour, for the ambitious. Each has a forum thread with the details.
+A short tour, for the ambitious. Each has a forum thread or a project page with the details.
 
 - **A Raspberry Pi Zero 2 W instead of the Pico.** An adapter board in the Pico socket turns the PicoCalc into a small Linux computer running Raspberry Pi OS. wasdwasd0105 published the wiring and the driver, and michael\_mayer a circuit board anyone can order from JLCPCB or PCBWay. The screen, keyboard and stereo sound work; the card slot doesn't, and a 5 V boost module helps when the batteries run low. The forum's [Raspberry Pi Zero 2 On PicoCalc](https://forum.clockworkpi.com/t/raspberry-pi-zero-2-on-picocalc/17946) thread has it all.
 - **A Luckfox Lyra**, another way to Linux, without an adapter (chapter 18).
 - **A back with a USB port.** Michael Mayer's [printed back panel](https://www.printables.com/model/1260284-picocalc-back-panel-with-usb-port-and-back-access) on Printables has a large opening panel, a hole for a USB port (made for the Lyra) and a holder for a LoRa aerial. It takes M3 heat-set inserts (chapter 26).
 - **LoRa radio,** for messages over a few kilometres without a network. Owners are still working out the best module and how to fit it: the forum's [PicoCalc LoRa Texting Handheld Project](https://forum.clockworkpi.com/t/picocalc-lora-texting-handheld-project-like-the-lilygo-t-deck/16721) thread.
+- **A desktop PicoCalc.** Giovanni Pozzobon's [Picocalc-Desktop](https://github.com/giovannipozzobon/Picocalc-Desktop) copies the screen, as it's drawn, to a Sipeed Tang Nano 20K FPGA board, which shows it twice the size on an HDMI monitor. A Bluetooth keyboard and mouse work through a Pico 2 W, paired with btpair (chapter 11). It runs its own build of the shell, and programs with their own display code, emulators among them, don't show on the monitor. For now the link is loose wires from the J703 header, with five 47-ohm resistors, and it uses GP4 and GP5, so it can't be combined with the DS3231 above. Version 1.0.0, November 2026.
 
 ## Going further
 
