@@ -17,7 +17,7 @@ Lay the parts out on the table and check you have them all:
 - **A Raspberry Pi Pico H**, the computer itself, with its pins already soldered on.
 - **The back shell** and its **battery cover**.
 - **An SD card** with ClockworkPi's programs on it (32 GB in our kit).
-- **A bag of screws** and **the hex key** that fits them.
+- **A bag of screws** and **the hex key** that fits them, a 2.5 mm one. Any 2.5 mm hex key will do if it goes missing.
 - **Tape for the screen**, easy to miss among the papers in the box. Look before you throw any out.
 
 ![The kit laid out](../images/ch01/kit.jpg)
