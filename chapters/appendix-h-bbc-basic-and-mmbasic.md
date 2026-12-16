@@ -76,6 +76,19 @@ MMBasic has commands for it: `SETPIN 25, DOUT` then `PIN(25) = 1` lights an LED,
 
 MMBasic has a full-screen editor built in: type `EDIT`, and press **F1** to save and leave. PicoBB doesn't: at its `>` prompt you type numbered lines, and `LIST`, `RENUMBER` and `AUTO` help. For anything longer, write the program in the shell's `vi`, or on your PC, and `LOAD` it. Line numbers are optional in a file you write that way: PicoBB numbers the lines 1, 2, 3 as it loads them. Programs saved by BBC BASIC itself, such as the examples that come with BBC BASIC for SDL, are different: many have no line numbers at all, and LOAD leaves them that way. Type `RENUMBER` after loading one, and it gets numbers in tens that `LIST` and `AUTO` can use. You can also start a program straight from the shell: `bbcbasic myprog.bas` runs it, and when it ends you're asked whether to go back to the shell or stay in BASIC.
 
+### Two kinds of program file
+
+BBC BASIC keeps a program in one of two forms, and the file's ending says which:
+
+- **`.bbc` is tokenised:** BBC BASIC's own saved form. Each keyword is stored as a single byte (`PRINT` is &F1), and each line starts with its length and its line number in binary. It's smaller and loads faster, and it's the only form `CHAIN` accepts. In an editor it looks like gibberish.
+- **`.bas` is plain text:** the listing as you'd read it. Any editor opens it, and it's how programs are shared online. `LOAD` reads it, turning the keywords into tokens as it goes, and `RUN` runs it, but `CHAIN` says "Bad program" (trap 13).
+
+`SAVE` always writes tokens, whatever the name, so `SAVE "game.bas"` makes a tokenised file with a text file's name. To turn text into tokens, type `LOAD "game.bas"`, then `SAVE "game.bbc"`. To get text back, type `*SPOOL game.bas`, `LIST`, then `*SPOOL`, and open the file in `vi`. Delete its first and last lines, which are the `>LIST` and `>*SPOOL` you typed; left in, they stop LOAD with "Syntax error". LIST writes keywords in lower case, and LOAD reads them back fine.
+
+From the shell, `bbcbasic name` takes either form: it LOADs the file, adding `.bbc` if you give no ending, then RUNs it. MMBasic has no such split: its programs are plain text, `.BAS`, and it tokenises them out of sight.
+
+*Checked on 15 December 2026 in PicoCalcEmu 2.25.2 with BBC BASIC 0.2: SAVE under each name, and a spooled listing loaded with and without its first and last lines.*
+
 To fix a line without typing it all again, use copy editing. It comes from the BBC Micro's COPY key, and on the PicoCalc it's on **TAB**. Press TAB once to start. The arrow keys then move a second cursor around the screen, and each press of TAB copies the character under it onto the line you're typing. Put the copy cursor on the line you want, copy up to the mistake, type the correction, use the arrows to step over anything you don't want, and carry on copying. **Enter** finishes the line and **Shift+TAB** leaves copy mode. To see part of a program, `LIST 10,50` lists a range: a comma, not a dash.
 
 *Checked on a Pico 2 W with PicoBB (shell build), December 2026: lower-case keywords, LOAD of a text file without line numbers, running a program from the shell, and copy editing with TAB.*

@@ -52,7 +52,7 @@ If nothing in the names or the release notes makes it clear, the repo's README u
 | `.uf2` | a finished program | `/pico2-apps/` |
 | `.zip` | several files packed into one | unpack it first, on a computer or with `unzip` on the PicoCalc (chapter 9), then follow its README |
 | `.bas` | a BASIC program as plain text, for PicoMite (BBC BASIC reads these too) | wherever that BASIC keeps its programs (chapter 18, appendix H) |
-| `.bbc` | a BBC BASIC program, in its own compact saved form | wherever BBC BASIC keeps its programs (chapter 18, appendix H) |
+| `.bbc` | a BBC BASIC program, tokenised: BBC BASIC's own compact saved form (appendix H, "Two kinds of program file") | wherever BBC BASIC keeps its programs (chapter 18, appendix H) |
 | `.py` | a MicroPython program | MicroPython's own folder (chapter 18) |
 | `.bin` | firmware for the keyboard chip (chapter 6), or for another kind of board | not `/pico2-apps/`: follow its instructions |
 
