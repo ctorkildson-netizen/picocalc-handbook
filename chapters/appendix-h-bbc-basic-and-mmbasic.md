@@ -146,7 +146,7 @@ The ones that catch people moving a program from one to the other:
 
 ## Programs and libraries from elsewhere
 
-Much of the BBC BASIC you'll find on the web was written for BBC BASIC for Windows or for SDL on a desktop, and it often starts by loading libraries with `INSTALL @lib$ + "name"`. A library is a file of ready-made procedures and functions. On PicoBB, `@lib$` is the card's `/lib` folder. Richard Russell's own set comes with BBC BASIC for SDL, in its `lib` folder; copy the ones you want into `/lib` on the card.
+Much of the BBC BASIC you'll find on the web was written for BBC BASIC for Windows or for SDL on a desktop, and it often starts by loading libraries with `INSTALL @lib$ + "name"`. A library is a file of ready-made procedures and functions. On PicoBB, `@lib$` is the card's `/bbcbasic/lib` folder. Richard Russell's own set comes with BBC BASIC for SDL, in its `lib` folder; copy the ones you want into `/bbcbasic/lib` on the card.
 
 ### The libraries
 
@@ -177,11 +177,11 @@ Anything that can be written in BASIC belongs in a library rather than in PicoBB
 
 1. Write them in a file of their own, with nothing else in it (a REM line at the top is fine). Give the ones a program will call an underscore after PROC or FN, such as `PROC_hello` or `FN_double`, and helpers used only inside the library two, such as `PROC__tidy`. That's the convention Richard Russell's libraries follow, and it keeps a library's names apart from a program's.
 2. Use LOCAL for working variables, so a library never changes a program's variables by accident (PRIVATE, if one has to keep its value between calls).
-3. In BASIC, LOAD the file, then SAVE it into `/lib`. INSTALL needs the saved form, with its keywords turned into codes, not the text you wrote:
+3. In BASIC, LOAD the file, then SAVE it into `/bbcbasic/lib`. INSTALL needs the saved form, with its keywords turned into codes, not the text you wrote:
 
 ```
 load "/home/mylib.bas"
-save "/lib/mylib"
+save "/bbcbasic/lib/mylib"
 ```
 
 4. In a program, INSTALL it near the start, then call its routines as if they were the program's own:
