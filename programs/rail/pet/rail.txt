@@ -1,0 +1,138 @@
+    0 clr:poke59468,12
+    1 rem rail copyright (c) 1980 chris l torkildson
+    2 rem cursor #19 april 1980
+    3 rem box 550, goleta, ca. 93017
+    4 :
+   10 rem as of 29 apr 80
+   90 pg$="rail":nm$="19":gosub 62000
+  100 dimg%(13,3),t%(6,11)
+  200 print"{clr}"
+  210 print"{down}how many trains can you handle? ";
+  220 gosub60000:print:ifin$=""thennt=1:goto300
+  230 nt=val(left$(in$,1))
+  240 ifnt<1ornt>6thenprint:print"enter a number between 1 and 6":goto210
+  300 gosub19000
+  310 gosub20000
+  320 print"{home}the trains are rolling!
+  330 gosub22000
+  340 print"{home}":forii=1to20:print:next
+  350 q=0
+  360 print"which gate? ";
+  400 h=h+1:ifh>255thenh=0
+  410 geti$:print"{CBM-+}{left}";:ifhand1thenprint" {left}";
+  420 ifi$<>""thengosub21000:q=0
+  430 gosub5000
+  440 ifq=0then400
+  600 ifq<0then700
+  610 print"{home}you made it!              ":ifmt<ntthenmt=nt
+  620 fori=1to1000:next:ifnt>5thenprint"you have reached the top":end
+  625 getr$:ifr$<>=""then625
+  630 print"{clr}want to try the next level up? ";:gosub60000
+  640 ifleft$(in$,1)<>"n"thennt=nt+1:goto300
+  650 goto720
+  700 print"{home}{rvon}c r a s h ! !{rvof}            "
+  710 fori=1to100:poke(32768+y%),32:poke(32768+y%),160:next
+  715 getr$:ifr$<>""then715
+  720 print"{clr}want to try that level again? ";:gosub60000
+  730 ifleft$(in$,1)<>"n"then300
+  740 print:print"{down}you can successfully control";mt;"trains.":end
+ 5000 fori1=1tont:y%=t%(i1,1)+d%(t%(i1,2))
+ 5010 x%=peek(32768+y%):i3%=0
+ 5020 fori2=1to8:ifx%=c%(i2)theni3%=i2:i2=8
+ 5030 next
+ 5040 z%=m%(i3%,t%(i1,2)):
+ 5042 ifz%=-200andi1=1thenq=1:i1=nt:next:return
+ 5045 ifz%<0thenq=-1:i1=nt:next:return
+ 5060 pokey%+32768,t%(i1,0):poket%(i1,1)+32768,t%(i1,3)
+ 5070 t%(i1,1)=y%:t%(i1,2)=z%:t%(i1,3)=x%:next:return
+ 9999 end
+19000 restore:x=32768:print"{clr}":z=1
+19010 ready:ify=0thenreturn
+19015 ify<0thenz=-y:goto19010
+19020 t=x:x=x+z
+19030 ify<>32thenforz=ttox-1:pokez,y:next
+19040 z=1:goto19010
+19100 data-81,32,85,-35,64,32,64,115,32,93,-34,32,1,93,-3,32,93,-35,32,93
+19110 data-3,32,93,2,-34,32,93,-4,32,-18,64,32,-11,64,32,-4,64,-4,32
+19130 data93,-17,32,3,93,-10,32,4,93,-3,32,5,93,-3,32,93,-18,32,93
+19140 data-11,32,93,-4,32,93,-3,32,93,-18,32,93,-11,32,93,-4,32,93,-3,32,93,6
+19160 data-17,32,93,-11,32,93,-4,32,93,-4,32,-18,64,75,-11,32,93,-4,32,93
+19180 data-3,32,93,7,-29,32,93,-4,32,93,-4,32,-14,64,73,-15,32,93,-4,32,93
+19200 data-3,32,93,-14,32,74,64,32,-6,64,32,-6,64,75,-4,32,93,-3,32,93
+19210 data-15,32,8,93,-5,32,9,93,-11,32,93,-3,32,93,-16,32,93,-6,32,93
+19230 data-11,32,93,-3,32,93,-16,32,93,11,-4,32,12,93,-11,32,93,-3,32,74
+19240 data-3,64,32,-12,64,32,-6,64,32,-11,64,75,-7,32,93,10,-38,32,113,0
+20000 fori=1to12:forj=0to2:readg%(i,j):nextj,i
+20010 fori=2to12:pokeg%(i,2)+32768,g%(i,int(rnd(1)+.5)):next
+20020 pokeg%(1,2)+32768,g%(1,0)
+20090 return
+20100 data64,73,117,93,74,241,64,73,260,73,64,272,73,93,277,93,74
+20110 data441,93,74,521,64,73,578,73,64,585,64,85,725,64,74,738
+20120 data64,75,745
+21000 x1%=(asc(i$)and15):ifx1%<1orx1%>12thenreturn
+21005 x2%=peek(g%(x1%,2)+32768):x3%=g%(x1%,1)
+21010 ifx2%=x3%thenx3%=g%(x1%,0)
+21020 poke(g%(x1%,2)+32768),x3%:return
+22000 fori=0to8:readc%(i):next
+22010 fori=0to8:forj=0to3:readm%(i,j):nextj,i
+22020 fori=0to3:readd%(i):next
+22030 fori=1to6:forj=0to3:readt%(i,j):nextj,i
+22090 return
+22100 data32,85,74,75,73,64,93,115,113
+22110 data-1,-1,-1,-1,-1,3,0,-1,-1,2,-1,0,2,-1,-1,1,3,-1,1,-1
+22120 data0,1,-1,-1,-1,-1,2,3,-1,-1,-1,-1,-1,-1,-1,-200
+22130 data1,-1,-40,40
+22140 data209,118,1,64
+22150 data214,721,0,74
+22160 data214,523,0,64
+22170 data214,250,0,64
+22180 data214,755,0,64
+22190 data214,85,1,64
+60000 in$=" ":zt=ti:zc=2:zd$=chr$(20)
+60010 getz$:if z$<>""then60070
+60020 ifzt<=tithenprintmid$(" {CBM-+}",zc,1);"{left}";:zc=3-zc:zt=ti+15
+60030 goto60010
+60070 z=asc(z$):zl=len(in$):if(zand127)<32thenprint" {left}";:goto60110
+60080 iffland(zand127)>64and(zand127)<91thenz$=chr$((z+128)and255)
+60090 ifzl>254then60010
+60100 in$=in$+z$:printz$;zd$;z$;
+60110 ifz=13thenin$=mid$(in$,2):printcr$;:return
+60120 ifz=20andzl>1thenin$=left$(in$,zl-1):print"{left}";:goto60010
+60130 ifz=141thenz$=chr$(-20*(zl>1)):forz=2tozl:printz$;:nextz:goto60000
+60140 goto60010
+60200 ifpn=0then60250
+60210 gosub60500:print"{down}press {rvon}return{rvof} to ";
+60220 ifpn=lpthenprint"begin:";:goto60240
+60230 print"continue:";
+60240 gett$:ift$=""then60240
+60250 ifpn=lpthenclr:print"{clr}";:goto100
+60260 pn=pn+1:print"{clr}";pg$;" - cursor #";nm$;"  (c) 1979    page";pn;"{down}"
+60270 gosub60500:return
+60500 fori=1to10:print"CCCC";:nexti:return
+62000 print"{clr}{down}{down}";tab(9);"cursor #";nm$;"  ";pg$
+62002 print"{down} copyright (c) 1980  by chris torkildson
+62010 gosub60500:print"{down}switch the railroad"
+62020 print"{down}{down}want directions? ";:gosub60000
+62030 if left$(in$,1)="y" then 62100
+62040 print"{clr}":clr:goto100
+62100 lp=2:gosub60200
+62110 print"you are the master of a large"
+62120 print"{down}switchyard. you can have up to six
+62130 print"{down}locomotives ({rvon}V{rvof}) running at a time,
+62140 print"{down}depending on your skill level.
+62150 print"{down}the object is to direct a specially
+62160 print"{down}marked train ({rvon}Q{rvof}) from one siding to
+62170 print"{down}another. you do this by giving orders
+62180 print"{down}to your yard switchmen. a problem
+62190 print"{down}occurs because you cannot stop any of
+62200 print"{down}the trains.
+62220 gosub60200:print"there are twelve switches,{$a0}labeled
+62230 print"{down}a through{$a0}l. you throw the switch by
+62240 print"{down}typing its letter. throwing a
+62250 print"{down}straight switch curves the track around
+62260 print"{down}the letter.
+62280 print"{down}{down}you must try to move the special train"
+62290 print"{down}from its start on the upper right hand
+62300 print"{down}corner to the siding near the lower
+62310 print"{down}left hand corner.
+62400 gosub60200

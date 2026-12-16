@@ -55,6 +55,6 @@ Found a mistake, or a step that left you stuck? [Open a correction](../../issues
 
 ## Licence
 
-The book, its words and pictures, is licensed [CC BY-SA 4.0](LICENSE): you may copy, change and republish it, with credit, as long as your version carries the same licence. The scripts that build it are [MIT](LICENSE-code).
+The book, its words and pictures, is licensed [CC BY-SA 4.0](LICENSE): you may copy, change and republish it, with credit, as long as your version carries the same licence. The scripts that build it, and the programs in [programs](programs), are [MIT](LICENSE-code).
 
 This handbook is not made or endorsed by ClockworkPi.
