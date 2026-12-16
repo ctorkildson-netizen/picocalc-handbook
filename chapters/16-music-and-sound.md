@@ -79,4 +79,4 @@ simimod plays both, so there's nothing to convert unless you want the room. Chap
 - Chapter 18: PicoMite and Picoware.
 - simimod's [README](https://github.com/geoffwolf98/simimod#readme), for every key, the tracker's effects, and how its sound works.
 
-*From simimod's README (0.13.11, 16 December 2026), PicoMite's manual, and the forum's "Music on the PicoCalc" thread, December 2026; simimod 0.12.1 and 0.13.11 tried on a PicoCalc, from the shell, through headphones and through Bluetooth headphones.*
+*From simimod's README (0.13.11, 16 December 2026), PicoMite's manual, and the forum's "Music on the PicoCalc" thread, December 2026; simimod 0.12.1 and 0.13.11 tried on a PicoCalc, from the shell, through headphones, and through Sony Bluetooth headphones and a Lumsing Bluetooth speaker.*
