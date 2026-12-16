@@ -14,13 +14,13 @@ The PicoCalc makes its sound the simplest way a Pico can. A program switches two
 
 ## Playing music
 
-To play the music you have, MP3s, FLACs and the rest, use simimod. For a library of MP3s, or Bluetooth headphones, there's PicoPod. PicoMite and Picoware can play music too (below).
+To play the music you have, MP3s, FLACs and the rest, use simimod. It plays through Bluetooth headphones too, on a Pico 2 W. For a library of MP3s browsed like an iPod, there's PicoPod. PicoMite and Picoware can play music too (below).
 
 ### simimod
 
 simimod, by geoffwolf98, plays almost everything: tracker modules (`.mod`, `.s3m`, `.xm`, `.it`), Commodore 64 SID tunes (`.sid`), MIDI files (`.mid`), and recordings (`.mp3`, `.flac`, `.wav`). It shows the cover of an album when it can find one, and it has a tracker for writing music of its own (below).
 
-Get `simimod-0.12.1.uf2`, or the newest, from the Releases page of [simimod](https://github.com/geoffwolf98/simimod). Rename it `simimod.uf2`, so it's easy to type, and copy it into `/pico2-apps`. Put your music in a folder called `SIMIMOD` at the top of the card; folders inside it are fine. Then:
+Get `simimod-0.13.11.uf2`, or the newest, from the Releases page of [simimod](https://github.com/geoffwolf98/simimod). Rename it `simimod.uf2`, so it's easy to type, and copy it into `/pico2-apps`. Put your music in a folder called `SIMIMOD` at the top of the card; folders inside it are fine. Then:
 
 ```
 simimod
@@ -41,6 +41,8 @@ simimod
 
 Without a key or a tune for five minutes, simimod switches the PicoCalc off. Through headphones, it plays in stereo.
 
+**Bluetooth headphones.** On a Pico 2 W, simimod plays through Bluetooth headphones or a speaker. **Shift+B** opens its Bluetooth page: put the headphones in pairing mode, press **S** to search, choose them with the arrow keys and press **Enter**. It remembers them, and reconnects by itself at the next start. A few gaps while it connects are normal; after that the sound is steady, even for 24-bit FLACs. As everywhere with Bluetooth, the sound runs about 0.2 s behind the screen.
+
 **MIDI** files hold notes, not sounds: the sounds come from a SoundFont, a `.sf2` file. simimod has a plain one of its own, and a better one, up to about 1.9 MB, can go in the `SIMIMOD` folder. Its README suggests some.
 
 **SID tunes**, the music of Commodore 64 games, are collected by the [High Voltage SID Collection](https://www.hvsc.c64.org/), with some 60,000 of them, free.
@@ -53,7 +55,7 @@ Without a key or a tune for five minutes, simimod switches the PicoCalc off. Thr
 - **PicoMite** plays MP3, WAV, FLAC and MOD files, as above, from a program or straight from the prompt.
 - **Picoware** (chapter 18) has an MP3 and WAV player of its own.
 
-> **Bluetooth speakers and headphones.** As of December 2026, PicoPod is the one PicoCalc player that sends its sound to a Bluetooth speaker or headphones, for MP3s only, and still as an experiment: it forgets the pairing each time it restarts.
+> **Bluetooth speakers and headphones.** As of December 2026, two PicoCalc players send their sound to a Bluetooth speaker or headphones: simimod, from 0.13.11, for everything it plays; and PicoPod, for MP3s only, still as an experiment that forgets the pairing each time it restarts.
 
 ## Making music
 
@@ -77,4 +79,4 @@ simimod plays both, so there's nothing to convert unless you want the room. Chap
 - Chapter 18: PicoMite and Picoware.
 - simimod's [README](https://github.com/geoffwolf98/simimod#readme), for every key, the tracker's effects, and how its sound works.
 
-*From simimod's README (0.12.1, 4 December 2026), PicoMite's manual, and the forum's "Music on the PicoCalc" thread, December 2026; simimod 0.12.1 tried on a PicoCalc, from the shell and through headphones.*
+*From simimod's README (0.13.11, 16 December 2026), PicoMite's manual, and the forum's "Music on the PicoCalc" thread, December 2026; simimod 0.12.1 and 0.13.11 tried on a PicoCalc, from the shell, through headphones and through Bluetooth headphones.*
