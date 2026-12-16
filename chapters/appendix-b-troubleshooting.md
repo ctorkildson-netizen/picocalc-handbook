@@ -173,6 +173,19 @@ Once the shell is running: programs that hang, crash, can't get online or can't 
 
 **What to do.** Get back to the shell (above). If it's your own program, build it with the stack guard turned on (picocalc-extras' `stackguard` example shows how), and the next time it overflows it says **STACK OVERFLOW** instead.
 
+### The keys stop working, or the battery reads 0%
+
+**What's going on.** The keyboard chip (Appendix G) looks after the keys and the battery reading, and very occasionally it glitches and stops answering the Pico. A program that asks it for the battery level then gets nothing back, and shows 0%. A program that waits for an answer with no time limit freezes. Blair Leduc has seen it rarely, and so have other owners on the forum.
+
+**What to do.**
+
+- Switch off and on. If the power button doesn't respond either, take the batteries out for a few seconds, with the USB-C cable unplugged.
+- The mainboard also has a reset switch for the keyboard chip alone, marked SW101, which one owner on the forum uses to recover.
+- If it keeps happening, update the keyboard firmware (chapter 6).
+- If it's your own program, read the keyboard chip with a time limit (the Pico SDK's `i2c_read_timeout_us`), as Blair's text starter does, so a glitch can't freeze it.
+
+*From the forum's [Rogue thread](https://forum.clockworkpi.com/t/rogue-exploring-the-dungeons-of-doom/19385/18), August 2025. To check: where SW101 sits, and whether it can be reached without opening the case.*
+
 ### It stalls joining Wi-Fi
 
 **What's going on.** Programs that use Wi-Fi read the network from `/ntp/ntp.cfg`, the file the shell's `ntp` command uses (it sets the clock from a time server on the internet, using NTP, the Network Time Protocol).
