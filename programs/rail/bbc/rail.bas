@@ -10,8 +10,8 @@ REM 8 x 8 pixels, as the PET's were, so the track pieces are characters
 REM again, redefined with VDU 23.
 
 REM Each round of moves takes base% + per% * trains milliseconds: the
-REM original's speed, timed on a PET 4032 in the VICE emulator.
-base% = 35 : per% = 155
+REM original's speed, timed on a PET 2001-8N in the VICE emulator.
+base% = 40 : per% = 167
 
 DIM s%(999), g%(12,2), t%(6,3), c%(8), m%(8,3), d%(3)
 MODE 10 : OFF

@@ -8,6 +8,6 @@ A railway-yard game: twelve gates, up to six trains, and none of them will stop.
 | `bbc/` | The BBC BASIC port for the PicoCalc: `rail.bas` to read, `rail.bbc` to run | Copy `rail.bbc` to the card, then `CHAIN "rail.bbc"` |
 | `mmbasic/` | The MMBasic port for the PicoCalc: `RAIL.BAS` | Copy it to the card, then `RUN "RAIL.BAS"` under PicoMite |
 
-The two ports keep the original's DATA unchanged and run at its speed: a round of moves takes 35 ms plus 155 ms for each train, as timed on a PET 4032 in VICE.
+The two ports keep the original's DATA unchanged and run at its speed: a round of moves takes 40 ms plus 167 ms for each train, as timed in VICE on a PET 2001-8N, the 8 KB machine it was written for.
 
 Copyright (c) 1980, 2026 Chris Torkildson. All three versions are MIT-licensed; see [LICENSE-code](../../LICENSE-code).

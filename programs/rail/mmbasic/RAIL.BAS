@@ -12,8 +12,8 @@ OPTION DEFAULT INTEGER
 
 CONST CW = 8, CH = 12           ' one character cell, in pixels
 ' Each round of moves takes STEPBASE + STEPPER * trains ms: the original's
-' speed, timed on a PET 4032 in the VICE emulator.
-CONST STEPBASE = 35, STEPPER = 155
+' speed, timed on a PET 2001-8N in the VICE emulator.
+CONST STEPBASE = 40, STEPPER = 167
 CONST BG = RGB(0, 0, 0), TRACK = RGB(0, 255, 0), LABEL = RGB(255, 255, 0)
 CONST INK = RGB(255, 255, 255)
 
