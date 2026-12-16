@@ -41,7 +41,7 @@ simimod
 
 Without a key or a tune for five minutes, simimod switches the PicoCalc off. Through headphones, it plays in stereo.
 
-**Bluetooth headphones.** On a Pico 2 W, simimod plays through Bluetooth headphones or a speaker. **Shift+B** opens its Bluetooth page: put the headphones in pairing mode, press **S** to search, choose them with the arrow keys and press **Enter**. It remembers them, and reconnects by itself at the next start. A few gaps while it connects are normal; after that the sound is steady, even for 24-bit FLACs. As everywhere with Bluetooth, the sound runs about 0.2 s behind the screen.
+**Bluetooth headphones.** On a Pico 2 W, simimod plays through Bluetooth headphones or a speaker. **Shift+B** opens its Bluetooth page: put the headphones in pairing mode, press **S** to search, choose them with the arrow keys and press **Enter**. It remembers them, and reconnects by itself at the next start. A few gaps while it connects are normal; after that the sound is steady, even for 24-bit FLACs. As everywhere with Bluetooth, the sound runs about 0.2 s behind the screen. Its range is a phone’s: tested against a Samsung Galaxy S25+, the headphones dropped out at the same distance from both.
 
 **MIDI** files hold notes, not sounds: the sounds come from a SoundFont, a `.sf2` file. simimod has a plain one of its own, and a better one, up to about 1.9 MB, can go in the `SIMIMOD` folder. Its README suggests some.
 
