@@ -1,9 +1,10 @@
 name: Release the book
 
-# Push a tag such as v0.1 and the EPUB is built and attached to a new release.
+# Publish a release on GitHub with a tag such as v0.9, and the EPUB is
+# built from that tag, checked, and attached to the release.
 on:
-  push:
-    tags: ["v*"]
+  release:
+    types: [published]
 
 permissions:
   contents: write
@@ -11,8 +12,12 @@ permissions:
 jobs:
   epub:
     runs-on: ubuntu-24.04
+    env:
+      TAG: ${{ github.event.release.tag_name }}
     steps:
       - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.release.tag_name }}
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
@@ -25,14 +30,9 @@ jobs:
           pip install --quiet epubcheck==5.4.0
       - name: Build and validate the EPUB
         run: |
-          scripts/build-epub.sh "$GITHUB_REF_NAME"
-          epubcheck "build/picocalc-handbook-$GITHUB_REF_NAME.epub"
-      - name: Make the release
+          scripts/build-epub.sh "$TAG"
+          epubcheck "build/picocalc-handbook-$TAG.epub"
+      - name: Attach it to the release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          gh release create "$GITHUB_REF_NAME" \
-            "build/picocalc-handbook-$GITHUB_REF_NAME.epub" \
-            --title "The PicoCalc Unofficial Handbook $GITHUB_REF_NAME" \
-            --generate-notes \
-            --verify-tag
+        run: gh release upload "$TAG" "build/picocalc-handbook-$TAG.epub" --clobber
