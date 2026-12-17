@@ -90,4 +90,4 @@ Copy `unzip.uf2` and `zip.uf2` into `/pico2-apps/` like any program. calczip's f
 
 *From the shell's user guide (version 1.3) and the READMEs of calcftp 0.1-alpha, calcterm 0.6-alpha and calczip, December 2026. usbdisk's speeds are from the shell's own tests, on a Pico Plus 2 W and a Mac, October 2026.*
 
-*To check: usbdisk from a Pico 2 W's micro-USB to Windows, start to finish; and typing calcftp's address into Windows File Explorer.*
+*usbdisk from a Pico 2 W to Windows, and calcftp's address typed into Windows File Explorer, checked by Chris, 16 December 2026.*
