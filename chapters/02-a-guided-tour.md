@@ -4,7 +4,7 @@
 
 **Summary.** Five minutes with the PicoCalc before you switch it on: what each part is, which hole is which, and which small computer sits inside it. You don't need any of it to type your first line of BASIC (chapter 3), but every later chapter assumes it, and the last section decides which of the book's programs you can run.
 
-The PicoCalc is 167 by 97 mm (6.6 by 3.8 inches), about the size of a large calculator, and it's really two computers in one case: a Raspberry Pi Pico that runs your programs, and a second, smaller chip on the mainboard, the keyboard chip, that looks after the keys, the batteries and the lights. Appendix G explains how they share the work.
+The PicoCalc is 170 by 100 mm (6.7 by 3.9 inches), about the size of a large calculator, and it's really two computers in one case: a Raspberry Pi Pico that runs your programs, and a second, smaller chip on the mainboard, the keyboard chip, that looks after the keys, the batteries and the lights. Appendix G explains how they share the work.
 
 ## The front
 

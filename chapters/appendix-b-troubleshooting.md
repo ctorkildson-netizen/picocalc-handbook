@@ -241,10 +241,10 @@ Only for things you've connected to the side header yourself. If you haven't wir
 
 ### An input reads high when nothing is connected (early Pico 2 boards)
 
-**What's going on.** The first RP2350 chips (stepping A2, marked RP2350A0A2 on the chip) have a fault Raspberry Pi lists as erratum E9: an input pin with its internal pull-down turned on can stay high once something has driven it high and let go. It's fixed in later chips.
+**What's going on.** The first RP2350 chips (stepping A2, marked RP2350A0A2 on the chip) have a fault Raspberry Pi lists as erratum E9: an input pin leaks a little current, up to about 120 µA, and once something has driven it high and let go, it can stay at about 2.2 volts. The internal pull-down is too weak to pull it back, which is how it was first noticed. It's fixed in the A4 chips, announced in July 2025.
 
 **What to do.** Use an external pull-down resistor (around 8.2 kΩ or less) on that pin, or a pull-up and inverted logic. This matters only for your own wiring on the side header; the PicoCalc's own circuits aren't affected.
 
-*To check: the wording and resistor value against Raspberry Pi's RP2350 datasheet, section on errata.*
+*Erratum RP2350-E9 and its fix, checked against Hackaday's and Hackster's reports of the datasheet, 16 December 2026.*
 
 Checked on: 4 December 2026, Pico 2 W and Pimoroni Pico Plus 2 W, picocalc-shell 1.3.
