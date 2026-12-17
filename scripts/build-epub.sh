@@ -8,6 +8,9 @@ version="${1:-draft}"
 out="build/picocalc-handbook-${version}.epub"
 mkdir -p build
 
+# Appendix C's chapter references are counted from the chapters as they stand.
+python3 scripts/glossary.py >/dev/null
+
 # Foreword, numbered chapters, then appendices: the file names sort that way.
 set -- chapters/00-*.md chapters/[0-9][0-9]-*.md chapters/appendix-*.md
 chapters=$(printf '%s\n' "$@" | awk '!seen[$0]++')

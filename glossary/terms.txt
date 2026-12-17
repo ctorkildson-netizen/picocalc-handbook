@@ -1,0 +1,281 @@
+# The glossary's terms. scripts/glossary.py turns this file into
+# chapters/appendix-c-glossary.md, adding to each entry the chapters
+# where the term is used most.
+#
+# An entry starts with "## " and the term. Optional lines after it:
+#   match: a regular expression to count in the chapters (default: the term)
+#   case: no      count without regard to capitals
+#   refs: none    no chapter list (for words used everywhere)
+#   refs: 4, 7, B a list given by hand instead of counted
+#   see: Other    a cross-reference entry with no definition
+# Everything else is the definition, one paragraph.
+
+## 8.3 name
+match: 8\.3
+A file name in the old DOS form: up to eight characters, a dot and up to three more, in capitals. The loader's card reader only understands these, which is why the shell's file must be called exactly `BOOT2350.UF2`.
+
+## 18650
+The size of battery cell the PicoCalc takes, 18 mm across and 65 mm long: a lithium-ion cell of about 3.7 volts. It takes two.
+
+## ASCII
+The code that numbers letters, digits and punctuation from 0 to 127. The PicoCalc's keys send ASCII for everything that prints.
+
+## AXP2101
+The PicoCalc's power chip. It charges the cells, switches the power on and off, and measures the battery. A cell put in backwards destroys it.
+
+## backlight
+The light behind the screen, and the separate one behind the keys. The keyboard chip runs both: Alt with comma or full stop for the screen, Alt with Space for the keys.
+
+## BBC BASIC
+R. T. Russell's BASIC, descended from the one built into the BBC Micro, ported to the Pico by Memotech-Bill. This book's version runs from the shell.
+
+## BIOS
+match: BIOS|keyboard firmware
+On the PicoCalc, the keyboard chip's firmware: it reads the keys, runs the backlights and the power, and answers the Pico. Nothing to do with a PC's BIOS except the name.
+
+## Bluetooth
+Short-range radio for keyboards, mice, headphones and speakers. Of the Picos that fit, only the W boards have it.
+
+## BOOTSEL
+The small button on the Pico. Held down while the USB cable goes in, it makes the Pico appear on a computer as a drive called RP2350 (or RPI-RP2), ready to take a `.uf2` file.
+
+## btpair
+The shell's program for pairing Bluetooth keyboards, mice and other devices with the PicoCalc.
+
+## calcftp
+Our FTP server for the PicoCalc, run with `ftp`. While it runs, a computer on the same Wi-Fi network can reach the card's files.
+
+## calcterm
+Our terminal program. It connects the PicoCalc to other computers by cable, telnet or SSH, and behaves as a DEC VT100 did.
+
+## ClockworkPi
+The company that designs and sells the PicoCalc, and publishes its schematics and code.
+
+## Ctrl+Esc
+match: Ctrl\+Esc
+Leaves the program you're in and goes back to the shell, in programs that follow this book's house rules. If there's work not saved, it asks first.
+
+## Diamond
+Our WordStar-style word processor.
+
+## emulator
+case: no
+A program that behaves like another computer, so that computer's software runs on the PicoCalc: a NES, a TRS-80, a PC.
+
+## EPUB
+The standard file format for ebooks. PicoPub reads it, and this book is published in it.
+
+## exFAT
+The card format most cards of 64 GB and more come in. The shell can't read it, so such a card has to be reformatted as FAT32.
+
+## FAT32
+The way of organising a card's files that every computer can read, and the one the shell needs. The shell also reads the older FAT16.
+
+## firmware
+case: no
+Software that lives inside a device and runs it, rather than a program you choose to start: the keyboard chip's BIOS, for example.
+
+## flash
+match: \bflash\b
+The Pico's own memory that keeps its contents with the power off. The loader lives at its start; the shell copies each program you run into the space after it.
+
+## FLAC
+A sound format that compresses without losing anything. simimod plays it.
+
+## Frotz
+An interpreter for Infocom's text adventures and others in the Z-machine format, ported to the PicoCalc by Blair Leduc.
+
+## FTP
+File Transfer Protocol: an old, simple way of moving files across a network, with nothing encrypted. calcftp speaks it.
+
+## FUZIX
+Alan Cox's small UNIX-like system, for machines too small for Linux. A PicoCalc build comes on the kit's card.
+
+## GitHub
+The website where most PicoCalc software is published. Each version's files are under the project's Releases.
+
+## GPL
+match: GPL
+The GNU General Public Licence: you may use, change and share the program, but what you share must stay under the GPL, with its source.
+
+## H (in a board's name)
+match: Pico H|Pico 2 WH
+The board comes with its pins soldered on, as the Pico H in the kit does.
+
+## hex key
+The small L-shaped key, 2.5 mm across, that comes in the kit and fits the case's screws.
+
+## I²C
+A two-wire link that lets chips talk to each other slowly. The Pico asks the keyboard chip for keys over it, at 10 kHz.
+
+## keyboard chip
+case: no
+The second, smaller computer on the mainboard, an STM32-class CKS32F103. It reads the keys, runs the backlights and the power, and hands each key to the Pico.
+
+## loader
+match: \bloader\b|UF2 Loader
+pelrun's UF2 Loader: a small program at the start of the Pico's flash that runs first, every time, and starts the shell, or a program, from the card.
+
+## Luckfox Lyra
+match: Luckfox
+A small Linux board that fits the Pico's socket and turns the PicoCalc into a pocket Linux computer.
+
+## mainboard
+case: no
+The PicoCalc's main circuit board, with the keyboard, the keyboard chip, the power chip, the card slot and the sockets.
+
+## MD5
+A short fingerprint of a file, 32 letters and digits long. If a file's MD5 matches the one published with it, it arrived intact.
+
+## micro-USB
+The small, older USB socket on the Pico itself. It's the one BOOTSEL and `usbdisk` use, and it doesn't charge the batteries.
+
+## MicroPython
+Python made small enough for microcontrollers. Several PicoCalc versions exist.
+
+## MIT licence
+match: \bMIT\b
+A short, generous licence: use, change and share the program as you like, keeping its copyright notice. The programs in this book's repository use it.
+
+## MMBasic
+Geoff Graham's BASIC, the language inside PicoMite.
+
+## mothpad
+A word processor for the PicoCalc, with its menus on the F keys.
+
+## MP3
+The common compressed sound format. simimod plays it.
+
+## NTP
+Network Time Protocol: how the PicoCalc sets its clock from the internet, over Wi-Fi, with the shell's `ntp`.
+
+## ntp.cfg
+match: ntp\.cfg
+The file `/ntp/ntp.cfg` on the card, holding your Wi-Fi network's name and password. Most programs that use Wi-Fi read it. It's plain text, so keep the card safe.
+
+## Pico
+match: \bPico\b
+Raspberry Pi's small computer board that plugs into the PicoCalc and does all its computing. Several kinds fit.
+refs: 2, 25
+
+## pico2-apps
+match: pico2-apps
+The folder `/pico2-apps/` on the card, where programs for a Pico 2 go. Typing a program's name at the shell runs the copy there.
+
+## Pico 2 W
+The Pico with the RP2350 chip, Wi-Fi and Bluetooth: the board this book is written for.
+
+## Pico Plus 2 W
+match: Pico Plus 2
+Pimoroni's version of the Pico 2 W, with 8 MB of PSRAM and a USB-C socket.
+
+## PicoMite
+Geoff Graham and Peter Mather's BASIC computer for the Pico, built on MMBasic. It's on the kit's card.
+
+## PicoPub
+Our ebook reader for the PicoCalc. It reads EPUB files.
+
+## PSRAM
+Extra memory on a chip of its own: 8 MB on the PicoCalc's mainboard, and 8 MB more on a Pico Plus 2 W. The mainboard's is read a few bytes at a time, good for storage but too slow to run programs from.
+
+## PWM
+Pulse-width modulation: making a sound, or dimming a light, by switching a pin on and off very fast. The PicoCalc's speakers are driven this way.
+
+## RP2040
+match: RP2040
+The chip on the first Picos, such as the Pico H. Programs built for it don't run on an RP2350, or the other way round.
+
+## RP2350
+The chip on the Pico 2 boards: faster than the RP2040, with more memory, and the one this book is written for.
+
+## run-length encoding
+match: run-length|RLE
+Storing a run of repeats as a count and a value, "ten spaces" in place of ten spaces. Rail keeps its track this way.
+
+## SD card
+The memory card in the slot on the left. It holds the shell, your programs and your files.
+
+## serial
+case: no
+match: \bserial\b
+Sending data one bit after another down a wire. The PicoCalc's USB-C socket carries a serial link to a computer, and calcterm can use a serial cable.
+
+## shell
+Blair Leduc's command line for the PicoCalc, loaded from `BOOT2350.UF2` on the card: the base this book builds on. It comes in a UNIX flavour and a DOS flavour.
+refs: 4, 7
+
+## Shift+F5
+match: Shift\+F5
+Saves a screenshot, in programs that support it. It's F10, which few programs need for anything else.
+
+## side connector
+match: side connector|side header
+The row of pins on the PicoCalc's side, for your own wiring: some of the Pico's pins, and power.
+
+## simimod
+geoffwolf98's music player: tracker modules, SID tunes, MIDI files, MP3, FLAC and WAV, through the speakers, headphones or Bluetooth.
+
+## SPI
+A fast link between chips over four wires. The screen and the SD card are both on SPI.
+
+## SSH
+Secure Shell: an encrypted way of logging in to another computer. calcterm speaks it; use it in preference to telnet.
+
+## STM32
+see: keyboard chip
+
+## telnet
+case: no
+An old way of logging in to another computer, with nothing encrypted. Many BBSes still use it.
+
+## tokenised
+match: tokeni[sz]ed
+Stored as a BASIC's internal codes, not as text. BBC BASIC's `.bbc` files are tokenised; its `.bas` files are text.
+
+## toshell.uf2
+match: toshell
+A tiny program that only hands back to the shell. Copied on through BOOTSEL, it rescues a PicoCalc stuck in a program with no way out.
+
+## tracker module
+match: tracker
+A music file that holds short recordings of instruments and the notes to play them with, not a recording of the whole piece: `.mod`, `.s3m`, `.xm`, `.it`. simimod plays them.
+
+## UART
+The Pico's serial port hardware.
+
+## UF2
+match: \bUF2\b|\.uf2
+The file format for programs that run on a Pico. A `.uf2` file is a whole program, ready to copy to the card or, through BOOTSEL, to the Pico.
+
+## UF2 Loader
+see: loader
+
+## usbdisk
+The shell's command that makes the card appear on a computer as a USB drive, through the Pico's own USB socket.
+
+## USB-C
+The PicoCalc's own USB socket, on the top edge. It charges the batteries and carries a serial link to a computer; the keyboard chip's firmware is updated through it.
+
+## vi
+match: \bvi\b
+The classic UNIX editor, and the shell's own in its UNIX flavour. In the DOS flavour the shell's editor is `EDIT`.
+
+## VT100
+DEC's terminal of 1978, whose control codes became the standard way to drive a text screen. calcterm behaves like one.
+
+## W (in a board's name)
+match: Pico 2 W|Pico W|Plus 2 W
+Wireless: the board has Wi-Fi and Bluetooth.
+
+## Wi-Fi
+Wireless networking. The PicoCalc uses it, on a W board, to set its clock, move files and reach other computers.
+
+## Z-machine
+Infocom's imaginary computer for text adventures. A story file runs anywhere there's an interpreter for it, such as Frotz.
+
+## zip
+match: \bzip\b|\.zip
+A file that packs many files into one, compressed. calczip's `unzip` unpacks one on the PicoCalc.
+
+## ZMODEM
+A way of sending files over a terminal link, with error checking, from 1986. calcterm uses it.
