@@ -8,7 +8,7 @@
 
 **8.3 name.** A file name in the old DOS form: up to eight characters, a dot and up to three more, in capitals. The loader's card reader only understands these, which is why the shell's file must be called exactly `BOOT2350.UF2`. *Chapters [4](#chapter-4-installing-firmware) and [5](#chapter-5-the-sd-card).*
 
-**18650.** The size of battery cell the PicoCalc takes, 18 mm across and 65 mm long: a lithium-ion cell of about 3.7 volts. It takes two. *Appendix [F](#appendix-f-safety).*
+**18650.** The size of battery cell the PicoCalc takes, 18 mm across and 65 mm long: a lithium-ion cell of about 3.7 volts. It runs on one, and has room for a matched second. *Appendix [F](#appendix-f-safety).*
 
 ### A
 

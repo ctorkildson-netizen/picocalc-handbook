@@ -13,6 +13,7 @@ An 18650 is a lithium-ion cell holding a little less energy than a phone’s bat
 - **Never let the ends touch metal.** A cell shorted by keys or coins in a pocket can overheat and catch fire. Carry spares in a plastic cell case, or with their ends taped.
 - **Check the wrapper.** The cell’s plastic sleeve is its insulation: the whole metal can is the negative end, and only the sleeve keeps it from the positive one. A split or torn sleeve can short in the holder. Retire the cell, or have it rewrapped.
 - **The right way round, every time.** A cell put in backwards destroys the PicoCalc’s power chip, an AXP2101 (chapter 1, Appendix B). Look at the drawing in the battery holder before every change of cells.
+- **Change both, never one.** The PicoCalc runs on one cell, so it's tempting to swap a flat cell for a full one while the other stays in. Don't: the two are wired side by side, and a full cell put in beside a flat one pushes current straight into it. Change them as a pair, both charged.
 - **Storing it.** For a month or more on the shelf, take the cells out (Appendix B explains why they drain), and keep them half charged, in a case, somewhere cool.
 - **Recycling.** Never put a lithium cell in the household rubbish, where a crushed cell can start a fire in the truck. Tape its ends and take it to a battery drop-off; many hardware and electronics shops have one.
 
