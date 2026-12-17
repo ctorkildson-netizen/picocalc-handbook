@@ -55,6 +55,8 @@ Chapter 18 links each of the other systems to its own home, and Part 3 does the 
 ## Testing without a PicoCalc
 
 - **PicoCalcEmu,** by Antonio, of Scalar Soft: [scalarcalc.itch.io/picocalc-emulator](https://scalarcalc.itch.io/picocalc-emulator). News of each version goes to the forum's [PicoCalcEmu - A Great PicoCalc Emulator](https://forum.clockworkpi.com/t/picocalcemu-a-great-picocalc-emulator/24102) thread (chapter 23).
+- **MMB4L,** Thomas Hugo Williams's MMBasic for Linux: [github.com/thwill1000/mmb4l](https://github.com/thwill1000/mmb4l). Geoff Graham's MMBasic interpreter itself, ported to run on a PC, so it's good for trying out PicoMite programs before they go on the card. It has no PicoCalc screen or pins.
+- **PicoCalc BASIC,** by Ariel Palazzesi, for Linux: [its forum thread](https://forum.clockworkpi.com/t/picocalc-basic-free-mmbasic-compatible-desktop-emulator-for-linux/23948). A new program, written from scratch to behave like the PicoCalc's MMBasic, screen included. Small differences from the real thing are still turning up, so check a program on the PicoCalc before you trust it.
 
 ## Things to read
 
