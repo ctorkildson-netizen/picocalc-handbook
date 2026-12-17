@@ -12,7 +12,7 @@
 
 ## 8.3 name
 match: 8\.3
-A file name in the old DOS form: up to eight characters, a dot and up to three more, in capitals. The loader's card reader only understands these, which is why the shell's file must be called exactly `BOOT2350.UF2`.
+A file name in the old DOS form: up to eight characters, a dot and up to three more, in *capitals*. The loader's card reader only understands these, which is why the shell's file must be called exactly `BOOT2350.UF2`.
 
 ## 18650
 The size of battery cell the PicoCalc takes, 18 mm across and 65 mm long: a lithium-ion cell of about 3.7 volts. It runs on one, and has room for a matched second.
@@ -24,7 +24,7 @@ The code that numbers letters, digits and punctuation from 0 to 127. The PicoCal
 The PicoCalc's power chip. It charges the cells, switches the power on and off, and measures the battery. A cell put in backwards destroys it.
 
 ## backlight
-The light behind the screen, and the separate one behind the keys. The keyboard chip runs both: Alt with comma or full stop for the screen, Alt with Space for the keys.
+The light behind the screen, and the separate one behind the keys. The keyboard chip runs both: Alt with comma or period for the screen, Alt with Space for the keys.
 
 ## BBC BASIC
 R. T. Russell's BASIC, descended from the one built into the BBC Micro, ported to the Pico by Memotech-Bill. This book's version runs from the shell.
@@ -131,7 +131,7 @@ A short fingerprint of a file, 32 letters and digits long. If a file's MD5 match
 The small, older USB socket on the Pico itself. It's the one BOOTSEL and `usbdisk` use, and it doesn't charge the batteries.
 
 ## MicroPython
-Python made small enough for microcontrollers. Several PicoCalc versions exist.
+The Python programming language made small enough for microcontrollers. Several PicoCalc versions exist.
 
 ## MIT licence
 match: \bMIT\b

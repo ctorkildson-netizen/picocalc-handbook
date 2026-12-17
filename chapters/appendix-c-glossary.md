@@ -6,7 +6,7 @@
 
 ### 0–9
 
-**8.3 name.** A file name in the old DOS form: up to eight characters, a dot and up to three more, in capitals. The loader's card reader only understands these, which is why the shell's file must be called exactly `BOOT2350.UF2`. *Chapters [4](#chapter-4-installing-firmware) and [5](#chapter-5-the-sd-card).*
+**8.3 name.** A file name in the old DOS form: up to eight characters, a dot and up to three more, in *capitals*. The loader's card reader only understands these, which is why the shell's file must be called exactly `BOOT2350.UF2`. *Chapters [4](#chapter-4-installing-firmware) and [5](#chapter-5-the-sd-card).*
 
 **18650.** The size of battery cell the PicoCalc takes, 18 mm across and 65 mm long: a lithium-ion cell of about 3.7 volts. It runs on one, and has room for a matched second. *Appendix [F](#appendix-f-safety).*
 
@@ -18,7 +18,7 @@
 
 ### B
 
-**backlight.** The light behind the screen, and the separate one behind the keys. The keyboard chip runs both: Alt with comma or full stop for the screen, Alt with Space for the keys. *Chapters [6](#chapter-6-the-keyboard-bios) and [7](#chapter-7-the-shell).*
+**backlight.** The light behind the screen, and the separate one behind the keys. The keyboard chip runs both: Alt with comma or period for the screen, Alt with Space for the keys. *Chapters [6](#chapter-6-the-keyboard-bios) and [7](#chapter-7-the-shell).*
 
 **BBC BASIC.** R. T. Russell's BASIC, descended from the one built into the BBC Micro, ported to the Pico by Memotech-Bill. This book's version runs from the shell. *Appendix [H](#appendix-h-bbc-basic-and-mmbasic).*
 
@@ -102,7 +102,7 @@
 
 **micro-USB.** The small, older USB socket on the Pico itself. It's the one BOOTSEL and `usbdisk` use, and it doesn't charge the batteries. *Chapters [2](#chapter-2-a-guided-tour) and [4](#chapter-4-installing-firmware).*
 
-**MicroPython.** Python made small enough for microcontrollers. Several PicoCalc versions exist. *Chapters [4](#chapter-4-installing-firmware), [8](#chapter-8-getting-programs), [14](#chapter-14-writing) and [18](#chapter-18-other-systems).*
+**MicroPython.** The Python programming language made small enough for microcontrollers. Several PicoCalc versions exist. *Chapters [4](#chapter-4-installing-firmware), [8](#chapter-8-getting-programs), [14](#chapter-14-writing) and [18](#chapter-18-other-systems).*
 
 **MIT licence.** A short, generous licence: use, change and share the program as you like, keeping its copyright notice. The programs in this book's repository use it. *Chapter [18](#chapter-18-other-systems).*
 
