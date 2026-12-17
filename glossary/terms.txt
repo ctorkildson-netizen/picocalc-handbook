@@ -17,8 +17,11 @@ A file name in the old DOS form: up to eight characters, a dot and up to three m
 ## 18650
 The size of battery cell the PicoCalc takes, 18 mm across and 65 mm long: a lithium-ion cell of about 3.7 volts. It runs on one, and has room for a matched second.
 
+## ABS
+The tough plastic the PicoCalc's case is made of (acrylonitrile butadiene styrene), the same plastic as LEGO bricks.
+
 ## ASCII
-The code that numbers letters, digits and punctuation from 0 to 127. The PicoCalc's keys send ASCII for everything that prints.
+American Standard Code for Information Interchange: the code that numbers letters, digits and punctuation from 0 to 127. The PicoCalc's keys send ASCII for everything that prints.
 
 ## AXP2101
 The PicoCalc's power chip. It charges the cells, switches the power on and off, and measures the battery. A cell put in backwards destroys it.
@@ -27,7 +30,7 @@ The PicoCalc's power chip. It charges the cells, switches the power on and off, 
 The light behind the screen, and the separate one behind the keys. The keyboard chip runs both: Alt with comma or period for the screen, Alt with Space for the keys.
 
 ## BBC BASIC
-R. T. Russell's BASIC, descended from the one built into the BBC Micro, ported to the Pico by Memotech-Bill. This book's version runs from the shell.
+R. T. Russell's BASIC, descended from the one built into the BBC Micro (the computer Acorn made in 1981 for the British Broadcasting Corporation), ported to the Pico by Memotech-Bill. This book's version runs from the shell.
 
 ## BIOS
 match: BIOS|keyboard firmware
@@ -46,10 +49,10 @@ The shell's program for pairing Bluetooth keyboards, mice and other devices with
 Our FTP server for the PicoCalc, run with `ftp`. While it runs, a computer on the same Wi-Fi network can reach the card's files.
 
 ## calcterm
-Our terminal program. It connects the PicoCalc to other computers by cable, telnet or SSH, and behaves as a DEC VT100 did.
+Our terminal program. It connects the PicoCalc to other computers by cable, telnet or SSH, and behaves like a DEC VT100 terminal.
 
 ## ClockworkPi
-The company that designs and sells the PicoCalc, and publishes its schematics and code.
+The company that designs and sells the PicoCalc, along with other small computers such as the DevTerm and uConsole, and publishes their schematics and code.
 
 ## Ctrl+Esc
 match: Ctrl\+Esc
@@ -60,7 +63,7 @@ Our WordStar-style word processor.
 
 ## emulator
 case: no
-A program that behaves like another computer, so that computer's software runs on the PicoCalc: a NES, a TRS-80, a PC.
+A program that behaves like another computer, so that computer's software, operating system and all, runs on the PicoCalc: a NES, a TRS-80, a PC.
 
 ## EPUB
 The standard file format for ebooks. PicoPub reads it, and this book is published in it.
@@ -69,7 +72,7 @@ The standard file format for ebooks. PicoPub reads it, and this book is publishe
 The card format most cards of 64 GB and more come in. The shell can't read it, so such a card has to be reformatted as FAT32.
 
 ## FAT32
-The way of organising a card's files that every computer can read, and the one the shell needs. The shell also reads the older FAT16.
+File Allocation Table, 32-bit version: the way of organising a card's files that every computer can read, and the one the shell needs. The shell also reads the older FAT16.
 
 ## firmware
 case: no
@@ -93,6 +96,9 @@ Alan Cox's small UNIX-like system, for machines too small for Linux. A PicoCalc 
 
 ## GitHub
 The website where most PicoCalc software is published. Each version's files are under the project's Releases.
+
+## GPIO
+General-purpose input/output: a pin that a program can switch on or off, or read, one bit at a time. Some of the Pico's GPIO pins come out on the side connector.
 
 ## GPL
 match: GPL
@@ -125,7 +131,7 @@ case: no
 The PicoCalc's main circuit board, with the keyboard, the keyboard chip, the power chip, the card slot and the sockets.
 
 ## MD5
-A short fingerprint of a file, 32 letters and digits long. If a file's MD5 matches the one published with it, it arrived intact.
+Message Digest 5: a short fingerprint of a file, 32 letters and digits long. If a file's MD5 matches the one published with it, it arrived intact.
 
 ## micro-USB
 The small, older USB socket on the Pico itself. It's the one BOOTSEL and `usbdisk` use, and it doesn't charge the batteries.
@@ -193,7 +199,7 @@ match: run-length|RLE
 Storing a run of repeats as a count and a value, "ten spaces" in place of ten spaces. Rail keeps its track this way.
 
 ## SD card
-The memory card in the slot on the left. It holds the shell, your programs and your files.
+Secure Digital card: the memory card in the slot on the left. It holds the shell, your programs and your files.
 
 ## serial
 case: no
@@ -214,6 +220,10 @@ The row of pins on the PicoCalc's side, for your own wiring: some of the Pico's 
 
 ## simimod
 geoffwolf98's music player: tracker modules, SID tunes, MIDI files, MP3, FLAC and WAV, through the speakers, headphones or Bluetooth.
+
+## Southbridge
+refs: none
+Blair Leduc's name for the keyboard chip, after the chip in a PC that looks after the slower parts, the keyboard among them. This book calls it the keyboard chip.
 
 ## SPI
 A fast link between chips over four wires. The screen and the SD card are both on SPI.

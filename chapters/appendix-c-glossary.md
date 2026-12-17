@@ -12,7 +12,9 @@
 
 ### A
 
-**ASCII.** The code that numbers letters, digits and punctuation from 0 to 127. The PicoCalc's keys send ASCII for everything that prints. *Chapter [19](#chapter-19-rail-three-ways).*
+**ABS.** The tough plastic the PicoCalc's case is made of (acrylonitrile butadiene styrene), the same plastic as LEGO bricks. *Appendix [E](#appendix-e-specifications).*
+
+**ASCII.** American Standard Code for Information Interchange: the code that numbers letters, digits and punctuation from 0 to 127. The PicoCalc's keys send ASCII for everything that prints. *Chapter [19](#chapter-19-rail-three-ways).*
 
 **AXP2101.** The PicoCalc's power chip. It charges the cells, switches the power on and off, and measures the battery. A cell put in backwards destroys it. *Appendices [B](#appendix-b-troubleshooting) and [F](#appendix-f-safety).*
 
@@ -20,7 +22,7 @@
 
 **backlight.** The light behind the screen, and the separate one behind the keys. The keyboard chip runs both: Alt with comma or period for the screen, Alt with Space for the keys. *Chapters [6](#chapter-6-the-keyboard-bios) and [7](#chapter-7-the-shell).*
 
-**BBC BASIC.** R. T. Russell's BASIC, descended from the one built into the BBC Micro, ported to the Pico by Memotech-Bill. This book's version runs from the shell. *Appendix [H](#appendix-h-bbc-basic-and-mmbasic).*
+**BBC BASIC.** R. T. Russell's BASIC, descended from the one built into the BBC Micro (the computer Acorn made in 1981 for the British Broadcasting Corporation), ported to the Pico by Memotech-Bill. This book's version runs from the shell. *Appendix [H](#appendix-h-bbc-basic-and-mmbasic).*
 
 **BIOS.** On the PicoCalc, the keyboard chip's firmware: it reads the keys, runs the backlights and the power, and answers the Pico. Nothing to do with a PC's BIOS except the name. *Chapter [6](#chapter-6-the-keyboard-bios).*
 
@@ -34,9 +36,9 @@
 
 **calcftp.** Our FTP server for the PicoCalc, run with `ftp`. While it runs, a computer on the same Wi-Fi network can reach the card's files. *Chapter [9](#chapter-9-moving-files); Appendix [D](#appendix-d-where-to-find-things).*
 
-**calcterm.** Our terminal program. It connects the PicoCalc to other computers by cable, telnet or SSH, and behaves as a DEC VT100 did. *Chapters [9](#chapter-9-moving-files) and [13](#chapter-13-reaching-other-computers).*
+**calcterm.** Our terminal program. It connects the PicoCalc to other computers by cable, telnet or SSH, and behaves like a DEC VT100 terminal. *Chapters [9](#chapter-9-moving-files) and [13](#chapter-13-reaching-other-computers).*
 
-**ClockworkPi.** The company that designs and sells the PicoCalc, and publishes its schematics and code. *Chapters [1](#chapter-1-whats-in-the-box), [6](#chapter-6-the-keyboard-bios) and [26](#chapter-26-repairs); Appendix [B](#appendix-b-troubleshooting).*
+**ClockworkPi.** The company that designs and sells the PicoCalc, along with other small computers such as the DevTerm and uConsole, and publishes their schematics and code. *Chapters [1](#chapter-1-whats-in-the-box), [6](#chapter-6-the-keyboard-bios) and [26](#chapter-26-repairs); Appendix [B](#appendix-b-troubleshooting).*
 
 **Ctrl+Esc.** Leaves the program you're in and goes back to the shell, in programs that follow this book's house rules. If there's work not saved, it asks first. *Chapters [4](#chapter-4-installing-firmware) and [17](#chapter-17-games-and-emulators); Appendix [A](#appendix-a-keys).*
 
@@ -46,7 +48,7 @@
 
 ### E
 
-**emulator.** A program that behaves like another computer, so that computer's software runs on the PicoCalc: a NES, a TRS-80, a PC. *Chapters [5](#chapter-5-the-sd-card), [17](#chapter-17-games-and-emulators) and [19](#chapter-19-rail-three-ways); Appendix [D](#appendix-d-where-to-find-things).*
+**emulator.** A program that behaves like another computer, so that computer's software, operating system and all, runs on the PicoCalc: a NES, a TRS-80, a PC. *Chapters [5](#chapter-5-the-sd-card), [17](#chapter-17-games-and-emulators) and [19](#chapter-19-rail-three-ways); Appendix [D](#appendix-d-where-to-find-things).*
 
 **EPUB.** The standard file format for ebooks. PicoPub reads it, and this book is published in it. *Chapter [15](#chapter-15-pictures-and-books); Appendix [D](#appendix-d-where-to-find-things).*
 
@@ -54,7 +56,7 @@
 
 ### F
 
-**FAT32.** The way of organising a card's files that every computer can read, and the one the shell needs. The shell also reads the older FAT16. *Chapter [5](#chapter-5-the-sd-card).*
+**FAT32.** File Allocation Table, 32-bit version: the way of organising a card's files that every computer can read, and the one the shell needs. The shell also reads the older FAT16. *Chapter [5](#chapter-5-the-sd-card).*
 
 **firmware.** Software that lives inside a device and runs it, rather than a program you choose to start: the keyboard chip's BIOS, for example. *Chapters [4](#chapter-4-installing-firmware) and [6](#chapter-6-the-keyboard-bios); Appendices [A](#appendix-a-keys) and [B](#appendix-b-troubleshooting).*
 
@@ -71,6 +73,8 @@
 ### G
 
 **GitHub.** The website where most PicoCalc software is published. Each version's files are under the project's Releases. *Chapters [8](#chapter-8-getting-programs) and [18](#chapter-18-other-systems).*
+
+**GPIO.** General-purpose input/output: a pin that a program can switch on or off, or read, one bit at a time. Some of the Pico's GPIO pins come out on the side connector. *Chapter [13](#chapter-13-reaching-other-computers); Appendix [G](#appendix-g-theory-of-operation).*
 
 **GPL.** The GNU General Public Licence: you may use, change and share the program, but what you share must stay under the GPL, with its source. *Chapter [18](#chapter-18-other-systems).*
 
@@ -98,7 +102,7 @@
 
 **mainboard.** The PicoCalc's main circuit board, with the keyboard, the keyboard chip, the power chip, the card slot and the sockets. *Chapters [1](#chapter-1-whats-in-the-box), [2](#chapter-2-a-guided-tour) and [26](#chapter-26-repairs); Appendix [B](#appendix-b-troubleshooting).*
 
-**MD5.** A short fingerprint of a file, 32 letters and digits long. If a file's MD5 matches the one published with it, it arrived intact. *Chapter [6](#chapter-6-the-keyboard-bios).*
+**MD5.** Message Digest 5: a short fingerprint of a file, 32 letters and digits long. If a file's MD5 matches the one published with it, it arrived intact. *Chapter [6](#chapter-6-the-keyboard-bios).*
 
 **micro-USB.** The small, older USB socket on the Pico itself. It's the one BOOTSEL and `usbdisk` use, and it doesn't charge the batteries. *Chapters [2](#chapter-2-a-guided-tour) and [4](#chapter-4-installing-firmware).*
 
@@ -146,7 +150,7 @@
 
 ### S
 
-**SD card.** The memory card in the slot on the left. It holds the shell, your programs and your files. *Chapters [1](#chapter-1-whats-in-the-box), [2](#chapter-2-a-guided-tour) and [4](#chapter-4-installing-firmware); Appendix [G](#appendix-g-theory-of-operation).*
+**SD card.** Secure Digital card: the memory card in the slot on the left. It holds the shell, your programs and your files. *Chapters [1](#chapter-1-whats-in-the-box), [2](#chapter-2-a-guided-tour) and [4](#chapter-4-installing-firmware); Appendix [G](#appendix-g-theory-of-operation).*
 
 **serial.** Sending data one bit after another down a wire. The PicoCalc's USB-C socket carries a serial link to a computer, and calcterm can use a serial cable. *Chapters [2](#chapter-2-a-guided-tour), [9](#chapter-9-moving-files) and [13](#chapter-13-reaching-other-computers); Appendix [G](#appendix-g-theory-of-operation).*
 
@@ -157,6 +161,8 @@
 **side connector.** The row of pins on the PicoCalc's side, for your own wiring: some of the Pico's pins, and power. *Chapters [13](#chapter-13-reaching-other-computers) and [27](#chapter-27-mods); Appendices [B](#appendix-b-troubleshooting) and [E](#appendix-e-specifications).*
 
 **simimod.** geoffwolf98's music player: tracker modules, SID tunes, MIDI files, MP3, FLAC and WAV, through the speakers, headphones or Bluetooth. *Chapter [16](#chapter-16-music-and-sound).*
+
+**Southbridge.** Blair Leduc's name for the keyboard chip, after the chip in a PC that looks after the slower parts, the keyboard among them. This book calls it the keyboard chip.
 
 **SPI.** A fast link between chips over four wires. The screen and the SD card are both on SPI. *Appendices [E](#appendix-e-specifications), [G](#appendix-g-theory-of-operation) and [H](#appendix-h-bbc-basic-and-mmbasic).*
 
