@@ -25,7 +25,7 @@ Every system here is a single file you put on the Pico, usually a `.uf2`. Most c
 A small UNIX-like operating system by Alan Cox, for machines too small for Linux. ClockworkPi's PicoCalc build is on the kit's card, with the disk image it runs from.
 
 - **Boards:** Pico (the kit's card); a Pico 2 build, from Wez Furlong's FUZIX fork, is on ClockworkPi's GitHub.
-- **With the shell:** not yet tried. It needs its own disk image on the card (forum: pelrun).
+- **With the shell:** not tested for this book. It needs its own disk image on the card (forum: pelrun).
 - **Get it:** the kit's card, or ClockworkPi's PicoCalc repository.
 - **Licence:** GPL-2.0 (FUZIX).
 - **Last release:** PicoCalc build 1.1 (Pico 2), 6 April 2025.
@@ -45,7 +45,7 @@ Not a Pico at all: the Luckfox Lyra is a small Linux board that fits the Pico's 
 Python for microcontrollers, by Damien George and many others. Several PicoCalc versions exist. zenodante's drivers give a REPL, an editor and a VT100 terminal, with builds for the Pico, Pico 2 and Pico 2 W, and one with the ulab and eigenmath maths libraries. LofiFren's PicoCalc MicroPython, for the Pico 2 W, adds an app menu, games, a synthesiser, Wi-Fi, an SSH client and a desktop dashboard for moving files.
 
 - **Boards:** Pico, Pico 2, Pico 2 W (zenodante); Pico 2 W (LofiFren).
-- **With the shell:** not yet tried. Its files live in the Pico's flash, so check before mixing it with the loader (chapter 4).
+- **With the shell:** not tested for this book. Its files live in the Pico's flash, so check before mixing it with the loader (chapter 4).
 - **Get it:** github.com/zenodante/PicoCalc-micropython-driver; github.com/LofiFren/PicoCalc.
 - **Licence:** MicroPython itself is MIT; LofiFren's is MIT; zenodante's repository doesn't state one.
 - **Last release:** zenodante 2025-05-02; LofiFren v3.1, October 2026.
@@ -55,7 +55,7 @@ Python for microcontrollers, by Damien George and many others. Several PicoCalc 
 C# on a microcontroller. You write programs in Visual Studio on a PC and send them to the PicoCalc over USB. Sydney680928's PicoCalcNano drivers, published as NuGet packages, cover the keyboard, the screen, the card, sound, a console and an editor, and include a game launcher with Snake and Pong.
 
 - **Boards:** Pico 2 W (developed on it), Pico, and a Waveshare ESP32-S3-Pico.
-- **With the shell:** not yet tried.
+- **With the shell:** not tested for this book.
 - **Get it:** github.com/Sydney680928/PicoCalcNanoFramework, and nanoframework.net.
 - **Licence:** Apache 2.0 (the drivers).
 - **Last release:** v0.6.0, December 2026.
@@ -75,7 +75,7 @@ The BASIC from chapter 3, by Geoff Graham (MMBasic) and Peter Mather (the Pico v
 A whole firmware by jblanked, for the PicoCalc and a dozen other handhelds: a desktop, file manager, code editor and REPL, an app store, Wi-Fi and Bluetooth, an MP3 player and picture viewer, a Game Boy emulator, games, and interpreters for MMBasic, JavaScript and C. It has its own UF2 bootloader on the PicoCalc, a desktop simulator, and an online flasher.
 
 - **Boards:** Pico 2 W in the PicoCalc, among others.
-- **With the shell:** not yet tried; it brings its own loader.
+- **With the shell:** not tested for this book; it brings its own loader.
 - **Get it:** github.com/jblanked/Picoware.
 - **Licence:** GPL-3.0.
 - **Last release:** v2.6.0, 2026.
@@ -85,7 +85,7 @@ A whole firmware by jblanked, for the PicoCalc and a dozen other handhelds: a de
 A bare-metal operating system and "retro workstation" for the PicoCalc, by pbeffrey: a DOS-style shell, Lua and Lisp interpreters, a 6502 assembler and monitor, a sprite editor, an e-book reader, a memo pad, a WAV player, and a Commodore VIC-20 emulator (you supply the VIC-20's ROMs). It also runs in a web browser, and can be put on a PicoCalc from the browser over USB.
 
 - **Boards:** Pico 2 (RP2350).
-- **With the shell:** not yet tried.
+- **With the shell:** not tested for this book.
 - **Get it:** revisionpc.com, with a Getting Started guide and a starter pack for the card.
 - **Licence:** the core is free to use but closed source; the programs, scripts and examples that come with it are MIT-licensed.
 - **Last release:** v0.9-beta, 29 November 2026.
@@ -95,7 +95,7 @@ A bare-metal operating system and "retro workstation" for the PicoCalc, by pbeff
 "A small C-programmable computer for your PicoCalc," by VintaBytes: a command line, a code editor, a compiler for a subset of C89, and a virtual machine that runs what it compiles. Documented in Spanish and English.
 
 - **Boards:** Pico 2 W.
-- **With the shell:** not yet tried.
+- **With the shell:** not tested for this book.
 - **Get it:** github.com/VintaBytes/RPPicoOS.
 - **Licence:** not stated in the repository.
 - **Last release:** November 2026.
@@ -105,7 +105,7 @@ A bare-metal operating system and "retro workstation" for the PicoCalc, by pbeff
 Lisp for microcontrollers, by David Johnson-Davies of Technoblogy. The PicoCalc version turns it into "a self-contained handheld Lisp computer", with its own editor. It's on the kit's card.
 
 - **Boards:** Pico (the kit's card); other boards from uLisp's site.
-- **With the shell:** not yet tried.
+- **With the shell:** not tested for this book.
 - **Get it:** the kit's card; github.com/technoblogy/ulisp-picocalc; ulisp.com.
 - **Licence:** uLisp is MIT; the PicoCalc repository doesn't state one.
 - **Last release:** 4.8f on the kit's card; October 2025 on GitHub.
@@ -115,7 +115,7 @@ Lisp for microcontrollers, by David Johnson-Davies of Technoblogy. The PicoCalc 
 A Forth for the Pico family, by Travis Bemann, with its own editor (zeptoed), multitasking and networking. PicoCalc support is built in, with its own guide in the project.
 
 - **Boards:** Pico, Pico W, Pico 2, Pico 2 W.
-- **With the shell:** not yet tried.
+- **With the shell:** not tested for this book.
 - **Get it:** github.com/tabemann/zeptoforth (see USING\_THE\_PICOCALC.md).
 - **Licence:** zeptoforth's own (see its LICENSE file).
 - **Last release:** 1.17.2.1, 16 November 2026.
@@ -149,4 +149,4 @@ A Forth for the Pico family, by Travis Bemann, with its own editor (zeptoed), mu
 - Chapter 4: running other systems from the shell, and the flash they share.
 - Chapter 17: games and emulated machines.
 
-*Sources: each project's own README and releases, read 11 December 2026; Michael Adcock's forum threads for projects off GitHub. Only PicoMite has been run for this chapter so far.*
+*Sources: each project's own README and releases, read 11 December 2026; Michael Adcock's forum threads for projects off GitHub. Only PicoMite has been run for this chapter.*
