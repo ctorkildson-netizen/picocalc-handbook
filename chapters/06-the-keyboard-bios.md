@@ -121,6 +121,8 @@ Appendix B, *The keyboard firmware won't update*, covers the three usual failure
 
 > **Other BIOSes.** ClockworkPi's is the one most programs are written for, and the one this book uses. There's at least one alternative: JackCarterSmith's picocalc\_BIOS, begun in May 2025 from ClockworkPi's 1.2, which adds settings that are kept when the PicoCalc is off, a lower drain on the batteries when idle, and a sleep mode. Its author calls it "an alternative, not a replacement": most programs work with it, but its backlight levels are numbered differently. It's at git.jcsmith.fr/jackcartersmith/picocalc\_BIOS, and it installs exactly as above.
 
+> **PKB2.** Blair Leduc's replacement firmware, first released on 17 December 2026, is built from ClockworkPi's own code and meant as a drop-in: programs that don't know about it see no difference, and `info` shows it as `0x20`. Shift with Left, Right, Space or Backspace sends the plain key instead of nothing; the two Alt-and-Shift locks of Appendix A are gone, though the Caps key still works; and programs can ask it for raw keys, or for a picture of every key held down at once. It leaves out one thing 1.6 added: it doesn't restart the link after 2.5 seconds of silence (Appendix B). The chip also controls the PicoCalc's power, so its instructions start with saving a copy of the firmware you have, to restore if you need to. It was tested on Pimoroni's Pico Plus 2 W and Pico Plus 2. It's at github.com/BlairLeduc/picocalc-pkb2; its first release states no licence.
+
 ## Going further
 
 - Appendix G: how the Pico and the keyboard chip share the work.

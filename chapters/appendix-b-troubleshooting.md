@@ -180,7 +180,7 @@ Once the shell is running: programs that hang, crash, can't get online or can't 
 **What to do.**
 
 - Switch off and on. If the power button doesn't respond either, take the batteries out for a few seconds, with the USB-C cable unplugged.
-- Update the keyboard firmware to 1.6 or later (chapter 6): from 1.6, the chip recovers from this by itself.
+- Update the keyboard firmware to 1.6 or later (chapter 6): from 1.6, the chip recovers from this by itself. Blair Leduc's PKB2 firmware leaves that recovery out.
 - The mainboard also has a reset button for the keyboard chip alone, marked SW101: a small push button just to the right of the Pico's lower end. It can't be reached with the case closed. Don't confuse it with SW701, the pair of slide switches below the card slot, which is for updating the keyboard firmware.
 - If it's your own program, read the keyboard chip with a time limit (the Pico SDK's `i2c_read_timeout_us`), as Blair's text starter does, so a glitch can't freeze it.
 

@@ -21,7 +21,7 @@ Shift does more than make capitals. On the keys below it gives a second key alto
 | Down | Page Down |
 | a number or punctuation key | the symbol marked on it |
 
-**Shift with Left, Right, Space or Backspace sends nothing at all.** The keyboard chip has no second key for them, so it drops the press. That’s why no PicoCalc program can select text with Shift and the arrows: EDIT, in the shell, uses Alt and the arrows instead (chapter 14).
+**Shift with Left, Right, Space or Backspace sends nothing at all.** ClockworkPi's firmware has no second key for them, so it drops the press, and the release with it. Blair Leduc's PKB2 firmware (chapter 6) sends the plain key instead. That’s why no PicoCalc program can select text with Shift and the arrows: EDIT, in the shell, uses Alt and the arrows instead (chapter 14).
 
 > **No Sym key.** The keyboard chip’s firmware grew from arturo182’s software for a BlackBerry Q10 keyboard, which has a Sym key, and it still keeps a code for one. The PicoCalc has none, so nothing ever sends it.
 
@@ -41,7 +41,7 @@ These are handled by the keyboard chip itself, so they work the same in every pr
 
 **Caps Lock.** The Caps key turns it on and off. Pressing either Shift also turns it off, so Shift+letter can’t give a lower case letter the way it does on a PC.
 
-> **Two locks you can set by accident.** Hold Alt and press the right-hand Shift, and Caps Lock goes on. Hold Alt and press the left-hand Shift, and a lock that the firmware calls Num Lock goes on: every key then acts as if Alt were held. Letters come out as capitals, Space and B stop typing and work the keyboard light and the battery flash instead, and comma and full stop dim and brighten the screen. If the keyboard suddenly behaves like that, press either Shift on its own, which turns both locks off. Both come from BlackBerry phones, where Alt with the right Shift was Caps Lock and Alt with the left was Num Lock, for typing the numbers that shared the letter keys. The PicoCalc has a row of its own for numbers, so here the lock does nothing useful.
+> **Two locks you can set by accident.** Hold Alt and press the right-hand Shift, and Caps Lock goes on. Hold Alt and press the left-hand Shift, and a lock that the firmware calls Num Lock goes on: every key then acts as if Alt were held. Letters come out as capitals, Space and B stop typing and work the keyboard light and the battery flash instead, and comma and full stop dim and brighten the screen. If the keyboard suddenly behaves like that, press either Shift on its own, which turns both locks off. Both come from BlackBerry phones, where Alt with the right Shift was Caps Lock and Alt with the left was Num Lock, for typing the numbers that shared the letter keys. The PicoCalc has a row of its own for numbers, so here the lock does nothing useful. Blair Leduc's PKB2 firmware (chapter 6) leaves both locks out.
 
 ## Holding a key
 
