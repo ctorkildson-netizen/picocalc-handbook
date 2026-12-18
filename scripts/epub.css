@@ -8,3 +8,12 @@ blockquote { margin: 1em 0; padding: 0.4em 0.8em; border: 1px solid #bbb; }
 img { max-width: 100%; height: auto; }
 table { border-collapse: collapse; }
 th, td { border: 1px solid #bbb; padding: 0.2em 0.4em; vertical-align: top; }
+
+/* Page breaks: readers that honour these keep two lines together at the
+   top and bottom of a page, keep a heading with what follows it, and keep
+   a picture with its caption. Readers that don't simply ignore them. */
+p, li { widows: 2; orphans: 2; }
+h1, h2, h3, h4 { page-break-after: avoid; break-after: avoid; }
+figure, figcaption, img, pre, blockquote, tr { page-break-inside: avoid; break-inside: avoid; }
+figure { margin: 1em 0; text-align: center; }
+figcaption { font-size: 0.9em; font-style: italic; }

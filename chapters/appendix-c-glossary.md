@@ -128,7 +128,7 @@
 
 **Pico 2 W.** The Pico with the RP2350 chip, Wi-Fi and Bluetooth: the board this book is written for. *Chapters [2](#chapter-2-a-guided-tour), [18](#chapter-18-other-systems) and [25](#chapter-25-choosing-a-pico); Appendix [G](#appendix-g-theory-of-operation).*
 
-**Pico Plus 2 W.** Pimoroni's version of the Pico 2 W, with 8 MB of PSRAM and a USB-C socket. *Chapters [2](#chapter-2-a-guided-tour), [9](#chapter-9-moving-files), [25](#chapter-25-choosing-a-pico) and [26](#chapter-26-repairs).*
+**Pico Plus 2 W.** Pimoroni's version of the Pico 2 W, with 8 MB of PSRAM and a USB-C socket. *Chapters [2](#chapter-2-a-guided-tour), [18](#chapter-18-other-systems), [25](#chapter-25-choosing-a-pico) and [26](#chapter-26-repairs).*
 
 **pico2-apps.** The folder `/pico2-apps/` on the card, where programs for a Pico 2 go. Typing a program's name at the shell runs the copy there. *Chapters [4](#chapter-4-installing-firmware), [5](#chapter-5-the-sd-card), [7](#chapter-7-the-shell) and [8](#chapter-8-getting-programs).*
 
