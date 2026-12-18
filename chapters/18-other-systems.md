@@ -112,12 +112,12 @@ Lisp for microcontrollers, by David Johnson-Davies of Technoblogy. The PicoCalc 
 
 ## zeptoforth
 
-A Forth for the Pico family, by Travis Bemann, with its own editor (zeptoed), multitasking and networking. PicoCalc support is built in, with its own guide in the project.
+A Forth for the Pico family, by Travis Bemann, with its own editor (zeptoed), multitasking and networking. PicoCalc support is built in, with its own guide in the project. On a Pimoroni Pico Plus 2 or Pico Plus 2 W it uses the extra flash, and the board's PSRAM as a RAM disk.
 
-- **Boards:** Pico, Pico W, Pico 2, Pico 2 W.
+- **Boards:** Pico, Pico W, Pico 2, Pico 2 W, Pico Plus 2 and Pico Plus 2 W.
 - **With the shell:** not tested for this book.
 - **Get it:** github.com/tabemann/zeptoforth (see USING\_THE\_PICOCALC.md).
-- **Licence:** zeptoforth's own (see its LICENSE file).
+- **Licence:** MIT.
 - **Last release:** 1.17.2.1, 16 November 2026.
 
 ## A line each
