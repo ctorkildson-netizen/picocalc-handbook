@@ -144,4 +144,4 @@ date > /dev/null || ntp || echo set the clock: date mmddHHMM
 - Chapter 27: fitting a DS3231 clock chip.
 - The shell's user guide, under `ntp` and `date`, for every detail.
 
-*From the shell's user guide for version 1.3 (November 2026), and the change notes of 1.3.1 (18 December 2026). The iPhone setting is Apple's name for it as of December 2026.*
+*From the shell's user guide for version 1.3 (November 2026), and the change notes of 1.3.1 (18 December 2026); 1.3.1's `ntp -f` straight after switching back on, checked by Chris on a PicoCalc, 18 December 2026. The iPhone setting is Apple's name for it as of December 2026.*
