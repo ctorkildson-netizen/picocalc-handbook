@@ -2,12 +2,12 @@
 
 A free handbook for the [ClockworkPi PicoCalc](https://www.clockworkpi.com/picocalc): from a box of parts to running real programs, and a reference for when you know your way around.
 
-> **Draft.** The handbook is written a chapter at a time, and each chapter goes out as soon as it's ready. What's here today is listed below; the rest is on its way.
+> **Review draft.** v0.9 is out for review until 31 January 2027, and corrections are welcome: [REVIEWING.md](REVIEWING.md) says what we're asking for. What's here today is listed below; the rest is on its way.
 
 ## Read it
 
 - **On a computer or phone:** the chapters are in [`chapters/`](chapters/), and GitHub shows them as pages.
-- **As an e-book:** each [release](../../releases) of the book (v0.1, v0.2, …) has an EPUB of the whole book, made from these same files. It reads on the PicoCalc itself, in PicoPub.
+- **As an e-book:** each [release](../../releases) of the book has an EPUB of the whole book, made from these same files. It reads on the PicoCalc itself, in PicoPub.
 
 | | Chapter |
 |---|---|
@@ -30,12 +30,20 @@ A free handbook for the [ClockworkPi PicoCalc](https://www.clockworkpi.com/picoc
 | 16 | [Music and sound](chapters/16-music-and-sound.md) |
 | 17 | [Games and emulators](chapters/17-games-and-emulators.md) |
 | 18 | [Other systems](chapters/18-other-systems.md) |
+| 19 | [Rail, three ways](chapters/19-rail-three-ways.md) |
+| 25 | [Choosing a Pico](chapters/25-choosing-a-pico.md) |
+| 26 | [Repairs](chapters/26-repairs.md) |
+| 27 | [Mods](chapters/27-mods.md) |
+| A | [Keys](chapters/appendix-a-keys.md) |
 | B | [Troubleshooting](chapters/appendix-b-troubleshooting.md) |
+| C | [Glossary](chapters/appendix-c-glossary.md) |
 | D | [Where to find things](chapters/appendix-d-where-to-find-things.md) |
+| E | [Specifications](chapters/appendix-e-specifications.md) |
+| F | [Safety](chapters/appendix-f-safety.md) |
 | G | [Theory of operation](chapters/appendix-g-theory-of-operation.md) |
 | H | [BBC BASIC and MMBasic](chapters/appendix-h-bbc-basic-and-mmbasic.md) |
 
-The full plan, 27 chapters and 8 appendices, is in [OUTLINE.md](OUTLINE.md).
+The full plan, 27 chapters and 9 appendices, is in [OUTLINE.md](OUTLINE.md).
 
 ## A starter card
 

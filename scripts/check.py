@@ -38,6 +38,12 @@ for f in md_files:
         if not f.name.startswith(("00-", "appendix-")) and "**Summary.**" not in text:
             problems.append(f"{rel}: no **Summary.** paragraph")
 
+# The README's table must list every chapter, so none is left out.
+readme = (root / "README.md").read_text(encoding="utf-8")
+for f in sorted((root / "chapters").glob("*.md")):
+    if f"(chapters/{f.name})" not in readme:
+        problems.append(f"README.md: chapter table is missing {f.name}")
+
 for p in problems:
     print(p)
 print(f"{len(md_files)} files checked, {len(problems)} problems")
