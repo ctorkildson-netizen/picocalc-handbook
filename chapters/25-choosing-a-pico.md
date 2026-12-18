@@ -64,4 +64,4 @@ Buy from one of Raspberry Pi's approved resellers (raspberrypi.com lists them by
 - Chapter 18: each system, and the boards it runs on.
 - Appendix E: each board's numbers. Appendix G: the two kinds of PSRAM.
 
-*From the makers' pages for each board (Raspberry Pi, Pimoroni's Pico Plus 2 W, Waveshare's ESP32-S3-Pico and Luckfox Lyra), and chapter 18's checks, December 2026. To check: whether the shell runs on the Pico Plus 2 without the radio; what else runs on the ESP32-S3-Pico (the forum's "ESP32-S3 powered PicoCalc working" thread, September 2026).*
+*From the makers' pages for each board (Raspberry Pi, Pimoroni's Pico Plus 2 W, Waveshare's ESP32-S3-Pico and Luckfox Lyra), and chapter 18's checks, December 2026. Not tested for this book: whether the shell runs on the Pico Plus 2 without the radio; what else runs on the ESP32-S3-Pico (the forum's "ESP32-S3 powered PicoCalc working" thread, September 2026).*

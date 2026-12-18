@@ -132,4 +132,4 @@ Appendix B, *The keyboard firmware won't update*, covers the three usual failure
 
 *What the chip does, the versions and the switches are from ClockworkPi's source, repository and schematic, checked 11 December 2026. Updating with STM32CubeProgrammer on Windows was done by Chris, to 1.7, in October 2026, and `info` shows `0x16` on it (checked 11 December 2026). The Linux steps are ClockworkPi's and haven't yet been tried for this chapter.*
 
-*To check: whether the screen stays dark in step 6, and which version the December 2026 kit came with.*
+*Not tested for this book: whether the screen stays dark in step 6, and which version the December 2026 kit came with.*

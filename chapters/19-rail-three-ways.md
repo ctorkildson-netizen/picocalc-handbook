@@ -136,12 +136,12 @@ What does set it off is still a mystery, and item 5 under "Things to try" is you
 The first three are a few lines' change to the BBC BASIC port; the last two are bigger. Save a copy first.
 
 1. **Let the yard flow.** Move one train at each tick, in turn, instead of all of them together, with the tick shortened to match: `(base% + per% * n%) / n%` milliseconds. The special train is still train 1, so check for home and for crashes after every single move.
-2. **Give it sound.** The PET version had sound before it went to the magazine. One short burst of noise on each round sounds like a train working: `SOUND 0, -10, 6, 1` in BBC BASIC, after `r% = FNmove(n%)`. Channel 0 is noise, −10 a moderate volume, 6 the pitch and 1 the length in twentieths of a second. MMBasic's `PLAY` command can do the same. A crash deserves a bang, and getting home a whistle.
+2. **Give it sound.** The PET version had sound before it went to the magazine. One short burst of noise on each round sounds like a train working: `SOUND 0, -10, 6, 1` in BBC BASIC, after `r% = FNmove(n%)`. Channel 0 is noise, −10 a moderate volume, 6 the pitch and 1 the length in twentieths of a second. MMBasic's `PLAY` command can do the same. A crash deserves a bang, and getting home a whistle. On our PicoCalc no burst could be heard, only the whine of exercise 5, so try it in BBC BASIC on a computer first.
 3. **Lay a yard of your own.** The rules live in the 9 × 4 table, not in the code, so any layout built from the same nine pieces works. Draw it on squared paper 40 cells wide, encode it as runs, and move the gates and the trains' starting cells to match.
 4. **Add roads and cars, or a lift bridge.** A road crossing the line needs cars that wait for trains, or don't. A lift bridge closes a line for a while, so every train heading for it must be switched away in time. Each needs a new piece or two in the table and a little code of its own. Rail was written to fit in 8 KB; the PicoCalc has room for all of it.
 5. **Find the whine.** On the PicoCalc, Rail sets off a whine in the speaker (see "Sound" above), and nobody yet knows why. It starts only once the yard is drawn and the trains are running. Loops that read the keys, `TIME` and `WAIT 1`, alone or together, are silent, and so are a blank screen and a full green one. Take the game apart until the whine stops, and tell the forum what you found. Fortune and glory await.
 
-*To check: the chug on a PicoCalc (our build includes `SOUND` on the PWM audio pins, untested with noise).*
+*The chug in exercise 2, tried on a PicoCalc by Chris, 18 December 2026: no burst could be heard over the whine. Not yet known: whether our build's noise channel sounds at all.*
 
 ## The three listings
 

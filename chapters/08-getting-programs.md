@@ -90,4 +90,4 @@ Most `.uf2` files made for a Pico 2 with the PicoCalc's screen run from the shel
 
 *GitHub's pages as they were on 12 December 2026. The PicoPub steps are from its v1.0 release.*
 
-*To check: steps 1 to 7 on a PicoCalc, start to finish, with a fresh download.*
+*Steps 1 to 7 followed on a PicoCalc, start to finish, with a fresh download of PicoPub, by Chris, 18 December 2026.*

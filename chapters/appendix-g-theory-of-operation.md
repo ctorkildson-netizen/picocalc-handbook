@@ -91,6 +91,6 @@ There isn't one key that resets everything, but there's a ladder, and each rung 
 
 BOOTSEL lives in the boot ROM, and the boot ROM is part of the chip: no program can change it, and no failed update can damage it. Whatever is in flash, holding BOOTSEL while the Pico powers up always brings up the RP2350 drive, and copying a good `.uf2` onto it always puts things right. The worst a program can do is need rung 4.
 
-*The keyboard chip is an STM32F103R8 (a CKS32F103 on the v2.0 mainboard, by ClockworkPi's schematic), at I²C address 0x1F (chapter 6). To check: whether a newer Pico 2 W's flash size differs; the loader's own menu, if any, at power-on.*
+*The keyboard chip is an STM32F103R8 (a CKS32F103 on the v2.0 mainboard, by ClockworkPi's schematic), at I²C address 0x1F (chapter 6). The loader shows no menu of its own at power-on: something always starts, such as the shell, or the screen stays blank (Chris, 18 December 2026). Not tested for this book: whether a newer Pico 2 W's flash size differs.*
 
 Checked on: 4 December 2026, mainboard v2.0, Pico 2 W and Pimoroni Pico Plus 2 W.

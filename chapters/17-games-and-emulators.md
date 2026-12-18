@@ -79,4 +79,4 @@ This chapter is a sampler, not a catalogue. New games turn up on the forum every
 
 *From each project's README and its latest release, December 2026: Rogue 1.3.1, PicoCalc Doom 1.1, Frotz 1.3, pico-oric 1.1, pico-atom 1.3, pico-jupiter-ace 1.1, PicoC64 v61, Pico-386 0.4.2, PicoCalc x86 0.0.5, picocalc-nes 1.0, trs80 0.13-alpha, VirtualT 0.1-alpha2. zx-picocalc has no releases; its code is from November 2025. Pitman, Z-MIM, both pokers and picocalc-pico8 from their posts on the forum, the last two of 11 and 12 December 2026.*
 
-*To check: which of these come back to the shell, and how; PicoCalc x86 and zx-picocalc from the shell.*
+*Not tested for this book: which of these come back to the shell, and how; PicoCalc x86 and zx-picocalc from the shell.*

@@ -124,4 +124,4 @@ A Lyra in place of the Pico runs Linux (chapter 18), and Linux has editors to sp
 
 *From the shell's user guides (version 1.3), the READMEs of Diamond (0.3.2-alpha) and mothpad (0.1.4, 8 August 2026), PicoMite's manual, the pye in zenodante's MicroPython, zeptoforth's zeptoed guide, the PicoEdit announcement on the forum, and LyraCalc OS's user guide (0.7.0-beta), December 2026. mothpad was started from the shell, and left by switching off and on, by Chris in December 2026.*
 
-*To check: EDIT's Alt menus on the PicoCalc.*
+*Not tested for this book: EDIT's Alt menus on the PicoCalc.*
