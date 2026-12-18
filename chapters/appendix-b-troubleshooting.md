@@ -195,7 +195,7 @@ Once the shell is running: programs that hang, crash, can't get online or can't 
 - Check `ssid`, `password` and `country` in `/ntp/ntp.cfg`. The name and password must match exactly, including capitals.
 - The Pico 2 W's radio works only on 2.4 GHz networks. If your router gives its 5 GHz network a separate name, use the 2.4 GHz one.
 - WPA2 passwords are at least 8 characters; a shorter one won't work.
-- Quit Wi-Fi programs with their own quit key rather than by switching off. Switching off part-way through can leave your router or access point holding on to the old connection for a while, so the next program has to wait before it can join.
+- Quit Wi-Fi programs with their own quit key rather than by switching off. Switching off part-way through can leave your router or access point holding on to the old connection for a while, so the next program has to wait before it can join. From shell 1.3.1, `ntp` keeps asking until its timeout, so it usually gets in anyway; other programs may not.
 
 ### A game won't save
 

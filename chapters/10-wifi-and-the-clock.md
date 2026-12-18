@@ -132,7 +132,7 @@ date > /dev/null || ntp || echo set the clock: date mmddHHMM
 | `no /ntp/ntp.cfg` | the file isn't there, or is somewhere else: check its name and folder |
 | `a mistake in /ntp/ntp.cfg` | `ntp -f` shows which line, and what's wrong with it |
 | `no Wi-Fi on this board` | the shell's W build on a Pico without Wi-Fi |
-| `the network was not joined` | no network of that name in reach, or it's 5 GHz only |
+| `the network was not joined` | no network of that name in reach, or it's 5 GHz only, or the router is still holding the connection from before you switched off: wait a minute and try `ntp -f` |
 | `the network refused the password` | check the password, capitals and all |
 | `the network gave no address` | it joined, but the router didn't answer in time; try `ntp -f` |
 | `the server was not found` or `no time from the server` | the internet didn't answer in time; try `ntp -f`, or another `server` |
@@ -144,4 +144,4 @@ date > /dev/null || ntp || echo set the clock: date mmddHHMM
 - Chapter 27: fitting a DS3231 clock chip.
 - The shell's user guide, under `ntp` and `date`, for every detail.
 
-*From the shell's user guide for version 1.3 (November 2026). The iPhone setting is Apple's name for it as of December 2026.*
+*From the shell's user guide for version 1.3 (November 2026), and the change notes of 1.3.1 (18 December 2026). The iPhone setting is Apple's name for it as of December 2026.*
