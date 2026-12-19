@@ -56,7 +56,7 @@ UNIX and Linux call a folder a **directory**, and the shell's messages do too. T
 
 Names on the card don't care about capitals: `cat NOTES.TXT` shows `notes.txt`. A `*` stands for any letters, and a `?` for one, so `ls *.txt` lists every text file and `rm *.bak` removes every backup. Be sure of a `*` before you use it with `rm`: type `ls` with the same pattern first, and look.
 
-> **Folders and everything in them.** `cp -r` copies a folder with everything inside it, and `rm -r` removes one. `ls -l` shows sizes and dates, and `ls -a` shows the hidden names too. `head` and `tail` show the first and last ten lines of a file, `wc` counts its lines and words, and `sort` sorts them.
+> **Folders and everything in them.** `cp -r` copies a folder with everything inside it, and `rm -r` removes one. `ls -l` shows sizes and dates, and `ls -a` shows the hidden names too. `head` and `tail` show the first and last ten lines of a file, `wc` counts its lines and words, and `sort` sorts them. `du` shows how much of the card each folder takes, and `hexdump` shows a file's bytes.
 
 > **The classic mistake.** `rm -r *` removes everything in the folder you're in, and everything inside the folders in it, without asking. Typed in the wrong folder, or at `/`, it empties the card. Before any `rm -r`, type `pwd` to see where you are.
 
@@ -71,6 +71,8 @@ picopub
 The shell looks for `picopub.uf2` in `/pico2-apps/`, writes it into the Pico's flash memory, and starts it. You'll see it count as it writes. The first time takes a few seconds; after that, only what's changed is written, so starting the same program again takes about a second.
 
 A program somewhere else on the card is run by its path: `/games/chess` or, from inside its folder, `./chess`.
+
+`uf2info picopub` shows what a program's file says about it, without running it: its name, its version if it gives one, when it was built, and how much room it takes.
 
 To come back to the shell, many programs written for it quit with **Ctrl+Esc**; others have their own way out, such as an *Exit* item in a menu. If a program has none, switch the PicoCalc off and on again (with pelrun's original loader, hold **Up** as you switch on). That always works, whatever the program.
 
@@ -160,6 +162,7 @@ The shell comes in two flavours, chosen when you install it (chapter 4). Everyth
 | `cp`, `mv`, `rm` | `COPY`, `MOVE` or `REN`, `DEL` |
 | `mkdir`, `rmdir` | `MD`, `RD` |
 | `grep` | `FIND` |
+| `uf2info` | `UF2INFO` |
 | `vi` | `EDIT`, with menus |
 | `/etc/profile` | `C:\AUTOEXEC.BAT` |
 | `sh file` | a `.BAT` file, by name |
@@ -175,4 +178,4 @@ The shell comes in two flavours, chosen when you install it (chapter 4). Everyth
 - Chapter 14: vi and EDIT properly.
 - Blair Leduc's user guides for the shell, one for each flavour, list every command: in the `docs` folder of [github.com/BlairLeduc/picocalc-shell](https://github.com/BlairLeduc/picocalc-shell).
 
-*From the shell's user guides for version 1.3 (November 2026). The `/etc/profile` steps were typed in on a PicoCalc by Chris, 12 December 2026.*
+*From the shell's user guides for version 1.3 (November 2026) and 1.4 (19 December 2026). The `/etc/profile` steps were typed in on a PicoCalc by Chris, 12 December 2026.*
