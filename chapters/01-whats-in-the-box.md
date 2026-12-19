@@ -127,7 +127,7 @@ Two habits save trouble:
 - **Switch it off.** The PicoCalc has no automatic power-off of its own. A few programs switch it off for you (PicoPub does, after ten minutes without a key press), but most don't, so one left on in a bag runs flat in about a day. Switched off, it uses almost nothing.
 - **Charge from the PicoCalc's USB-C port only.** If the light blinks orange and never settles, suspect the cells. Appendix B has what to check.
 
-Appendix F covers battery life, charging and the battery gauge in full.
+Appendix F covers the cells, charging them and flying with them.
 
 ## Protecting the screen
 
