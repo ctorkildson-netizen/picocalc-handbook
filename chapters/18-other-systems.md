@@ -100,6 +100,16 @@ A bare-metal operating system and "retro workstation" for the PicoCalc, by pbeff
 - **Licence:** not stated in the repository.
 - **Last release:** November 2026.
 
+## Satchel/OS
+
+A whole small computer in one firmware, by James of Honey Badger Universe: its own shell, RASH, with history and tab completion; BASIC, Tiny C, Forth and PILOT; a notes editor; and a keyboard-driven desktop with a file browser (`startx`). Deleted files go to a trash, and `restore` brings them back. On a Pico 2 or 2 W it also plays MP3s and silent video, and on the 2 W it has Wi-Fi, network time and a remote shell.
+
+- **Boards:** Pico, Pico 2, Pico 2 W. Version 4.0.0 was checked on hardware only on the Pico 2 W; the other two builds were checked as files.
+- **With the shell:** it's installed through BOOTSEL as the Pico's whole firmware, in place of the loader and the shell; not tested for this book.
+- **Get it:** github.com/HoneyBadgerUniverseLLC/Satchel\_OS (the user guide is in docs).
+- **Licence:** GPL 3.0, with older parts MIT.
+- **Last release:** 4.0.0, December 2026.
+
 ## uLisp
 
 Lisp for microcontrollers, by David Johnson-Davies of Technoblogy. The PicoCalc version turns it into "a self-contained handheld Lisp computer", with its own editor. It's on the kit's card.
@@ -118,7 +128,7 @@ A Forth for the Pico family, by Travis Bemann, with its own editor (zeptoed), mu
 - **With the shell:** not tested for this book.
 - **Get it:** github.com/tabemann/zeptoforth (see USING\_THE\_PICOCALC.md).
 - **Licence:** MIT.
-- **Last release:** 1.17.2.1, 16 November 2026.
+- **Last release:** 1.17.2.2, 26 November 2026.
 
 ## A line each
 
