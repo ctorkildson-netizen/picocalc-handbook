@@ -94,4 +94,4 @@ Nairn wrote for BBC BASIC for Windows, with its editor window, toolbar and mouse
 - **Appendix E, answers.** As for the chapters they answer.
 - **Appendix F, the character designer.** Change `MODE 21` to `MODE 9`; needs 0.4.
 
-*Every example in the tutorial, 327 of them, was run in PicoCalcEmu 2.15.0 with BBC BASIC 0.3 and a 0.4 test build, and the character designer with MODE 9, on 19 December 2026. Examples that are only parts of a program stopped with the errors you’d expect, and those aren’t counted as differences.*
+*Every example in the tutorial, 327 of them, was run in PicoCalcEmu 2.15.0 with BBC BASIC 0.3 and a 0.4 test build, and the character designer with MODE 9, on 19 December 2026. Examples that are only parts of a program stopped with the errors you’d expect, and those aren’t counted as differences. The 0.4 build was then checked on a PicoCalc by Chris, the same day: a walking alien from chapter 18, and Rail.*
