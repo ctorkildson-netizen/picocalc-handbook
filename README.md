@@ -42,6 +42,7 @@ A free handbook for the [ClockworkPi PicoCalc](https://www.clockworkpi.com/picoc
 | F | [Safety](chapters/appendix-f-safety.md) |
 | G | [Theory of operation](chapters/appendix-g-theory-of-operation.md) |
 | H | [BBC BASIC and MMBasic](chapters/appendix-h-bbc-basic-and-mmbasic.md) |
+| I | [Learning BBC BASIC](chapters/appendix-i-learning-bbc-basic.md) |
 
 The full plan, 27 chapters and 9 appendices, is in [OUTLINE.md](OUTLINE.md).
 

@@ -20,9 +20,9 @@
 
 ### B
 
-**backlight.** The light behind the screen, and the separate one behind the keys. The keyboard chip runs both: Alt with comma or period for the screen, Alt with Space for the keys. *Chapters [6](#chapter-6-the-keyboard-bios) and [7](#chapter-7-the-shell).*
+**backlight.** The light behind the screen, and the separate one behind the keys. The keyboard chip runs both: Alt with comma or period for the screen, Alt with Space for the keys. *Chapters [6](#chapter-6-the-keyboard-bios) and [7](#chapter-7-the-shell); Appendix [I](#appendix-i-learning-bbc-basic).*
 
-**BBC BASIC.** R. T. Russell's BASIC, descended from the one built into the BBC Micro (the computer Acorn made in 1981 for the British Broadcasting Corporation), ported to the Pico by Memotech-Bill. This book's version runs from the shell. *Appendix [H](#appendix-h-bbc-basic-and-mmbasic).*
+**BBC BASIC.** R. T. Russell's BASIC, descended from the one built into the BBC Micro (the computer Acorn made in 1981 for the British Broadcasting Corporation), ported to the Pico by Memotech-Bill. This book's version runs from the shell. *Appendices [H](#appendix-h-bbc-basic-and-mmbasic) and [I](#appendix-i-learning-bbc-basic).*
 
 **BIOS.** On the PicoCalc, the keyboard chip's firmware: it reads the keys, runs the backlights and the power, and answers the Pico. Nothing to do with a PC's BIOS except the name. *Chapter [6](#chapter-6-the-keyboard-bios).*
 
@@ -134,11 +134,11 @@
 
 **PicoMite.** Geoff Graham and Peter Mather's BASIC computer for the Pico, built on MMBasic. It's on the kit's card. *Chapters [3](#chapter-3-your-first-five-minutes), [16](#chapter-16-music-and-sound) and [18](#chapter-18-other-systems); Appendix [H](#appendix-h-bbc-basic-and-mmbasic).*
 
-**PicoPub.** Our ebook reader for the PicoCalc. It reads EPUB files. *Chapter [15](#chapter-15-pictures-and-books); Appendix [B](#appendix-b-troubleshooting).*
+**PicoPub.** Our ebook reader for the PicoCalc. It reads EPUB files. *Chapters [8](#chapter-8-getting-programs) and [15](#chapter-15-pictures-and-books); Appendix [B](#appendix-b-troubleshooting).*
 
 **PSRAM.** Extra memory on a chip of its own: 8 MB on the PicoCalc's mainboard, and 8 MB more on a Pico Plus 2 W. The mainboard's is read a few bytes at a time, good for storage but too slow to run programs from. *Chapters [2](#chapter-2-a-guided-tour) and [25](#chapter-25-choosing-a-pico); Appendices [E](#appendix-e-specifications) and [G](#appendix-g-theory-of-operation).*
 
-**PWM.** Pulse-width modulation: making a sound, or dimming a light, by switching a pin on and off very fast. The PicoCalc's speakers are driven this way. *Chapters [2](#chapter-2-a-guided-tour) and [19](#chapter-19-rail-three-ways); Appendices [E](#appendix-e-specifications) and [G](#appendix-g-theory-of-operation).*
+**PWM.** Pulse-width modulation: making a sound, or dimming a light, by switching a pin on and off very fast. The PicoCalc's speakers are driven this way. *Chapter [2](#chapter-2-a-guided-tour); Appendices [E](#appendix-e-specifications), [G](#appendix-g-theory-of-operation) and [H](#appendix-h-bbc-basic-and-mmbasic).*
 
 ### R
 
@@ -152,7 +152,7 @@
 
 **SD card.** Secure Digital card: the memory card in the slot on the left. It holds the shell, your programs and your files. *Chapters [1](#chapter-1-whats-in-the-box), [2](#chapter-2-a-guided-tour) and [4](#chapter-4-installing-firmware); Appendix [G](#appendix-g-theory-of-operation).*
 
-**serial.** Sending data one bit after another down a wire. The PicoCalc's USB-C socket carries a serial link to a computer, and calcterm can use a serial cable. *Chapters [2](#chapter-2-a-guided-tour), [9](#chapter-9-moving-files) and [13](#chapter-13-reaching-other-computers); Appendix [G](#appendix-g-theory-of-operation).*
+**serial.** Sending data one bit after another down a wire. The PicoCalc's USB-C socket carries a serial link to a computer, and calcterm can use a serial cable. *Chapters [2](#chapter-2-a-guided-tour) and [13](#chapter-13-reaching-other-computers); Appendices [G](#appendix-g-theory-of-operation) and [I](#appendix-i-learning-bbc-basic).*
 
 **shell.** Blair Leduc's command line for the PicoCalc, loaded from `BOOT2350.UF2` on the card: the base this book builds on. It comes in a UNIX flavour and a DOS flavour. *Chapters [4](#chapter-4-installing-firmware) and [7](#chapter-7-the-shell).*
 

@@ -44,6 +44,7 @@ body:
         - "Appendix F: Safety"
         - "Appendix G: Theory of operation"
         - "Appendix H: BBC BASIC and MMBasic"
+        - "Appendix I: Learning BBC BASIC"
         - The starter card list
         - Somewhere else (say below)
     validations:
