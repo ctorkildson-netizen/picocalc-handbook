@@ -2,7 +2,7 @@
 
 *Draft, 12 December 2026.*
 
-**Summary.** The PicoCalc's screen is small, but sharp and bright, and good for a photo or a novel. This chapter covers the picture viewer, which shows photos and runs slide shows, and PicoPub, which reads ebooks straight from the card. Both are by this book's authors. It ends with where to find books, and the other readers there are.
+**Summary.** The PicoCalc's screen is small, but sharp and bright, and good for a photo or a novel. This chapter covers the picture viewer, which shows photos and runs slide shows, and PicoPub, which reads ebooks straight from the card. Both are by this book's authors. Then the whole of Wikipedia, offline, with geoffwolf98’s PicoWikiGuide. It ends with where to find books, and the other readers there are.
 
 ## Pictures
 
@@ -87,6 +87,36 @@ The first time you open a book, PicoPub takes a few seconds to get it ready, and
 - **Your own books**, if they're EPUBs without DRM. Many publishers and authors sell them that way. [Calibre](https://calibre-ebook.com/), a free program for computers, converts other unlocked formats to EPUB.
 
 Chapter 9 shows how to get them onto the card.
+
+## Wikipedia, offline
+
+PicoWikiGuide, by geoffwolf98, puts Wikipedia on the card: a search box, articles you can scroll through, links you can follow, a history and favourites, and even pictures, in colour. It needs no Wi-Fi, because everything is on the card, but the articles have to be converted on a computer first. It isn’t one of ours.
+
+To try it, get two files from the Releases page of [PicoWikiGuide](https://github.com/geoffwolf98/picowikiguide): `picowikiguide-VERSION.uf2` and `PicoWikiGuide-VERSION-card.zip`.
+
+1. Copy the `.uf2` into `/pico2-apps`, and rename it `picowikiguide.uf2`, so it’s easy to type.
+2. Unzip the zip onto the card’s top folder. It holds `PWGSTATE.DAT` and a folder `TOP100`: a hundred of Wikipedia’s most-read articles, with pictures, in about 26 MB. Both must be in the top folder, not a folder of their own.
+3. In the shell:
+
+```
+picowikiguide
+```
+
+| Key | Does |
+| --- | --- |
+| **F1** | search: type a few letters, then pick from the list |
+| **Up** and **Down** | scroll a line; **Space** and **B** a screen |
+| **Left** and **Right** | the link before or after on the page; **Enter** follows it |
+| **Esc** or **Backspace** | back to the page before |
+| **F2** | history and favourites; **\*** marks a page as a favourite |
+| **F3** | an article at random |
+| **F5** | help, and which wiki is open |
+
+It has no quit key of its own. **Shift+M** on its help screen (**F5**) goes back to the UF2 Loader, and switching off and on brings back the shell. It remembers the page you were on, and after five minutes with no key pressed, it switches the PicoCalc off by itself.
+
+> **The whole of Wikipedia.** PicoWikiGuide’s `zimprep` turns any of Kiwix’s ZIM files (Wikipedia and many other wikis, offline) into its own format. It runs on Linux, and for English Wikipedia its README gives 26 GB without pictures, which fits a 32 GB card, or 87 GB with colour pictures, which needs a 128 GB card. Either takes under an hour on a fast PC. The card must be FAT32 (chapter 5).
+
+*Tried in PicoCalcEmu 2.15.0 with PicoWikiGuide 1.1.4 and its TOP100 card, 19 December 2026: it starts, lists the articles and searches as you type. Sizes and keys from its README.*
 
 ## Other readers
 
