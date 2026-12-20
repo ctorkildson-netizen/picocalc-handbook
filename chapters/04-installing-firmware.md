@@ -68,6 +68,8 @@ Then:
 3. You should hear a beep from the PC and a drive called **RP2350** appears on the computer. Copy the loader's `.uf2` file onto it. The drive disappears by itself when the copy is done; that's normal.
 4. Unplug the cable.
 
+> **Skipping the button.** If the PicoCalc still starts PicoMite, as the kit's does, steps 1 and 2 have an easier way: plug in the micro-USB cable, switch on, and type `UPDATE FIRMWARE` at PicoMite's prompt. The Pico goes into BOOTSEL by itself and the RP2350 drive appears. Once the shell is in, its `bootsel` command does the same (chapter 7).
+
 ### Step 3: power off and on
 
 Turn the PicoCalc off and on again. You should see the shell's prompt.
