@@ -37,8 +37,8 @@ Most `.uf2` files made for a Pico 2 run from the shell in the same way, whether 
 
 You need two files from the shell's release page on GitHub:
 
-- `shell-unix.uf2` (or `shell-dos.uf2`, for a DOS-style shell), the shell;
-- the loader from the same release, built for your Pico's flash size: `bootloader_rp2350_4mb.uf2` for a Raspberry Pi Pico 2 W.
+- `shell-unix-w.uf2` (or `shell-dos-w.uf2`, for a DOS-style shell), the shell for a board with Wi-Fi; on a Pico 2 without it, `shell-unix.uf2`;
+- the loader from the same release, built for your Pico's flash size: `bootloader_rp2350_4mb.uf2` for a Raspberry Pi Pico 2 W, or `bootloader_rp2350_16mb.uf2` for a Pimoroni Pico Plus 2 W.
 
 The shell goes on first, so the loader has something to start.
 
@@ -47,9 +47,9 @@ The shell goes on first, so the loader has something to start.
 This is the step with the renaming, and the reason for it is simple: the loader only ever starts a file called `BOOT2350.UF2` in the card's top folder. Out of the box, that file is the loader's own menu: a list of the programs on the card, to pick one with the arrow keys and Enter. The shell takes its place:
 
 1. If the card already has a `BOOT2350.UF2` in its top folder, rename it `BOOT2350.ORG`. That keeps the loader's menu; the shell's `menu` command (`EXIT` in the DOS shell) still runs it.
-2. Copy `shell-unix.uf2` into the top folder and rename it `BOOT2350.UF2`: exactly that, in upper case and nothing added.
+2. Copy `shell-unix-w.uf2` into the top folder and rename it `BOOT2350.UF2`: exactly that, in upper case and nothing added.
 
-**On Windows, show file extensions first.** Windows hides the `.uf2` on the end of a name, so renaming what you see as `shell-unix` to `BOOT2350.UF2` quietly gives `BOOT2350.UF2.uf2`, which the loader won't find. In File Explorer, choose **View**, then **Show**, then **File name extensions**, and rename with the extension in view. (A Mac does the same in Finder's settings, under *Show all filename extensions*.)
+**On Windows, show file extensions first.** Windows hides the `.uf2` on the end of a name, so renaming what you see as `shell-unix-w` to `BOOT2350.UF2` quietly gives `BOOT2350.UF2.uf2`, which the loader won't find. In File Explorer, choose **View**, then **Show**, then **File name extensions**, and rename with the extension in view. (A Mac does the same in Finder's settings, under *Show all filename extensions*.)
 
 To go back to the loader's menu, rename them the other way round. Chapter 5 explains why the name has to be exact.
 
@@ -57,18 +57,18 @@ To go back to the loader's menu, rename them the other way round. Chapter 5 expl
 
 This is the step that goes wrong, almost always for one of these reasons:
 
-- **The wrong port.** The PicoCalc has two USB ports. The USB-C on the case is for charging and the keyboard chip; it can't install anything. Use the **micro-USB port on the Pico itself**.
+- **The wrong port.** The PicoCalc has two USB ports. The USB-C on the case is for charging and the keyboard chip; it can't install anything. Use the **USB port on the Pico itself**: micro-USB on a Raspberry Pi Pico, USB-C on a Pico Plus 2 W.
 - **A hub or dock in between.** Plug straight into the computer. A USB-C dock or hub can hide the Pico from the computer completely.
-- **A charge-only cable.** Many cheap micro-USB cables carry power but no data. The Pico lights up, and the computer never sees it.
+- **A charge-only cable.** Many cheap USB cables carry power but no data. The Pico lights up, and the computer never sees it.
 
 Then:
 
 1. With the PicoCalc off, find the **BOOTSEL** button on the Pico. On the kit's case it's reached through a vent; a wooden toothpick or the plastic spudger from chapter 1 works. Nothing metal: the board is live once the cable is in.
-2. Hold BOOTSEL down, and keep holding it while you plug the micro-USB cable into the computer. Let go the button once the cable is in.
+2. Hold BOOTSEL down, and keep holding it while you plug the Pico's cable into the computer. Let go the button once the cable is in.
 3. You should hear a beep from the PC and a drive called **RP2350** appears on the computer. Copy the loader's `.uf2` file onto it. The drive disappears by itself when the copy is done; that's normal.
 4. Unplug the cable.
 
-> **Skipping the button.** If the PicoCalc still starts PicoMite, as the kit's does, steps 1 and 2 have an easier way: plug in the micro-USB cable, switch on, and type `UPDATE FIRMWARE` at PicoMite's prompt. The Pico goes into BOOTSEL by itself and the RP2350 drive appears. Once the shell is in, its `bootsel` command does the same (chapter 7).
+> **Skipping the button.** If the PicoCalc still starts PicoMite, as the kit's does, steps 1 and 2 have an easier way: plug the Pico's USB port into the computer, switch on, and type `UPDATE FIRMWARE` at PicoMite's prompt. The Pico goes into BOOTSEL by itself and the RP2350 drive appears. Once the shell is in, its `bootsel` command does the same (chapter 7).
 
 ### Step 3: power off and on
 
