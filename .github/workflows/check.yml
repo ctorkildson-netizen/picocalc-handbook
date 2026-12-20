@@ -21,6 +21,9 @@ jobs:
         run: python3 scripts/check.py
       - name: Install pandoc and EPUBCheck (Java is on the runner)
         run: |
+          # Only Ubuntu's own archive: a third-party source on the runner (Microsoft's)
+          # answering 403 once failed a whole run, and pandoc doesn't need it.
+          sudo rm -f /etc/apt/sources.list.d/microsoft*
           sudo apt-get update -q
           sudo apt-get install -y -q pandoc
           pip install --quiet epubcheck==5.4.0
