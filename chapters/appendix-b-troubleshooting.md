@@ -34,6 +34,7 @@ Power, the Pico, the PC and the card: the problems people meet in their first ho
 - Use the lower port.
 - Try another cable. Many USB leads, especially ones that came with chargers, carry power but no data, and a PC can't see anything through them. Micro-USB leads seem to fail most often, perhaps because they come with the cheapest gadgets, so keep one you know works. With a drawer full of them, a USB cable tester (about $15) shows at a glance which ones carry data: test them all once and mark the good ones.
 - For BOOTSEL, hold the button down *before* plugging the lead in, and keep holding it until the drive appears.
+- **A lead in the Pico’s own port keeps the Pico running.** The PicoCalc’s power switch then turns off only the screen and keyboard; the Pico carries on, powered by the PC, and never restarts. So keys held while switching on (such as **Down** for the loader’s own BOOTSEL) are never seen, and the screen comes back blank, because nothing redraws it. Unplug the lead, then switch off and on. *Seen on a Pico Plus 2 W, December 2026.*
 
 ### Reaching BOOTSEL with the case closed
 
@@ -180,7 +181,7 @@ Once the shell is running: programs that hang, crash, can't get online or can't 
 **What to do.**
 
 - Switch off and on. If the power button doesn't respond either, take the batteries out for a few seconds, with the USB-C cable unplugged.
-- Update the keyboard firmware to 1.6 or later (chapter 6): from 1.6, the chip recovers from this by itself. Blair Leduc's PKB2 firmware leaves that recovery out.
+- Update the keyboard firmware to 1.6 or later (chapter 6): from 1.6, the chip recovers from this by itself. Blair Leduc’s PKB2 firmware leaves that recovery out.
 - The mainboard also has a reset button for the keyboard chip alone, marked SW101: a small push button just to the right of the Pico's lower end. It can't be reached with the case closed. Don't confuse it with SW701, the pair of slide switches below the card slot, which is for updating the keyboard firmware.
 - If it's your own program, read the keyboard chip with a time limit (the Pico SDK's `i2c_read_timeout_us`), as Blair's text starter does, so a glitch can't freeze it.
 
@@ -195,7 +196,7 @@ Once the shell is running: programs that hang, crash, can't get online or can't 
 - Check `ssid`, `password` and `country` in `/ntp/ntp.cfg`. The name and password must match exactly, including capitals.
 - The Pico 2 W's radio works only on 2.4 GHz networks. If your router gives its 5 GHz network a separate name, use the 2.4 GHz one.
 - WPA2 passwords are at least 8 characters; a shorter one won't work.
-- Quit Wi-Fi programs with their own quit key rather than by switching off. Switching off part-way through can leave your router or access point holding on to the old connection for a while, so the next program has to wait before it can join. From shell 1.3.1, `ntp` keeps asking until its timeout, so it usually gets in anyway; other programs may not.
+- Quit Wi-Fi programs with their own quit key rather than by switching off. Switching off part-way through can leave your router or access point holding on to the old connection for a while, so the next program has to wait before it can join. From shell 1.3.1, ntp keeps asking until its timeout, so it usually gets in anyway; other programs may not.
 
 ### A game won't save
 
@@ -245,6 +246,6 @@ Only for things you've connected to the side header yourself. If you haven't wir
 
 **What to do.** Use an external pull-down resistor (around 8.2 kΩ or less) on that pin, or a pull-up and inverted logic. This matters only for your own wiring on the side header; the PicoCalc's own circuits aren't affected.
 
-*Erratum RP2350-E9 and its fix, checked against Hackaday's and Hackster's reports of the datasheet, 16 December 2026.*
+*Erratum RP2350-E9 and its fix, checked against Hackaday’s and Hackster’s reports of the datasheet, 16 December 2026.*
 
 Checked on: 4 December 2026, Pico 2 W and Pimoroni Pico Plus 2 W, picocalc-shell 1.3.
