@@ -18,7 +18,7 @@ None of them was written with the others in mind, so this appendix does the coll
 
 | To… | Read | On the PicoCalc |
 | --- | --- | --- |
-| Start BBC BASIC and leave it | Chapter 4 | Type `bbcbasic` in the shell. Ctrl+Esc goes back to the shell, and asks first if the program has changes not saved. |
+| Start BBC BASIC and leave it | Chapter 4 | Type `bbcbasic` in the shell. **Ctrl+Esc** goes back to the shell, and asks first if the program has changes not saved. |
 | Learn the language from the start | The tutorial, chapters 1 to 21 | Works as written; *The tutorial on a PicoCalc*, below, lists the few differences. |
 | Coming from MMBasic | Appendix H |  |
 | Type in and change a program | PicoBB: [Program Entry and Editing](https://memotech-bill.github.io/PicoBB/#entry); the tutorial's [appendix A](https://www.bbcbasic.co.uk/bbcwin/tutorial/appendixa.html) | There's no editor window: type lines with line numbers, use vi for short programs (EDIT in the DOS flavour), or write the program on a computer and copy it to the card (chapter 9). A program written as text has to be LOADed, then RUN: CHAIN takes only programs BBC BASIC saved itself (.bbc), so SAVE it once you've loaded it. The manual's section on the IDE (integrated development environment: the editing window BBC BASIC has on a desktop) doesn't apply. |
