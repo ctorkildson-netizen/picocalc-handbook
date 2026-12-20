@@ -58,7 +58,7 @@
 
 **FAT32.** File Allocation Table, 32-bit version: the way of organising a card's files that every computer can read, and the one the shell needs. The shell also reads the older FAT16. *Chapter [5](#chapter-5-the-sd-card).*
 
-**firmware.** Software that lives inside a device and runs it, rather than a program you choose to start: the keyboard chip's BIOS, for example. *Chapters [4](#chapter-4-installing-firmware) and [6](#chapter-6-the-keyboard-bios); Appendices [A](#appendix-a-keys) and [B](#appendix-b-troubleshooting).*
+**firmware.** Software that lives inside a device and runs it, rather than a program you choose to start: the keyboard chip's BIOS, for example. *Chapters [6](#chapter-6-the-keyboard-bios) and [18](#chapter-18-other-systems); Appendices [A](#appendix-a-keys) and [B](#appendix-b-troubleshooting).*
 
 **FLAC.** A sound format that compresses without losing anything. simimod plays it. *Chapter [16](#chapter-16-music-and-sound).*
 
@@ -104,7 +104,7 @@
 
 **MD5.** Message Digest 5: a short fingerprint of a file, 32 letters and digits long. If a file's MD5 matches the one published with it, it arrived intact. *Chapter [6](#chapter-6-the-keyboard-bios).*
 
-**micro-USB.** The small, older USB socket on the Pico itself. It's the one BOOTSEL and `usbdisk` use, and it doesn't charge the batteries. *Chapters [2](#chapter-2-a-guided-tour) and [4](#chapter-4-installing-firmware).*
+**micro-USB.** The small, older USB socket on the Pico itself. It's the one BOOTSEL and `usbdisk` use, and it doesn't charge the batteries. *Chapter [2](#chapter-2-a-guided-tour).*
 
 **MicroPython.** The Python programming language made small enough for microcontrollers. Several PicoCalc versions exist. *Chapters [4](#chapter-4-installing-firmware), [8](#chapter-8-getting-programs), [14](#chapter-14-writing) and [18](#chapter-18-other-systems).*
 
@@ -132,7 +132,7 @@
 
 **pico2-apps.** The folder `/pico2-apps/` on the card, where programs for a Pico 2 go. Typing a program's name at the shell runs the copy there. *Chapters [4](#chapter-4-installing-firmware), [5](#chapter-5-the-sd-card), [7](#chapter-7-the-shell) and [8](#chapter-8-getting-programs).*
 
-**PicoMite.** Geoff Graham and Peter Mather's BASIC computer for the Pico, built on MMBasic. It's on the kit's card. *Chapters [3](#chapter-3-your-first-five-minutes), [16](#chapter-16-music-and-sound) and [18](#chapter-18-other-systems); Appendix [H](#appendix-h-bbc-basic-and-mmbasic).*
+**PicoMite.** Geoff Graham and Peter Mather's BASIC computer for the Pico, built on MMBasic. It's on the kit's card. *Chapters [3](#chapter-3-your-first-five-minutes), [4](#chapter-4-installing-firmware), [16](#chapter-16-music-and-sound) and [18](#chapter-18-other-systems).*
 
 **PicoPub.** Our ebook reader for the PicoCalc. It reads EPUB files. *Chapters [8](#chapter-8-getting-programs) and [15](#chapter-15-pictures-and-books); Appendix [B](#appendix-b-troubleshooting).*
 

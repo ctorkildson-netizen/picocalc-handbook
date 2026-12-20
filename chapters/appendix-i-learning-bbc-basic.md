@@ -21,7 +21,7 @@ None of them was written with the others in mind, so this appendix does the coll
 | Start BBC BASIC and leave it | Chapter 4 | Type `bbcbasic` in the shell. Ctrl+Esc goes back to the shell, and asks first if the program has changes not saved. |
 | Learn the language from the start | The tutorial, chapters 1 to 21 | Works as written; *The tutorial on a PicoCalc*, below, lists the few differences. |
 | Coming from MMBasic | Appendix H |  |
-| Type in and change a program | PicoBB: [Program Entry and Editing](https://memotech-bill.github.io/PicoBB/#entry); the tutorial's [appendix A](https://www.bbcbasic.co.uk/bbcwin/tutorial/appendixa.html) | There's no editor window: type lines with line numbers, or write the program on a computer and copy it to the card (chapter 9). A program written as text has to be LOADed, then RUN: CHAIN takes only programs BBC BASIC saved itself (.bbc), so SAVE it once you've loaded it. The manual's section on the IDE (integrated development environment: the editing window BBC BASIC has on a desktop) doesn't apply. |
+| Type in and change a program | PicoBB: [Program Entry and Editing](https://memotech-bill.github.io/PicoBB/#entry); the tutorial's [appendix A](https://www.bbcbasic.co.uk/bbcwin/tutorial/appendixa.html) | There's no editor window: type lines with line numbers, use vi for short programs (EDIT in the DOS flavour), or write the program on a computer and copy it to the card (chapter 9). A program written as text has to be LOADed, then RUN: CHAIN takes only programs BBC BASIC saved itself (.bbc), so SAVE it once you've loaded it. The manual's section on the IDE (integrated development environment: the editing window BBC BASIC has on a desktop) doesn't apply. |
 | Save, load and find files | The manual: [Files](https://bbcbasic.co.uk/bbcwin/manual/bbcwin9.html#title9) | The card is the top level: no `/sdcard/` in front and no storage in the Pico's flash, whatever PicoBB's notes say for other builds. A name without a folder means the shell's current folder. `@lib$` is `/bbcbasic/lib/`, `@usr$` is `/bbcbasic/user/`. |
 | Look up a keyword | PicoBB: [BASIC keywords](https://memotech-bill.github.io/PicoBB/#basic), then the manual: [Keywords](https://bbcbasic.co.uk/bbcwin/manual/bbcwin4.html#title4) | PicoBB lists only the keywords that behave differently on a Pico, such as INKEY, MOUSE and SYS. |
 | Use the screen: modes, colours, graphics | PicoBB: [Graphics](https://memotech-bill.github.io/PicoBB/#graphics), PicoCalc build; the manual: [Graphics and Colours](https://bbcbasic.co.uk/bbcwin/manual/bbcwin3.html#title3), [VDU Emulation](https://bbcbasic.co.uk/bbcwin/manual/bbcwin8.html#title8) | Sixteen modes, 0 to 15. Modes 8 to 13 use the whole 320 × 320 screen; the others copy the BBC Micro's, or those of PicoBB's other builds, and sit in a band across the middle. |
@@ -71,12 +71,22 @@ It prints `br14 came back` and `add1 gives 42`. Line by line:
 
 To go further, PicoBB's notes cover the assembler's syntax, and Arm's guide lists the instructions.
 
+### For Arm programmers
+
+What PicoBB’s notes and Arm’s guide leave out, each tried in the emulator with BBC BASIC 0.4:
+
+- **Registers and the stack.** CALL and USR put `A%` to `D%` in r0 to r3, and push `E%` and `F%`: on entry, `[sp]` holds `E%` and `[sp, #4]` holds `F%`. Leave r4 to r11 as you found them, as in any Arm procedure call: `push {r4, lr}` at the start, `pop {r4, pc}` at the end.
+- **The Pico’s SDK.** `SYS("time_us_32")` gives the function’s address with the Thumb bit already set, so a `blx` through a register calls it. Keep the address in a word (`EQUD`), `ldr` it into r4, then `blx r4`.
+- **Data.** `EQUD` lays down a word and `ALIGN` pads to the next one; `EQUB`, `EQUW` and `EQUS` work as the manual describes. The short `adr` reaches only forward: for a label behind it, the assembler says “use .W version”, and `adr.w` does it.
+- **Floating point.** The Cortex-M33’s single-precision unit is there: `vmov` and `vadd.f32` assemble and run, so `A%=&3F800000` (1.0) doubled comes back as `&40000000`.
+- **Labels.** Because this version takes keywords in small letters, a label that starts with one, such as `.getsp` (GET) or `.callsdk` (CALL), is a syntax error. Choose another name, or type `*LOWERCASE OFF` first.
+
 ## The tutorial on a PicoCalc
 
 Nairn wrote for BBC BASIC for Windows, with its editor window, toolbar and mouse. The language is the same here; what changes is how you type a program in, and a few things about the screen. Chapter by chapter:
 
 - **1. Introduction.** Installing BBC BASIC and its window are for a computer. Here, type `bbcbasic` at the shell.
-- **2. One line programs.** Type each line at the `>` prompt and press Enter: it runs at once, with no Run button and no output window. Keywords can be typed in small letters too, because this version starts with `*LOWERCASE ON`, and LIST shows them that way. `*LOWERCASE OFF` brings back the capitals.
+- **2. One line programs.** Type each line at the `>` prompt and press Enter: it runs at once, with no Run button and no output window. Keywords can be typed in small letters too, because this version starts with `*LOWERCASE ON`, and LIST shows them that way. `*LOWERCASE OFF` brings back the capitals. One catch: a name that starts with a keyword, such as line$ (LINE) or log$ (LOG), is read as that keyword and gives a syntax error, so choose another.
 - **3. Using the editor.** There’s no editor window, so the mouse, the menus and copy and paste don’t apply. Put a number in front of each line (10, 20, 30…), or type `AUTO` and BBC BASIC numbers them for you until you press Esc. LIST shows the program and RUN runs it. To change a line, type it again with its number; to delete it, type just the number; to make it a comment, type it again with `REM` in front. For anything long, write it on a computer, copy it to the card (chapter 9), then LOAD and RUN it.
 - **4. Storing data in variables.** Numbers with decimals are bigger here: from about 1E-308 to 1E308, with about 17 figures of accuracy, not the table’s 5.9E-39 to 3.4E38. Type `NEW` where the tutorial says to press New.
 - **5. Numeric data types.** Immediate mode is simply the `>` prompt.
@@ -84,14 +94,14 @@ Nairn wrote for BBC BASIC for Windows, with its editor window, toolbar and mouse
 - **13. Other ways of entering information.** As written. PicoBB’s notes say INKEY with a negative number tests whether a key is held down, as the chapter describes.
 - **15. Grouping data in structures.** The editor’s setting for abbreviated names doesn’t apply.
 - **17. User defined functions.** The editor’s list of procedures and functions doesn’t exist here.
-- **18. User defined characters.** Needs BBC BASIC 0.4. In 0.3 a character numbered 128 to 255 upsets whatever is printed after it, so the aliens land in the wrong places.
-- **19. Games and SOUND.** MODE 6 and `*REFRESH` work as described, and the characters need 0.4, as in chapter 18. Chapter 19 of this book has a note on a whine some programs set off in the speaker.
-- **20. Developing real programs.** `MODE 21` doesn’t exist here, and says “Bad MODE”. Use `MODE 9` instead: 40 columns by 32 rows, which fits the character designer, though one line of its help wraps. It needs 0.4 too.
+- **18. User defined characters.** Needs BBC BASIC 0.4 or later. In 0.3 a character numbered 128 to 255 upsets whatever is printed after it, so the aliens land in the wrong places.
+- **19. Games and SOUND.** MODE 6 and `*REFRESH` work as described, and the characters need 0.4 or later, as in chapter 18. Chapter 19 of this book has a note on a whine some programs set off in the speaker.
+- **20. Developing real programs.** `MODE 21` doesn’t exist here, and says “Bad MODE”. Use `MODE 9` instead: 40 columns by 32 rows, which fits the character designer, though one line of its help wraps. It needs 0.4 or later too.
 - **Chapters 6, 8 to 12, 14, 16 and 21.** As written.
 - **Appendix A, line numbers.** More useful here than on Windows, since line numbers are how you edit. `RENUMBER` is a command, not a toolbar button.
 - **Appendices B and C.** As written.
 - **Appendix D, debugging.** `TRACE ON` works. The editor’s Step and Pause buttons and its list of variables don’t exist here: PRINT the variables instead.
 - **Appendix E, answers.** As for the chapters they answer.
-- **Appendix F, the character designer.** Change `MODE 21` to `MODE 9`; needs 0.4.
+- **Appendix F, the character designer.** Change `MODE 21` to `MODE 9`; needs 0.4 or later.
 
 *Every example in the tutorial, 327 of them, was run in PicoCalcEmu 2.15.0 with BBC BASIC 0.3 and a 0.4 test build, and the character designer with MODE 9, on 19 December 2026. Examples that are only parts of a program stopped with the errors you’d expect, and those aren’t counted as differences. The 0.4 build was then checked on a PicoCalc by Chris, the same day: a walking alien from chapter 18, and Rail.*
