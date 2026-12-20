@@ -26,7 +26,7 @@
 
 **BIOS.** On the PicoCalc, the keyboard chip's firmware: it reads the keys, runs the backlights and the power, and answers the Pico. Nothing to do with a PC's BIOS except the name. *Chapter [6](#chapter-6-the-keyboard-bios).*
 
-**Bluetooth.** Short-range radio for keyboards, mice, headphones and speakers. Of the Picos that fit, only the W boards have it. *Chapters [11](#chapter-11-bluetooth), [16](#chapter-16-music-and-sound) and [25](#chapter-25-choosing-a-pico).*
+**Bluetooth.** Short-range radio for keyboards, mice, headphones and speakers. Of the Picos that fit, only the W boards have it. *Chapters [11](#chapter-11-bluetooth), [16](#chapter-16-music-and-sound), [22](#chapter-22-picocalc-extras) and [25](#chapter-25-choosing-a-pico).*
 
 **BOOTSEL.** The small button on the Pico. Held down while the USB cable goes in, it makes the Pico appear on a computer as a drive called RP2350 (or RPI-RP2), ready to take a `.uf2` file. *Chapters [2](#chapter-2-a-guided-tour) and [4](#chapter-4-installing-firmware); Appendices [B](#appendix-b-troubleshooting) and [G](#appendix-g-theory-of-operation).*
 
@@ -94,7 +94,7 @@
 
 ### L
 
-**loader.** pelrun's UF2 Loader: a small program at the start of the Pico's flash that runs first, every time, and starts the shell, or a program, from the card. *Chapter [4](#chapter-4-installing-firmware); Appendix [G](#appendix-g-theory-of-operation).*
+**loader.** pelrun's UF2 Loader: a small program at the start of the Pico's flash that runs first, every time, and starts the shell, or a program, from the card. *Chapter [4](#chapter-4-installing-firmware); Appendices [B](#appendix-b-troubleshooting) and [G](#appendix-g-theory-of-operation).*
 
 **Luckfox Lyra.** A small Linux board that fits the Pico's socket and turns the PicoCalc into a pocket Linux computer. *Chapters [14](#chapter-14-writing), [18](#chapter-18-other-systems), [25](#chapter-25-choosing-a-pico) and [27](#chapter-27-mods).*
 
@@ -102,7 +102,7 @@
 
 **mainboard.** The PicoCalc's main circuit board, with the keyboard, the keyboard chip, the power chip, the card slot and the sockets. *Chapters [1](#chapter-1-whats-in-the-box), [2](#chapter-2-a-guided-tour) and [26](#chapter-26-repairs); Appendix [B](#appendix-b-troubleshooting).*
 
-**MD5.** Message Digest 5: a short fingerprint of a file, 32 letters and digits long. If a file's MD5 matches the one published with it, it arrived intact. *Chapter [6](#chapter-6-the-keyboard-bios).*
+**MD5.** Message Digest 5: a short fingerprint of a file, 32 letters and digits long. If a file's MD5 matches the one published with it, it arrived intact. *Chapters [6](#chapter-6-the-keyboard-bios) and [22](#chapter-22-picocalc-extras).*
 
 **micro-USB.** The small, older USB socket on the Pico itself. It's the one BOOTSEL and `usbdisk` use, and it doesn't charge the batteries. *Chapter [2](#chapter-2-a-guided-tour).*
 
@@ -120,13 +120,13 @@
 
 **NTP.** Network Time Protocol: how the PicoCalc sets its clock from the internet, over Wi-Fi, with the shell's `ntp`. *Chapter [10](#chapter-10-wi-fi-and-the-clock); Appendix [B](#appendix-b-troubleshooting).*
 
-**ntp.cfg.** The file `/ntp/ntp.cfg` on the card, holding your Wi-Fi network's name and password. Most programs that use Wi-Fi read it. It's plain text, so keep the card safe. *Chapters [10](#chapter-10-wi-fi-and-the-clock) and [13](#chapter-13-reaching-other-computers); Appendix [B](#appendix-b-troubleshooting).*
+**ntp.cfg.** The file `/ntp/ntp.cfg` on the card, holding your Wi-Fi network's name and password. Most programs that use Wi-Fi read it. It's plain text, so keep the card safe. *Chapters [10](#chapter-10-wi-fi-and-the-clock), [13](#chapter-13-reaching-other-computers) and [22](#chapter-22-picocalc-extras); Appendix [B](#appendix-b-troubleshooting).*
 
 ### P
 
 **Pico.** Raspberry Pi's small computer board that plugs into the PicoCalc and does all its computing. Several kinds fit. *Chapters [2](#chapter-2-a-guided-tour) and [25](#chapter-25-choosing-a-pico).*
 
-**Pico 2 W.** The Pico with the RP2350 chip, Wi-Fi and Bluetooth: the board this book is written for. *Chapters [2](#chapter-2-a-guided-tour), [18](#chapter-18-other-systems) and [25](#chapter-25-choosing-a-pico); Appendix [G](#appendix-g-theory-of-operation).*
+**Pico 2 W.** The Pico with the RP2350 chip, Wi-Fi and Bluetooth: the board this book is written for. *Chapters [2](#chapter-2-a-guided-tour), [18](#chapter-18-other-systems), [22](#chapter-22-picocalc-extras) and [25](#chapter-25-choosing-a-pico).*
 
 **Pico Plus 2 W.** Pimoroni's version of the Pico 2 W, with 8 MB of PSRAM and a USB-C socket. *Chapters [2](#chapter-2-a-guided-tour), [18](#chapter-18-other-systems), [25](#chapter-25-choosing-a-pico) and [26](#chapter-26-repairs).*
 
@@ -156,7 +156,7 @@
 
 **shell.** Blair Leduc's command line for the PicoCalc, loaded from `BOOT2350.UF2` on the card: the base this book builds on. It comes in a UNIX flavour and a DOS flavour. *Chapters [4](#chapter-4-installing-firmware) and [7](#chapter-7-the-shell).*
 
-**Shift+F5.** Saves a screenshot, in programs that support it. It's F10, which few programs need for anything else. *Chapter [12](#chapter-12-screenshots); Appendix [A](#appendix-a-keys).*
+**Shift+F5.** Saves a screenshot, in programs that support it. It's F10, which few programs need for anything else. *Chapters [12](#chapter-12-screenshots) and [22](#chapter-22-picocalc-extras); Appendix [A](#appendix-a-keys).*
 
 **side connector.** The row of pins on the PicoCalc's side, for your own wiring: some of the Pico's pins, and power. *Chapters [13](#chapter-13-reaching-other-computers) and [27](#chapter-27-mods); Appendices [B](#appendix-b-troubleshooting) and [E](#appendix-e-specifications).*
 
