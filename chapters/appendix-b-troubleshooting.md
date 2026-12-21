@@ -98,7 +98,9 @@ The batteries, the charging light and the power button.
 
 **What to do.** Charge through the PicoCalc's own USB-C socket, not the Pico's. Measure each cell with a meter: over 4.2 volts, stop using them. Replace them with cells from a known brand (Samsung, Panasonic) bought from a reputable seller. A cell that is swollen or hot goes out at once.
 
-*New, 7 Dec 2026, from the forum notes (Mando\_Rick, Drogon, tabemann, pkr, June 2026). No confirmed cause.*
+No meter? Swap in cells you know are good, from another PicoCalc or a spare pair, and charge again. If the light now behaves, the old cells were the trouble: retire them, even if they feel fine, and take them to a battery recycling point with their ends taped. If it still blinks with good cells, the fault is on the board.
+
+*New, 7 Dec 2026, from the forum notes (Mando\_Rick, Drogon, tabemann, pkr, June 2026). The swap test added 21 Dec 2026: on a new PicoCalc the blinking followed its cells into a second PicoCalc, and good cells charged normally in it.*
 
 ### The batteries run down while it's switched off
 
