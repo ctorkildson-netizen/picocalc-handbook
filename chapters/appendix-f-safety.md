@@ -24,7 +24,7 @@ The PicoCalc charges its cells itself, through the USB-C port on its top edge, t
 - **Charge where you’d notice trouble:** on a table or a desk, not on a bed, a sofa or under papers, and not in a hot car or full sun.
 - **Not below freezing.** Lithium-ion cells shouldn’t be charged below 0 °C. Let a PicoCalc that’s been out in the cold warm up first.
 - **After a hard drop,** open the back and look at the cells: wrappers intact, nothing dented, both sitting firmly.
-- **A charging light that blinks orange and never turns green** has its own entry in Appendix B.
+- **A charging light that blinks yellow** usually means the cells are full. When it doesn't, Appendix B says how to tell.
 
 **If a cell gets hot, swells, hisses or smells.** Unplug the cable and switch off. If you can do it safely, take the cells out and put them somewhere nothing can catch fire: a metal pan, or outside on concrete. Don’t use them again. If a cell is smoking or in flames, don’t try to handle it: get away from it, and call the fire service. A cell that has swelled may jam in the holder; don’t force it out.
 

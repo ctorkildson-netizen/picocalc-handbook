@@ -118,14 +118,14 @@ Charge the batteries fully before you rely on them:
 1. Switch the PicoCalc off.
 2. Plug a USB-C cable into the PicoCalc's USB-C port, the top one on the top edge. The Pico's own micro-USB port below it doesn't charge.
 
-The light turns yellow while the batteries charge, and goes out when they're full. With the PicoCalc switched on, the light stays green and says nothing about charging.
+The light stays yellow while the batteries charge. When they're full it blinks yellow, and keeps blinking until you unplug: that's "done", not a fault. With the PicoCalc switched on, the light stays green and says nothing about charging.
 
 To check the level at any time, press **Alt+B**. The keyboard chip blinks the light three times when the batteries are nearly full, twice when they're about half, and once when they're low. It works in any program. The battery gauge needs a few full charges to learn your cells, so don't trust its first readings.
 
 Two habits save trouble:
 
 - **Switch it off.** The PicoCalc has no automatic power-off of its own. A few programs switch it off for you (PicoPub does, after ten minutes without a key press), but most don't, so one left on in a bag runs flat in about a day. Switched off, it uses almost nothing.
-- **Charge from the PicoCalc's USB-C port only.** If the light blinks orange and never settles, suspect the cells. Appendix B has what to check.
+- **Charge from the PicoCalc's USB-C port only.** The Pico's own port runs the Pico but doesn't charge the batteries.
 
 Appendix F covers the cells, charging them and flying with them.
 

@@ -92,15 +92,15 @@ The batteries, the charging light and the power button.
 
 *New, 7 Dec 2026, from the forum notes (cathiele, Dawid\_Rychter, pelrun, Feb–May 2026).*
 
-### The charging light blinks orange and never turns green
+### The charging light keeps blinking yellow
 
-**What's going on.** Normally the light is orange for a while and then goes out, or turns green. Endless blinking has gone with cells charged above their 4.2-volt limit, which points to fake or faulty batteries.
+**What's going on.** Usually nothing. With the PicoCalc switched off and charging, the light stays yellow while the batteries charge and blinks yellow once they're full, until you unplug it. So a light that is blinking when you come back to it means the job is done.
 
-**What to do.** Charge through the PicoCalc's own USB-C socket, not the Pico's. Measure each cell with a meter: over 4.2 volts, stop using them. Replace them with cells from a known brand (Samsung, Panasonic) bought from a reputable seller. A cell that is swollen or hot goes out at once.
+**When to worry.** Forum owners have linked endless blinking to cells charged past their 4.2-volt limit, which points to fake or faulty batteries. Blinking alone doesn't tell you that: a cell that is hot or swollen does, and so does a meter reading over 4.2 volts. Either way, take those cells out at once and get cells from a known brand (Samsung, Panasonic) from a reputable seller. Always charge through the PicoCalc's own USB-C socket, not the Pico's.
 
-No meter? Swap in cells you know are good, from another PicoCalc or a spare pair, and charge again. If the light now behaves, the old cells were the trouble: retire them, even if they feel fine, and take them to a battery recycling point with their ends taped. If it still blinks with good cells, the fault is on the board.
+**Telling the two apart without a meter.** Run the PicoCalc for an hour or so and charge it again. Steady yellow that turns to blinking later is a normal charge finishing.
 
-*New, 7 Dec 2026, from the forum notes (Mando\_Rick, Drogon, tabemann, pkr, June 2026). The swap test added 21 Dec 2026: on a new PicoCalc the blinking followed its cells into a second PicoCalc, and good cells charged normally in it.*
+*New, 7 Dec 2026, from the forum notes (Mando\_Rick, Drogon, tabemann, pkr, June 2026). Corrected 22 Dec 2026: on two PicoCalcs, blinking yellow turned out to mean full. Cells we had blamed for blinking were simply full, and fresh cells blinked too once they were charged.*
 
 ### The batteries run down while it's switched off
 
