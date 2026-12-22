@@ -32,6 +32,7 @@ A free handbook for the [ClockworkPi PicoCalc](https://www.clockworkpi.com/picoc
 | 18 | [Other systems](chapters/18-other-systems.md) |
 | 19 | [Rail, three ways](chapters/19-rail-three-ways.md) |
 | 22 | [picocalc-extras](chapters/22-picocalc-extras.md) |
+| 24 | [House rules and giving back](chapters/24-house-rules-and-giving-back.md) |
 | 25 | [Choosing a Pico](chapters/25-choosing-a-pico.md) |
 | 26 | [Repairs](chapters/26-repairs.md) |
 | 27 | [Mods](chapters/27-mods.md) |
