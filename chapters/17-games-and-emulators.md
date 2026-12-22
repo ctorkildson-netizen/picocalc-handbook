@@ -23,6 +23,10 @@ Both are on their Releases pages, and start from the shell as `empire` and `adve
 
 **Doom**, the 1993 shooter, ported by Blair Leduc from FRANK DOOM: [github.com/BlairLeduc/picocalc-doom](https://github.com/BlairLeduc/picocalc-doom). It needs a board with 8 MB of memory on it: a Pimoroni Pico Plus 2 or Plus 2 W, or a Pico LiPo 2, not a plain Pico 2. Doom's game data, its WAD, isn't included: use one from your own copy of Doom, the free shareware `doom1.wad`, or [Freedoom](https://freedoom.github.io), a complete free replacement. Put it in a folder `/doom`. Started from the shell, quitting Doom comes back to it. Heretic, Hexen and Strife, Doom's cousins, run on other RP2350 boards in FRANK idTech1, but not yet on the PicoCalc; DOS Doom also runs in Pico-386, below.
 
+**Classic adventures**, Sierra's and LucasArts' among them, play in Blair Leduc's PicoCalc Quest, a port of FRANK Quest, an adventure engine drawn from ScummVM: [github.com/BlairLeduc/picocalc-quest](https://github.com/BlairLeduc/picocalc-quest). It plays the games' own data files, so you bring your own copies; GOG sells many of them. Each game goes in its own folder under `/quest`, named as the README lists, such as `monkey` or `kq4`. It needs a Pimoroni Pico Plus 2 or Plus 2 W, for their 8 MB of memory. **Esc** in the game list goes back to the shell.
+
+**Reversi**, also called Othello, against the computer, by whimshot: [github.com/whimshot/picocalc-reversi](https://github.com/whimshot/picocalc-reversi). The arrows move, **Enter** plays, **F2** starts a new game, **F3** takes a screenshot and **F1** goes back to the shell. It's built on Blair Leduc's text starter and on picocalc-extras (chapter 22).
+
 **Games in BASIC.** PicoMite (chapter 18) has a library of games of its own, written in MMBasic and run with `RUN "name.bas"`. A few to start with:
 
 - **Poker**, by pelmen, against a computer opponent trained as a small neural network, for the Pico 2: [github.com/pelmen-sketch/poker-on-picocalc](https://github.com/pelmen-sketch/poker-on-picocalc). Esc starts the author's own launcher, `explorer`; its README says how to make it end the program instead.
@@ -47,6 +51,11 @@ Both are on their Releases pages, and start from the shell as `empire` and `adve
 | 386 PC | [Pico-386](https://github.com/hexadevti/pico-386) | hexadevti, from tiny386 | Pico 2, or an ESP32-P4 |
 | Game Boy | inside Picoware (chapter 18) | jblanked |  |
 | Commodore VIC-20 | inside RPPicoOS (chapter 18) | pbeffrey |  |
+| Apple Macintosh | [picocalc-umac](https://github.com/benob/picocalc-umac) | Ben (benob), from Matt Evans' pico-mac | Pico or Pico 2 |
+| CP/M | [picocalc\_runCPM](https://github.com/theflynn49/picocalc_runCPM) | TheFlynn49, from Mockba the Borg's RunCPM | Pico 2 W |
+| Apple II, C64, NES, Atari 2600, MSX, ZX Spectrum, Master System, ColecoVision | [Emu8](https://github.com/hexadevti/emu8) | hexadevti | Pico or Pico 2, or an ESP32-P4 |
+| TRS-80 Model III | [PicoCalcTRS](https://github.com/JeanPCordeiro/PicoCalcTRS) | Jean Pierre Cordeiro, from sdltrs | Pico 2 |
+| Nintendo NES, a second | [Picocalc\_NESco](https://github.com/FuyukiYoneyama/Picocalc_NESco) | Fuyuki Yoneyama, from InfoNES | Pico |
 
 A few notes on them:
 
@@ -55,6 +64,11 @@ A few notes on them:
 - **Blair Leduc's three British machines** each run the original ROMs in real time, with sound, tapes and snapshots. The Jupiter Ace is the odd one: it ran Forth instead of BASIC.
 - **The TRS-80 Model I** has Level II BASIC and two disk drives, and its 64-column screen fits the PicoCalc's across. **F2** goes back to the shell.
 - **The Model 100** was one of the first notebook computers, from 1983. VirtualT comes with 55 of its programs, tried and working.
+- **The Macintosh** is umac, an emulator of the first Macs, in black and white. Your system disk goes on the card as `umac0.img`, and a second disk as `umac1.img`. **Right Shift** switches the keyboard to moving the mouse.
+- **CP/M** is the business operating system of the late 1970s, here with 80 columns on the screen. Each drive is a folder on the card (`/A`, `/B` and so on), and the README links a set of disks with Turbo Pascal 3 and WordStar on them.
+- **Emu8** is beta software that packs eight machines into one program: you pick one as it starts, and disk, tape and cartridge images come from the card. **Ctrl+Shift+F1** opens its menu, and **Ctrl+Shift+Up** goes back to the loader.
+- **The Model III** wants its ROM as `/TRS80/ROMS/model3.rom` and its disks in `/TRS80/DISKS`, picked from a list as it starts. **Esc** is the Model III's BREAK key. Blair Leduc's fork, [BlairLeduc/PicoCalcTRS](https://github.com/BlairLeduc/PicoCalcTRS), runs faster and shows the Model III's own character set.
+- **The second NES**, NESco, takes bigger cartridges than most, keeps battery saves, and **Shift+W** stretches the picture to fill the screen. It's for the original Pico, so it goes in `pico1-apps`; **Esc** goes back to its game list. Its README is in Japanese.
 
 > **PICO-8.** PICO-8 is a "fantasy console": a made-up games machine with its own tiny games, called carts, thousands of them free on its makers' site. It doesn't run on a Pico. regevt's picocalc-pico8 runs the real PICO-8 on a Raspberry Pi Zero 2 W fitted in the PicoCalc in place of the Pico (chapter 25), starting straight into it: [github.com/regevt/picocalc-pico8](https://github.com/regevt/picocalc-pico8). PICO-8 itself is bought from Lexaloffle, its maker, for about 15 dollars.
 
@@ -80,3 +94,5 @@ This chapter is a sampler, not a catalogue. New games turn up on the forum every
 *From each project's README and its latest release, December 2026: Rogue 1.3.1, PicoCalc Doom 1.1, Frotz 1.3, pico-oric 1.1, pico-atom 1.3, pico-jupiter-ace 1.1, PicoC64 v61, Pico-386 0.4.2, PicoCalc x86 0.0.5, picocalc-nes 1.0, trs80 0.13-alpha, VirtualT 0.1-alpha2. zx-picocalc has no releases; its code is from November 2025. Pitman, Z-MIM, both pokers and picocalc-pico8 from their posts on the forum, the last two of 11 and 12 December 2026.*
 
 *Not tested for this book: which of these come back to the shell, and how; PicoCalc x86 and zx-picocalc from the shell.*
+
+*Added 22 December 2026, from the forum survey: picocalc-umac 0.06b, picocalc\_runCPM 1.5, Emu8 1.5.2, PicoCalcTRS 1.0 (Blair Leduc's fork 0.2), Picocalc\_NESco 1.2.4, PicoCalc Quest 1.0 and Reversi 2.0.7, from their READMEs. None of these tried for this book yet.*

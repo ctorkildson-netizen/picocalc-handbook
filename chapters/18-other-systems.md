@@ -100,6 +100,16 @@ A bare-metal operating system and "retro workstation" for the PicoCalc, by pbeff
 - **Licence:** not stated in the repository.
 - **Last release:** November 2026.
 
+## SCALAR
+
+A symbolic scientific calculator for the PicoCalc, with a computer algebra system, by Antonio Tamairón of Scalar Soft. It differentiates, integrates, factors, solves equations and does Laplace transforms; it handles matrices, statistics, complex numbers, numerical methods, and 2D and 3D plots; and it comes with 122 worksheets for science and engineering. MicroPython 1.29 and a scripting language of its own are built in. It can update itself over Wi-Fi, and a video tutorial in 15 chapters, in English and Spanish, goes with it.
+
+- **Boards:** Pico 2 W.
+- **With the shell:** it's installed through BOOTSEL as the Pico's whole firmware, in place of the loader and the shell; not tested for this book.
+- **Get it:** scalarcalc.itch.io/scalar.
+- **Licence:** sold, not free: pay what you want, from €5.99, in December 2026.
+- **Last release:** 1.0.69, December 2026.
+
 ## Satchel/OS
 
 A whole small computer in one firmware, by James of Honey Badger Universe: its own shell, RASH, with history and tab completion; BASIC, Tiny C, Forth and PILOT; a notes editor; and a keyboard-driven desktop with a file browser (`startx`). Deleted files go to a trash, and `restore` brings them back. On a Pico 2 or 2 W it also plays MP3s and silent video, and on the 2 W it has Wi-Fi, network time and a remote shell.
@@ -142,14 +152,17 @@ A Forth for the Pico family, by Travis Bemann, with its own editor (zeptoed), mu
 | GungOS | an engineering firmware built on Picoware | cmeboye |
 | LexxOS | a FreeRTOS-based OS | Enigma0960 |
 | Logo | Picta Logo and pico-logo | BlairLeduc |
+| Lua | a small Lua with a prompt, graphics, keys and the card | benob/picocalc\_lua |
 | LuOS | a small OS | Kniffler |
 | MicroOS | a firmware in pure Python | fiefdx |
 | NuttX, Zephyr | ports of two real-time OSes | shtirlic; kuroneko |
 | Pico/OS | a PicoCalc environment | HoneyBadgerUniverseLLC |
+| PicoCalc Studio | a C editor and compiler on the PicoCalc itself; made for an ESP32-P4 board, with a smaller Pico 2 W version | hexadevti/picocalc-studio |
 | PicoDeck | an app platform around Lua | PicoDeck |
 | picocalc\_forth | a Forth based on jonesforth | Javier-varez |
 | picocalc-os-rs | an OS in Rust | LegitCamper |
 | PicoRuby R2P2 | a Ruby shell | kishima |
+| pshell | a small Unix-like shell with vi and a C compiler, all on the Pico; in vi, h, j, k and l move | benob/picocalc-pshell, from lurk101 |
 
 *Emulated machines, from the 386 PC to the Jupiter Ace, are in chapter 17.*
 
@@ -160,3 +173,5 @@ A Forth for the Pico family, by Travis Bemann, with its own editor (zeptoed), mu
 - Chapter 17: games and emulated machines.
 
 *Sources: each project's own README and releases, read 11 December 2026; Michael Adcock's forum threads for projects off GitHub. Only PicoMite has been run for this chapter.*
+
+*Added 22 December 2026, from the forum survey: Lua (May 2025), pshell 2.1.5 and PicoCalc Studio 0.1.0, from their READMEs; SCALAR 1.0.69 from its itch.io page and its forum thread. Not tried for this book.*
