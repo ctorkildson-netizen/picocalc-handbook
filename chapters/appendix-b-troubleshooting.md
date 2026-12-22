@@ -94,13 +94,13 @@ The batteries, the charging light and the power button.
 
 ### The charging light keeps blinking yellow
 
-**What's going on.** Usually nothing. With the PicoCalc switched off and charging, the light stays yellow while the batteries charge and blinks yellow once they're full, until you unplug it. So a light that is blinking when you come back to it means the job is done.
+**What's going on.** Usually nothing. What the light does depends on the keyboard chip's firmware. On versions 1.6 and 1.7 it stays yellow while charging and blinks yellow once the cells are full, until you unplug; on earlier firmware it went out when they were full. So on a recent PicoCalc, a light that is blinking when you come back to it means the job is done.
 
 **When to worry.** Forum owners have linked endless blinking to cells charged past their 4.2-volt limit, which points to fake or faulty batteries. Blinking alone doesn't tell you that: a cell that is hot or swollen does, and so does a meter reading over 4.2 volts. Either way, take those cells out at once and get cells from a known brand (Samsung, Panasonic) from a reputable seller. Always charge through the PicoCalc's own USB-C socket, not the Pico's.
 
-**Telling the two apart without a meter.** Run the PicoCalc for an hour or so and charge it again. Steady yellow that turns to blinking later is a normal charge finishing.
+**Telling the two apart without a meter.** Switch on and type `battery` in the shell: a full charge shows near 100% and no `charging`. Or run the PicoCalc for an hour or so and charge it again: steady yellow that turns to blinking later is a normal charge finishing.
 
-*New, 7 Dec 2026, from the forum notes (Mando\_Rick, Drogon, tabemann, pkr, June 2026). Corrected 22 Dec 2026: on two PicoCalcs, blinking yellow turned out to mean full. Cells we had blamed for blinking were simply full, and fresh cells blinked too once they were charged.*
+*New, 7 Dec 2026, from the forum notes (Mando\_Rick, Drogon, tabemann, pkr, June 2026). Corrected 22 Dec 2026: on two PicoCalcs, with keyboard firmware 1.6 and 1.7, blinking yellow turned out to mean full. Cells we had blamed were simply full, and fresh cells blinked too once charged. Earlier firmware turned the light off at full instead.*
 
 ### The batteries run down while it's switched off
 
