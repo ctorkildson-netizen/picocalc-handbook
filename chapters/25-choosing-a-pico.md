@@ -20,6 +20,8 @@
 
 An H in the name means the pins are already soldered on, which is what the PicoCalc's socket needs. Pimoroni also makes a Pico Plus 2 without the radio.
 
+> **Which chip is on the board.** Since mid-2025 Raspberry Pi has made the RP2350 only in its A4 stepping, so a Pico 2 bought today almost certainly has one. A4 fixes the input-pin fault called E9 (Appendix B) and some security bugs, and Raspberry Pi now rates the RP2350's pins as 5-volt tolerant, but only while the chip is powered, and not the pins that double as analogue inputs. The shell's `info` command shows rev 2 for the first chips and rev 3 for later ones, A4 included.
+
 ## What decides it
 
 **The chip.** A program is built for one chip. A program for the RP2040 won't run on the RP2350, or the other way round, and neither runs on the ESP32-S3 or the Lyra at all. Most systems come in a build for each RP chip, so get the one for your board. Blair's shell, and the programs in `/pico2-apps` that it starts, are for the RP2350 only.

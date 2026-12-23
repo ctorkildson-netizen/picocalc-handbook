@@ -96,6 +96,21 @@ The back shell's screws go into brass threaded inserts, set in plastic posts. A 
 
 Prevention is the screws in chapter 1: snug, not tight.
 
+## The front glass
+
+The glass over the screen is a separate pane, stuck on, and can be replaced on its own. tabemann did it to get rid of two small scratches:
+
+1. Ask ClockworkPi for a new pane (help@clockworkpi.com). His came for the cost of postage, $8, and took 19 days.
+2. Lift the old glass off with a strong suction cup from a hardware store, one rated for about 5 pounds. Press it on, then pull firmly and steadily, straight away from the screen, at one edge. It takes more force than you'd expect; his came off in one piece, with no harm done.
+3. Unwrap the new glass touching only its edges, lay it in place the right way round, and press it down through a piece of its own protective film, not with your fingers.
+4. Wipe it with a clean, soft cloth.
+
+His forum thread, [Glass replacement on the PicoCalc](https://forum.clockworkpi.com/t/glass-replacement-on-the-picocalc/18648), has the details.
+
+## The power chip, after reversed batteries
+
+Putting a cell in backwards can kill the AXP2101, the chip that charges the batteries and switches the power. A new AXP2101 from an ordinary supplier isn't quite the same part: the PicoCalc's comes with its own settings built in, and with a plain one the voltages come out wrong, the power button may not switch off, and the screen may stay dark. cathiele posted the full settings of a stock PicoCalc's chip in the forum thread [AXP2101 PMU eFuse configuration after replacement](https://forum.clockworkpi.com/t/axp2101-pmu-efuse-configuration-after-replacement-help-needed/21627), and Dawid\_Rychter used them, with JackCarterSmith's rewritten keyboard firmware, to get his PicoCalc working again. It's a job for someone who can solder a tiny chip and build firmware; cathiele himself, in the end, fitted a replacement mainboard. Prevention is easier: check each cell's + end before it goes in (chapter 1).
+
 ## Going further
 
 - Chapter 1: the assembly steps this chapter refers to.

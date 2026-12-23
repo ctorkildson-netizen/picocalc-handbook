@@ -118,7 +118,7 @@ Charge the batteries fully before you rely on them:
 1. Switch the PicoCalc off.
 2. Plug a USB-C cable into the PicoCalc's USB-C port, the top one on the top edge. The Pico's own micro-USB port below it doesn't charge.
 
-What the light does while charging depends on the keyboard chip's firmware (chapter 6), and it has changed between versions. On early PicoCalcs it was yellow while charging and went out when the batteries were full. On firmware 1.6 and 1.7, the two we've tried, it stays yellow while charging and blinks yellow once they're full, until you unplug. To be sure, switch on and type `battery` in the shell: it shows the charge, and says `charging` while the charger is working. With the PicoCalc switched on, the light stays green and says nothing about charging.
+With the PicoCalc switched off, the power chip runs the light itself. Steady yellow means it's charging, and the light goes out when the charge is finished. It can stay on for a while after the battery gauge says 100%, because the last of the charge goes in slowly. A *blinking* light means the charger has stopped for some other reason (Appendix B). To check, switch on and type `battery` in the shell: it shows the charge, and says `charging` while the charger is working. With the PicoCalc switched on, the light stays green and says nothing about charging.
 
 To check the level at any time, press **Alt+B**. The keyboard chip blinks the light three times when the batteries are nearly full, twice when they're about half, and once when they're low. It works in any program. The battery gauge needs a few full charges to learn your cells, so don't trust its first readings.
 

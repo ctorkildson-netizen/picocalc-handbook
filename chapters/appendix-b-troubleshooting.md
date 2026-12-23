@@ -12,7 +12,7 @@ Power, the Pico, the PC and the card: the problems people meet in their first ho
 
 **What to do.**
 
-- Charge the batteries, or plug a USB-C lead into the PicoCalc's top edge (the upper of the two ports).
+- Charge the batteries, or plug a USB-C lead connected to a charger or computer into the PicoCalc's top edge (the upper of the two ports).
 - If the green light is on but the screen stays dark, check the Pico itself first: if the RP2350 drive appears when you hold BOOTSEL and plug the Pico into a PC (below), the Pico is fine and the fault is elsewhere. Then open the back and check the screen's ribbon cable. It must be pushed squarely into the connector marked SCREEN, with the latch pressed down along its whole length. The booklet marks this step CHECK!, and it's the commonest reason for a dark screen after a build.
 - Check that the Pico is seated fully, with its USB end towards the top edge, where the arrow on the board points. Don't press on the Pico while the board is still in the case: the pressure goes straight through to the screen and can crack it. Lift the mainboard out and squeeze the Pico into its socket from both sides.
 
@@ -92,19 +92,23 @@ The batteries, the charging light and the power button.
 
 *New, 7 Dec 2026, from the forum notes (cathiele, Dawid\_Rychter, pelrun, Feb–May 2026).*
 
-### The charging light keeps blinking yellow
+### The charging light blinks yellow
 
-**What's going on.** Usually nothing. What the light does depends on the keyboard chip's firmware. On versions 1.6 and 1.7 it stays yellow while charging and blinks yellow once the cells are full, until you unplug; on earlier firmware it went out when they were full. So on a recent PicoCalc, a light that is blinking when you come back to it means the job is done.
+**What's going on.** Full batteries make the light go *out*. A blinking light is the power chip saying its charger has stopped for another reason. How fast it blinks says which:
 
-**When to worry.** Forum owners have linked endless blinking to cells charged past their 4.2-volt limit, which points to fake or faulty batteries. Blinking alone doesn't tell you that: a cell that is hot or swollen does, and so does a meter reading over 4.2 volts. Either way, take those cells out at once and get cells from a known brand (Samsung, Panasonic) from a reputable seller. Always charge through the PicoCalc's own USB-C socket, not the Pico's.
+- **Slowly, about once a second:** the charger gave up. The likeliest reason is its time limit: a charge that hasn’t finished after 12 hours is stopped, in case a cell is faulty. The chip getting too hot does it too.
+- **Fast, about four times a second:** the voltage is too high, from the USB supply or from the cells.
+- **Fast, after the batteries ran flat:** in the keyboard firmware’s published code, the light is set to blink fast at 1%, and the PicoCalc then switches itself off at 0% without setting it back. So a PicoCalc that ran flat may blink fast on the charger with nothing wrong. Switching it on hands the light back to the charger.
 
-**Telling the two apart without a meter.** Switch on and type `battery` in the shell: a full charge shows near 100% and no `charging`. Or run the PicoCalc for an hour or so and charge it again: steady yellow that turns to blinking later is a normal charge finishing.
+**What to do.** Unplug, switch on and type `battery` in the shell to see the charge. Then switch off and charge again: steady yellow that later goes out is a normal charge.
 
-*New, 7 Dec 2026, from the forum notes (Mando\_Rick, Drogon, tabemann, pkr, June 2026). Corrected 22 Dec 2026: on two PicoCalcs, with keyboard firmware 1.6 and 1.7, blinking yellow turned out to mean full. Cells we had blamed were simply full, and fresh cells blinked too once charged. Earlier firmware turned the light off at full instead.*
+**When to worry.** If it blinks again, the cells may be faulty or fake: forum owners have linked endless blinking to cells charged past their 4.2-volt limit. A cell that is hot or swollen, or reads over 4.2 volts on a meter, must come out at once. Replace them with cells from a known brand (Samsung, Panasonic) from a reputable seller, and always charge through the PicoCalc's own USB-C socket, not the Pico's.
+
+*New, 7 Dec 2026, from the forum notes (Mando\_Rick, Drogon, tabemann, pkr, June 2026). Corrected 22 Dec 2026 from the power chip’s datasheet (X-Powers AXP2101, section 6.7.5, “Charging indication”) and the keyboard firmware’s published source (`battery.ino`). On our two PicoCalcs, switched off, the light stayed steady after the gauge read 100% and went out once charging finished.*
 
 ### The batteries run down while it's switched off
 
-**What's going on.** Switched off, the PicoCalc draws about 25 microamps, which would take years to empty a pair of cells. What looks like drain is usually the battery gauge still learning the cells, over their first few charges. A PicoCalc left on in a bag is another matter: most programs never switch it off, and it's flat in about a day.
+**What's going on.** Switched off, the PicoCalc draws about 25 microamps, which would take years to empty a pair of cells. What looks like drain is usually the battery gauge still learning the cells, over their first few charges. A PicoCalc left on in a bag is another matter: most programs never switch it off, and it's flat in about a day or less.
 
 **What to do.** Give new cells a few full charges before trusting the percentage. Check it's really off: Alt+B blinks the light if it's on. PicoPub switches itself off after ten minutes untouched.
 

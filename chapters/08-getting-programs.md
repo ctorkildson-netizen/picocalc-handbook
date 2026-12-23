@@ -74,13 +74,15 @@ A release labelled **Pre-release** in orange, or with `alpha` or `beta` in its v
 
 ## Programs that aren't on GitHub
 
-A few programs come from elsewhere: attached to a forum post, or from a shop such as itch.io. They're the same files, and go in the same places. Use the same care you'd use with any download: take it from the author's own post or page, not a copy someone else has put up.
+A few programs come from elsewhere: attached to a forum post, kept on another code site such as SourceForge, or sold in a shop such as itch.io. They're the same files, and go in the same places. Use the same care you'd use with any download: take it from the author's own post or page, not a copy someone else has put up.
 
-> **Can a program harm the PicoCalc?** Not in any lasting way. A program can't damage the hardware or the Pico's built-in BOOTSEL loader, so whatever a bad program does, chapter 4's BOOTSEL steps put things right. A program can read and change the files on the card, though, so keep a copy of anything that matters on a computer, as you would anywhere. Chapter 5 shows how to keep a copy of the whole card.
+> **Can a program harm the PicoCalc?** Not by accident, in practice. The Pico's BOOTSEL loader is built into the chip and can't be changed, so whatever a bad program does to the card or the Pico's flash, chapter 4's BOOTSEL steps put right. Lasting harm takes a program that sets out to do it, or one written very carelessly: raising the chip's core voltage past its limit, writing the RP2350's one-time fuses (which can stop it running ordinary programs, for good), or driving a side-connector pin against whatever you've wired to it. Programs from known authors don't do these things. A program can read and change the files on the card, though, so keep a copy of anything that matters on a computer, as you would anywhere. Chapter 5 shows how to keep a copy of the whole card.
 
 ## Programs not written for the shell
 
 Most `.uf2` files made for a Pico 2 with the PicoCalc's screen run from the shell, whether or not their authors had the shell in mind. What they may not know is how to come back to it: switch the PicoCalc off and on, as chapter 4 explains. A few, PicoMite and MicroPython among them, also keep things in the Pico's own memory, and have their own notes on installing (chapter 18).
+
+**A list worth checking first.** Owners keep a forum thread of `.uf2` files they've run under the UF2 Loader, the loader the shell is built on: [List of UF2 files that have been tested with UF2 Loader](https://forum.clockworkpi.com/t/list-of-uf2-files-that-have-been-tested-with-uf2-loader/20652). It also notes that some of the biggest firmware may not fit beside the loader.
 
 ## Going further
 

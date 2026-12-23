@@ -23,10 +23,10 @@ These keys belong to calcterm itself; everything else goes to the other computer
 | Alt+F1 | 64 or 80 columns |
 | Alt+F2 | the list of hosts, for telnet and SSH |
 | Alt+F4 | a screenshot (chapter 12) |
-| Alt+F5 | the setup menu |
+| Alt+F5 | the setup menu, and the way out of calcterm |
 | Brk | sends a break |
 
-The setup menu has the port, the speed and the rest, each with a highlighted letter that changes it in one key. **Save these settings** keeps them in `/calcterm/calcterm.cfg`. **Q** quits calcterm and goes back to the shell.
+The setup menu is also how you leave: **Q** quits calcterm and goes back to the shell, and the computer at the other end keeps your session for next time. The rest of the menu has the port, the speed and the other settings, each with a highlighted letter that changes it in one key. **Save these settings** keeps them in `/calcterm/calcterm.cfg`.
 
 > **Ctrl on its own.** Tap Ctrl and let go, and the next key you press is a Ctrl key: a small `^` in the top-right corner shows it's waiting. It saves stretching across the PicoCalc's keyboard for Ctrl+P.
 
@@ -88,6 +88,17 @@ Boards don't agree on how they label TX and RX, so if nothing comes through, swa
 A clock chip (chapter 10) uses GP4 and GP5 too, so the two can't be fitted together.
 
 > **A Raspberry Pi, with no board at all.** A Raspberry Pi's serial pins work at 3.3 volts, as the PicoCalc's do, so three wires are enough: the Pi's pin 6 (ground) to hole 8, the Pi's pin 8 (it sends) to hole 5, and the Pi's pin 10 (it listens) to hole 4. Leave the power pins unconnected. On the Pi, `sudo raspi-config`, then **Interface Options**, **Serial Port**, and answer yes to a login shell over serial. After a reboot, press Enter in calcterm for the Pi's login prompt. Count the pins carefully: on a Pi 400 they're on the back edge and easy to miscount from behind, so type `pinout` on the Pi first, which draws them the way round they really are.
+
+## Blair Leduc's serial terminal
+
+A plainer alternative to calcterm, for serial only: Blair Leduc's [picocalc-terminal](https://github.com/BlairLeduc/picocalc-terminal). It's a VT100 terminal at a choice of speeds, through the USB-C socket or the side connector's GP4 and GP5 (3.3 volts only), always with 8 data bits, no parity and 1 stop bit. Its screen is 64 columns by 32 rows, so on a Linux machine at the other end, type:
+
+```
+stty columns 64 rows 32
+export LINES=32 COLUMNS=64 TERM=vt100
+```
+
+Version 0.2, September 2025.
 
 ## Over Wi-Fi: telnet and SSH
 

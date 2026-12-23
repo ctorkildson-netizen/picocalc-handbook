@@ -50,6 +50,14 @@ Owners have tucked the module under the battery holder, or under the Pico itself
 
 If the clock starts gaining minutes a day, change the coin cell: a weak one did exactly that for one owner.
 
+## Small mods
+
+- **Feet.** The back shell has shallow round recesses for feet, left empty. Fill them and the PicoCalc stops sliding about on a desk: 787Geoff cut circles of sticky-backed neoprene with a leather punch, and rlauzon stuck on ordinary rubber bumpers ([Pico calc rubber feet!](https://forum.clockworkpi.com/t/pico-calc-rubber-feet/18723)).
+- **Speaker holes.** The case has no holes for the speakers, which muffles them. 7alken drilled 2 mm holes at the centre of each speaker's mounting and says it sounds far better; to hide them, he suggests putting them inside the O's of the logo ([Weird sound, drilled 2mm holes](https://forum.clockworkpi.com/t/weird-sound-drilled-2mm-holes/21533)). Take the case apart first, and drill away from the electronics.
+- **A pocket cover.** philosiraptor's printed screen cover, [pico-calc-cover](https://github.com/philosiraptor/pico-calc-cover), protects the screen in a pocket or a bag; centerorbit added versions without the logo and with a window. Owners have printed it in PLA and PETG, and the rails may need a little trimming to fit.
+- **PicoPac**, a snap-on back by u710 on [Thingiverse](https://www.thingiverse.com/thing:7105099) that holds one or two breadboards for experiments with the side connector, and adds a grip. It needs no changes to the case.
+- **A bottom plate for other boards.** n602\_na's printed bottom plate, on [Thingiverse](https://www.thingiverse.com/thing:6998636), makes room for a board bigger than a Pico, such as a Luckfox Lyra (chapter 25). It comes with its own stand, as the kit's no longer fits.
+
 ## Bigger mods
 
 A short tour, for the ambitious. Each has a forum thread or a project page with the details.
@@ -59,6 +67,8 @@ A short tour, for the ambitious. Each has a forum thread or a project page with 
 - **A back with a USB port.** Michael Mayer's [printed back panel](https://www.printables.com/model/1260284-picocalc-back-panel-with-usb-port-and-back-access) on Printables has a large opening panel, a hole for a USB port (made for the Lyra) and a holder for a LoRa aerial. It takes M3 heat-set inserts (chapter 26).
 - **LoRa radio,** for messages over a few kilometres without a network. Owners are still working out the best module and how to fit it: the forum's [PicoCalc LoRa Texting Handheld Project](https://forum.clockworkpi.com/t/picocalc-lora-texting-handheld-project-like-the-lilygo-t-deck/16721) thread.
 - **A desktop PicoCalc.** Giovanni Pozzobon's [Picocalc-Desktop](https://github.com/giovannipozzobon/Picocalc-Desktop) copies the screen, as it's drawn, to a Sipeed Tang Nano 20K FPGA board, which shows it twice the size on an HDMI monitor. A Bluetooth keyboard and mouse work through a Pico 2 W, paired with btpair (chapter 11). It runs its own build of the shell, and programs with their own display code, emulators among them, don't show on the monitor. For now the link is loose wires from the J703 header, with five 47-ohm resistors, and it uses GP4 and GP5, so it can't be combined with the DS3231 above. Version 1.0.0, November 2026; the forum's [PicoCalc Desktop](https://forum.clockworkpi.com/t/picocalc-desktop-picocalc-on-hdmi-with-a-tang-nano-20k/23671) thread follows it.
+- **A debugging port on the side.** To use a Raspberry Pi Debug Probe without opening the case, Blair Leduc reused the side connector's USB\_DP and USB\_DM holes, next to GND: he cut those two pins of the connector, which a blob of solder undoes, and wired the holes to the Pico's SWD pins. pelrun adds that the two pads under them are still wired to the keyboard chip, so the cut pins mustn't touch the board: put a strip of Kapton tape under them. The forum's [Adding a SWD interface to the GPIO port](https://forum.clockworkpi.com/t/adding-a-swd-interface-to-the-gpio-port/18507) thread has photos.
+- **A MIDI synthesizer.** sweacco played MIDI files from PicoMite through a small synthesizer board, Kinoshita Laboratory's MIDI-guy with a SAM2695 chip, sending MIDI at 31,250 bits a second on the side connector's GP28 as a software serial port. The forum's [Connecting picocalc to MIDI Synthesizer Module](https://forum.clockworkpi.com/t/connecting-picocalc-to-midi-synthesizer-module/19992) thread follows it.
 
 ## Going further
 
