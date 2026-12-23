@@ -23,10 +23,11 @@ These keys belong to calcterm itself; everything else goes to the other computer
 | Alt+F1 | 64 or 80 columns |
 | Alt+F2 | the list of hosts, for telnet and SSH |
 | Alt+F4 | a screenshot (chapter 12) |
-| Alt+F5 | the setup menu, and the way out of calcterm |
+| Alt+F5 | the setup menu |
+| Ctrl+Esc | back to the shell |
 | Brk | sends a break |
 
-The setup menu is also how you leave: **Q** quits calcterm and goes back to the shell, and the computer at the other end keeps your session for next time. The rest of the menu has the port, the speed and the other settings, each with a highlighted letter that changes it in one key. **Save these settings** keeps them in `/calcterm/calcterm.cfg`.
+To leave, press **Ctrl+Esc**, or **Q** in the setup menu: calcterm goes back to the shell, and the computer at the other end keeps your session for next time. During a file transfer, Ctrl+Esc stops the transfer first; press it again to leave. (Before version 0.6.1, only Q worked.) The setup menu has the port, the speed and the other settings, each with a highlighted letter that changes it in one key. **Save these settings** keeps them in `/calcterm/calcterm.cfg`.
 
 > **Ctrl on its own.** Tap Ctrl and let go, and the next key you press is a Ctrl key: a small `^` in the top-right corner shows it's waiting. It saves stretching across the PicoCalc's keyboard for Ctrl+P.
 

@@ -78,7 +78,7 @@ In the order the book meets them. Each chapter has the full list; this is the wa
 | calcftp | **Esc** | **Shift+F5** |  | 9 |
 | ntp | **Esc** |  |  | 10 |
 | btpair | **Esc** | **F5**, with a Bluetooth log | **D**, the details | 11 |
-| calcterm | **Q**, in the setup menu | **Alt+F4** | **Alt+F1**, 64 or 80 columns; **Alt+F2**, hosts; **Alt+F5**, setup; **Brk** sends a break; tap **Ctrl** | 13 |
+| calcterm | **Ctrl+Esc**, or **Q** in the setup menu | **Alt+F4** | **Alt+F1**, 64 or 80 columns; **Alt+F2**, hosts; **Alt+F5**, setup; **Brk** sends a break; tap **Ctrl** | 13 |
 | vi | **Esc**, then `:wq` or `:q!` |  | **i**, **a**, **o** start typing; **Ctrl+R** redoes | 14 |
 | EDIT | **Alt+F**, then Exit |  | **Alt** opens the menus; **Alt** and the arrows select; **Ctrl+X**, **C**, **V**; **F1**, the keys | 14 |
 | Diamond | **Ctrl+K**, then **X** (saves) or **Q** (doesn’t) | **F5** | **Ctrl+K**, **S** saves; **Ctrl+O**, **P**, a reading view; **Ctrl+E**, **S**, **D**, **X** move; tap **Ctrl** | 14 |
