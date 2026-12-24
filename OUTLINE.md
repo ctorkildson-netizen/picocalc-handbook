@@ -46,7 +46,7 @@ A foreword, 27 chapters in five parts, and eight appendices. Numbers may still m
 - **20. Setting up.** The Pico SDK, building a first program, putting it on the card. Then the clock speed, a short section on its pluses and minuses: what running the RP2350 past its rated 150 MHz buys (Blair's Doom runs at 300 MHz), and what it costs. It's outside the datasheet, it uses more power, and every timing that follows the clock has to be checked again: the SPI links, PIO, the flash. Blair's Doom notes are the worked example, down to an SPI setting that quietly got slower as the processor got faster.
 - **21. The text starter.** A tour of Blair's drivers: screen, keyboard, SD, audio.
 - **22. picocalc-extras.** The shared pieces: clock, network, SSH, Bluetooth, screenshots.
-- **23. Testing without the hardware.** PicoCalcEmu and its headless runner, said plainly up front: it's Antonio's, closed source and paid (with a free demo), and we use it because nothing open does the job as well today. Any open alternatives, with what they can and can't do. Nothing else in the book requires it: every program can be tried on a real PicoCalc instead.
+- **23. Testing and finding faults.** PicoCalcEmu and its headless runner, said plainly up front: it's Antonio's, closed source and paid (with a free demo), and we use it because nothing open does the job as well today. Any open alternatives, with what they can and can't do. Nothing else in the book requires it: every program can be tried on a real PicoCalc instead.
 - **24. House rules and giving back.** The keys every program shares, version numbers, releases; then pull requests and patches upstream.
 
 ### Part 5 — Hardware
