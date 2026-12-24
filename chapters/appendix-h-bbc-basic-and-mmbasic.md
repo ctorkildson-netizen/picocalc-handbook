@@ -56,6 +56,15 @@ In MMBasic a comparison gives 1 for true; in BBC BASIC it gives −1 (`TRUE` is 
 - **MMBasic:** `ON ERROR SKIP` ignores an error in the next command (or the next few), after which `MM.ERRNO` and `MM.ERRMSG$` say what went wrong. `ON ERROR ABORT`, the default, stops the program.
 - **BBC BASIC:** `ON ERROR` names a statement to run when any error happens, such as `ON ERROR PROCtidy : END`; `ON ERROR LOCAL` does the same for one procedure. `ERR` is the error's number, `ERL` the line it happened on, and `REPORT` prints its message.
 
+### Finding faults
+
+Both BASICs can show which lines a program runs, in square brackets, mixed in with its own output. Line numbers are what they show, so a program without them shows its lines counted from the top.
+
+- **MMBasic:** `TRACE ON` shows each line as it runs, and `TRACE OFF` stops. More useful, `TRACE LIST 10` shows the last ten lines that ran: let the program run at full speed, and look back when it goes wrong. **Ctrl+C** stops a running program.
+- **BBC BASIC:** `TRACE ON` and `TRACE OFF` work the same way, but a line that loops on itself, such as `REPEAT UNTIL INKEY(0) > 0`, is shown only once. There's no `TRACE LIST`; when an error stops the program, `ERL` gives its line and `REPORT` its message. The desktop BBC BASIC's single-step debugger and `TRACE PROC` aren't in PicoBB.
+
+For tools beyond BASIC's own, see chapter 23.
+
 ### The screen
 
 This is the biggest difference in day-to-day code.
