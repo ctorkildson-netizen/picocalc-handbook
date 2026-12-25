@@ -8,7 +8,7 @@
 
 PicoCalcEmu runs on Windows and Linux, and emulates the PicoCalc with a Pico 2 W by default: the RP2350’s two cores, the screen, the keyboard, the SD card, the PSRAM, sound and Wi-Fi. It can also be a Pimoroni Pico Plus 2 or Plus 2 W, or an original Pico. It runs the UF2 Loader, so Blair Leduc’s shell starts and launches programs from an emulated card, as on the real thing. Drag a `.uf2` onto its window and it runs.
 
-It’s sold on itch.io by Antonio’s company, Scalar Soft, the makers of the SCALAR calculator in chapter 18: [scalarcalc.itch.io/picocalc-emulator](https://scalarcalc.itch.io/picocalc-emulator). The price has moved about while he finds his level, between about 4 and 11 euros, with sales and a bundle with SCALAR, so check the page; there’s a free demo to try first. Antonio answers in the forum’s “Pico Calc Emulator” thread and fixes things quickly; in December 2026 a new version came out most days.
+It’s sold on itch.io by Antonio’s company, Scalar Soft, the makers of the SCALAR calculator in chapter 18: [scalarcalc.itch.io/picocalc-emulator](https://scalarcalc.itch.io/picocalc-emulator). The price has moved about while he finds his level, between about 4 and 11 euros, with sales and a bundle with SCALAR, so check the page; there’s a free demo to try first. Antonio answers questions and fixes things quickly, in the forum’s “PicoCalcEmu - A Great PicoCalc Emulator” thread and on the emulator’s itch.io page; in December 2026 a new version came out most days.
 
 It comes with two programs for the command line:
 
@@ -85,7 +85,7 @@ How to debug is a book of its own. This is what works on a PicoCalc.
 
 ## Going further
 
-- PicoCalcEmu: [scalarcalc.itch.io/picocalc-emulator](https://scalarcalc.itch.io/picocalc-emulator), its README for the command-line options, and the forum’s “Pico Calc Emulator” thread.
+- PicoCalcEmu: [scalarcalc.itch.io/picocalc-emulator](https://scalarcalc.itch.io/picocalc-emulator), its README for the command-line options, and the forum’s “PicoCalcEmu - A Great PicoCalc Emulator” thread (the older “Pico Calc Emulator” thread has its history).
 - calcterm’s `host/` folder, for testing on your PC: [github.com/ctorkildson-netizen/calcterm](https://github.com/ctorkildson-netizen/calcterm).
 - Raspberry Pi’s [Debug Probe documentation](https://www.raspberrypi.com/documentation/microcontrollers/debug-probe.html), for wiring the probe and starting OpenOCD and GDB.
 - Chapter 20, for building a program in the first place; chapter 24, for the habits that keep a program working.
