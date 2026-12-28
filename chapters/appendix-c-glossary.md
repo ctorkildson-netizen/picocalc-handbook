@@ -16,7 +16,7 @@
 
 **ASCII.** American Standard Code for Information Interchange: the code that numbers letters, digits and punctuation from 0 to 127. The PicoCalc's keys send ASCII for everything that prints. *Chapter [19](#chapter-19-rail-three-ways).*
 
-**AXP2101.** The PicoCalc's power chip. It charges the cells, switches the power on and off, and measures the battery. A cell put in backwards destroys it. *Appendices [B](#appendix-b-troubleshooting) and [F](#appendix-f-safety).*
+**AXP2101.** The PicoCalc's power chip. It charges the cells, switches the power on and off, and measures the battery. A cell put in backwards destroys it. *Chapter [26](#chapter-26-repairs); Appendices [B](#appendix-b-troubleshooting) and [F](#appendix-f-safety).*
 
 ### B
 
@@ -24,7 +24,7 @@
 
 **BBC BASIC.** R. T. Russell's BASIC, descended from the one built into the BBC Micro (the computer Acorn made in 1981 for the British Broadcasting Corporation), ported to the Pico by Memotech-Bill. This book's version runs from the shell. *Appendices [H](#appendix-h-bbc-basic-and-mmbasic) and [I](#appendix-i-learning-bbc-basic).*
 
-**BIOS.** On the PicoCalc, the keyboard chip's firmware: it reads the keys, runs the backlights and the power, and answers the Pico. Nothing to do with a PC's BIOS except the name. *Chapter [6](#chapter-6-the-keyboard-bios).*
+**BIOS.** On the PicoCalc, the keyboard chip's firmware: it reads the keys, runs the backlights and the power, and answers the Pico. Nothing to do with a PC's BIOS except the name. *Chapter [6](#chapter-6-the-keyboard-bios); Appendix [B](#appendix-b-troubleshooting).*
 
 **Bluetooth.** Short-range radio for keyboards, mice, headphones and speakers. Of the Picos that fit, only the W boards have it. *Chapters [11](#chapter-11-bluetooth), [16](#chapter-16-music-and-sound), [22](#chapter-22-picocalc-extras) and [25](#chapter-25-choosing-a-pico).*
 
@@ -34,13 +34,13 @@
 
 ### C
 
-**calcftp.** Our FTP server for the PicoCalc, run with `ftp`. While it runs, a computer on the same Wi-Fi network can reach the card's files. *Chapter [9](#chapter-9-moving-files); Appendix [D](#appendix-d-where-to-find-things).*
+**calcftp.** Our FTP server for the PicoCalc, run with `ftp`. While it runs, a computer on the same Wi-Fi network can reach the card's files. *Chapters [9](#chapter-9-moving-files) and [24](#chapter-24-house-rules-and-giving-back); Appendix [D](#appendix-d-where-to-find-things).*
 
-**calcterm.** Our terminal program. It connects the PicoCalc to other computers by cable, telnet or SSH, and behaves like a DEC VT100 terminal. *Chapters [9](#chapter-9-moving-files) and [13](#chapter-13-reaching-other-computers).*
+**calcterm.** Our terminal program. It connects the PicoCalc to other computers by cable, telnet or SSH, and behaves like a DEC VT100 terminal. *Chapters [9](#chapter-9-moving-files), [13](#chapter-13-reaching-other-computers) and [23](#chapter-23-testing-and-finding-faults).*
 
 **ClockworkPi.** The company that designs and sells the PicoCalc, along with other small computers such as the DevTerm and uConsole, and publishes their schematics and code. *Chapters [1](#chapter-1-whats-in-the-box), [6](#chapter-6-the-keyboard-bios) and [26](#chapter-26-repairs); Appendix [B](#appendix-b-troubleshooting).*
 
-**Ctrl+Esc.** Leaves the program you're in and goes back to the shell, in programs that follow this book's house rules. If there's work not saved, it asks first. *Chapters [4](#chapter-4-installing-firmware) and [17](#chapter-17-games-and-emulators); Appendix [A](#appendix-a-keys).*
+**Ctrl+Esc.** Leaves the program you're in and goes back to the shell, in programs that follow this book's house rules. If there's work not saved, it asks first. *Chapters [4](#chapter-4-installing-firmware), [13](#chapter-13-reaching-other-computers) and [17](#chapter-17-games-and-emulators); Appendix [A](#appendix-a-keys).*
 
 ### D
 
@@ -48,7 +48,7 @@
 
 ### E
 
-**emulator.** A program that behaves like another computer, so that computer's software, operating system and all, runs on the PicoCalc: a NES, a TRS-80, a PC. *Chapters [5](#chapter-5-the-sd-card), [17](#chapter-17-games-and-emulators) and [19](#chapter-19-rail-three-ways); Appendix [D](#appendix-d-where-to-find-things).*
+**emulator.** A program that behaves like another computer, so that computer's software, operating system and all, runs on the PicoCalc: a NES, a TRS-80, a PC. *Chapters [17](#chapter-17-games-and-emulators) and [23](#chapter-23-testing-and-finding-faults).*
 
 **EPUB.** The standard file format for ebooks. PicoPub reads it, and this book is published in it. *Chapter [15](#chapter-15-pictures-and-books); Appendix [D](#appendix-d-where-to-find-things).*
 
@@ -72,11 +72,11 @@
 
 ### G
 
-**GitHub.** The website where most PicoCalc software is published. Each version's files are under the project's Releases. *Chapters [8](#chapter-8-getting-programs) and [18](#chapter-18-other-systems).*
+**GitHub.** The website where most PicoCalc software is published. Each version's files are under the project's Releases. *Chapters [8](#chapter-8-getting-programs), [18](#chapter-18-other-systems) and [24](#chapter-24-house-rules-and-giving-back).*
 
-**GPIO.** General-purpose input/output: a pin that a program can switch on or off, or read, one bit at a time. Some of the Pico's GPIO pins come out on the side connector. *Chapter [13](#chapter-13-reaching-other-computers); Appendix [G](#appendix-g-theory-of-operation).*
+**GPIO.** General-purpose input/output: a pin that a program can switch on or off, or read, one bit at a time. Some of the Pico's GPIO pins come out on the side connector. *Chapters [13](#chapter-13-reaching-other-computers) and [27](#chapter-27-mods); Appendix [G](#appendix-g-theory-of-operation).*
 
-**GPL.** The GNU General Public Licence: you may use, change and share the program, but what you share must stay under the GPL, with its source. *Chapter [18](#chapter-18-other-systems).*
+**GPL.** The GNU General Public Licence: you may use, change and share the program, but what you share must stay under the GPL, with its source. *Chapters [18](#chapter-18-other-systems) and [24](#chapter-24-house-rules-and-giving-back).*
 
 ### H
 
@@ -102,7 +102,7 @@
 
 **mainboard.** The PicoCalc's main circuit board, with the keyboard, the keyboard chip, the power chip, the card slot and the sockets. *Chapters [1](#chapter-1-whats-in-the-box), [2](#chapter-2-a-guided-tour) and [26](#chapter-26-repairs); Appendix [B](#appendix-b-troubleshooting).*
 
-**MD5.** Message Digest 5: a short fingerprint of a file, 32 letters and digits long. If a file's MD5 matches the one published with it, it arrived intact. *Chapters [6](#chapter-6-the-keyboard-bios) and [22](#chapter-22-picocalc-extras).*
+**MD5.** Message Digest 5: a short fingerprint of a file, 32 letters and digits long. If a file's MD5 matches the one published with it, it arrived intact. *Chapters [6](#chapter-6-the-keyboard-bios), [22](#chapter-22-picocalc-extras) and [24](#chapter-24-house-rules-and-giving-back).*
 
 **micro-USB.** The small, older USB socket on the Pico itself. It's the one BOOTSEL and `usbdisk` use, and it doesn't charge the batteries. *Chapter [2](#chapter-2-a-guided-tour).*
 
@@ -142,9 +142,9 @@
 
 ### R
 
-**RP2040.** The chip on the first Picos, such as the Pico H. Programs built for it don't run on an RP2350, or the other way round. *Chapters [2](#chapter-2-a-guided-tour) and [25](#chapter-25-choosing-a-pico).*
+**RP2040.** The chip on the first Picos, such as the Pico H. Programs built for it don't run on an RP2350, or the other way round. *Chapters [2](#chapter-2-a-guided-tour), [23](#chapter-23-testing-and-finding-faults) and [25](#chapter-25-choosing-a-pico).*
 
-**RP2350.** The chip on the Pico 2 boards: faster than the RP2040, with more memory, and the one this book is written for. *Chapters [2](#chapter-2-a-guided-tour) and [25](#chapter-25-choosing-a-pico); Appendices [B](#appendix-b-troubleshooting) and [G](#appendix-g-theory-of-operation).*
+**RP2350.** The chip on the Pico 2 boards: faster than the RP2040, with more memory, and the one this book is written for. *Chapters [2](#chapter-2-a-guided-tour), [23](#chapter-23-testing-and-finding-faults) and [25](#chapter-25-choosing-a-pico); Appendix [G](#appendix-g-theory-of-operation).*
 
 **run-length encoding.** Storing a run of repeats as a count and a value, "ten spaces" in place of ten spaces. Rail keeps its track this way. *Chapter [19](#chapter-19-rail-three-ways).*
 
@@ -152,11 +152,11 @@
 
 **SD card.** Secure Digital card: the memory card in the slot on the left. It holds the shell, your programs and your files. *Chapters [1](#chapter-1-whats-in-the-box), [2](#chapter-2-a-guided-tour) and [4](#chapter-4-installing-firmware); Appendix [G](#appendix-g-theory-of-operation).*
 
-**serial.** Sending data one bit after another down a wire. The PicoCalc's USB-C socket carries a serial link to a computer, and calcterm can use a serial cable. *Chapters [2](#chapter-2-a-guided-tour) and [13](#chapter-13-reaching-other-computers); Appendices [G](#appendix-g-theory-of-operation) and [I](#appendix-i-learning-bbc-basic).*
+**serial.** Sending data one bit after another down a wire. The PicoCalc's USB-C socket carries a serial link to a computer, and calcterm can use a serial cable. *Chapters [13](#chapter-13-reaching-other-computers), [23](#chapter-23-testing-and-finding-faults) and [27](#chapter-27-mods); Appendix [G](#appendix-g-theory-of-operation).*
 
 **shell.** Blair Leduc's command line for the PicoCalc, loaded from `BOOT2350.UF2` on the card: the base this book builds on. It comes in a UNIX flavour and a DOS flavour. *Chapters [4](#chapter-4-installing-firmware) and [7](#chapter-7-the-shell).*
 
-**Shift+F5.** Saves a screenshot, in programs that support it. It's F10, which few programs need for anything else. *Chapters [12](#chapter-12-screenshots) and [22](#chapter-22-picocalc-extras); Appendix [A](#appendix-a-keys).*
+**Shift+F5.** Saves a screenshot, in programs that support it. It's F10, which few programs need for anything else. *Chapters [12](#chapter-12-screenshots), [22](#chapter-22-picocalc-extras) and [24](#chapter-24-house-rules-and-giving-back); Appendix [A](#appendix-a-keys).*
 
 **side connector.** The row of pins on the PicoCalc's side, for your own wiring: some of the Pico's pins, and power. *Chapters [13](#chapter-13-reaching-other-computers) and [27](#chapter-27-mods); Appendices [B](#appendix-b-troubleshooting) and [E](#appendix-e-specifications).*
 
@@ -164,7 +164,7 @@
 
 **Southbridge.** Blair Leduc's name for the keyboard chip, after the chip in a PC that looks after the slower parts, the keyboard among them. This book calls it the keyboard chip.
 
-**SPI.** A fast link between chips over four wires. The screen and the SD card are both on SPI. *Appendices [E](#appendix-e-specifications), [G](#appendix-g-theory-of-operation) and [H](#appendix-h-bbc-basic-and-mmbasic).*
+**SPI.** A fast link between chips over four wires. The screen and the SD card are both on SPI. *Chapter [23](#chapter-23-testing-and-finding-faults); Appendices [E](#appendix-e-specifications), [G](#appendix-g-theory-of-operation) and [H](#appendix-h-bbc-basic-and-mmbasic).*
 
 **SSH.** Secure Shell: an encrypted way of logging in to another computer. calcterm speaks it; use it in preference to telnet. *Chapter [13](#chapter-13-reaching-other-computers).*
 
@@ -182,7 +182,7 @@
 
 ### U
 
-**UART.** The Pico's serial port hardware. *Chapters [6](#chapter-6-the-keyboard-bios) and [13](#chapter-13-reaching-other-computers); Appendices [B](#appendix-b-troubleshooting) and [G](#appendix-g-theory-of-operation).*
+**UART.** The Pico's serial port hardware. *Chapters [6](#chapter-6-the-keyboard-bios), [13](#chapter-13-reaching-other-computers) and [23](#chapter-23-testing-and-finding-faults); Appendix [G](#appendix-g-theory-of-operation).*
 
 **UF2.** The file format for programs that run on a Pico. A `.uf2` file is a whole program, ready to copy to the card or, through BOOTSEL, to the Pico. *Chapters [4](#chapter-4-installing-firmware), [5](#chapter-5-the-sd-card) and [8](#chapter-8-getting-programs).*
 
@@ -196,7 +196,7 @@
 
 **vi.** The classic UNIX editor, and the shell's own in its UNIX flavour. In the DOS flavour the shell's editor is `EDIT`. *Chapters [7](#chapter-7-the-shell) and [14](#chapter-14-writing).*
 
-**VT100.** DEC's terminal of 1978, whose control codes became the standard way to drive a text screen. calcterm behaves like one. *Chapters [13](#chapter-13-reaching-other-computers) and [18](#chapter-18-other-systems).*
+**VT100.** DEC's terminal of 1978, whose control codes became the standard way to drive a text screen. calcterm behaves like one. *Chapters [13](#chapter-13-reaching-other-computers), [18](#chapter-18-other-systems) and [23](#chapter-23-testing-and-finding-faults).*
 
 ### W
 

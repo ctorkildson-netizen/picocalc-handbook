@@ -2,7 +2,7 @@
 
 A free handbook for the [ClockworkPi PicoCalc](https://www.clockworkpi.com/picocalc): from a box of parts to running real programs, and a reference for when you know your way around.
 
-> **Review draft.** v0.9 is out for review until 31 January 2027, and corrections are welcome: [REVIEWING.md](REVIEWING.md) says what we're asking for. What's here today is listed below; the rest is on its way.
+> **Review draft.** v0.10 is out for review until 31 January 2027, and corrections are welcome: [REVIEWING.md](REVIEWING.md) says what we're asking for. What's here today is listed below; the rest is on its way.
 
 ## Read it
 
