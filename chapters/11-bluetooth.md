@@ -11,7 +11,7 @@ Bluetooth is short-range radio for linking two devices directly, with no cable a
 - **A keyboard.** For writing in Diamond or working in calcterm, a full-size or folding Bluetooth keyboard is far quicker than the PicoCalc's own. The two work at once, so you can still reach for the built-in one.
 - **A mouse,** or a keyboard's own trackpad, which works as one. btpair pairs it. As of December 2026, the only program known to use one is Giovanni Pozzobon's desktop build of the shell (chapter 27), where the wheel scrolls.
 - **A gamepad,** for games and emulators that look for one.
-- **Speakers and headphones,** in PicoPod, a music player, which pairs them itself, as an experiment (chapter 16).
+- **Speakers and headphones,** in simimod, the music player in chapter 16, which pairs them itself on a Pico 2 W. PicoPod's Bluetooth build does too, as an experiment.
 
 It's up to each program whether it uses Bluetooth, and most don't yet. The shell itself doesn't: at the shell prompt, use the PicoCalc's keyboard. Programs that do, as of December 2026, include calcterm and Diamond. They're built on the same shared piece, from picocalc-extras, so a keyboard paired once works in every one; each program's README says whether it uses Bluetooth.
 
