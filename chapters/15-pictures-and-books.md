@@ -42,7 +42,7 @@ autostart = yes              # start the show at once
 
 With `autostart = yes`, the slide show starts as soon as you run `viewer`, and the PicoCalc is a picture frame. Keep it on its charger.
 
-> **Not from `/etc/profile`.** It's tempting to put `viewer`, or `picopub`, as the last line of `/etc/profile`, so it starts when you switch on. Don't: the shell runs that file every time it starts, including each time it comes back from a program, so leaving the program starts it again, and again. Switching off is then the only way out.
+> **Not from `/etc/profile`.** It's tempting to put `viewer`, or `picopub`, as the last line of `/etc/profile`, so it starts when you switch on. Don't: the shell runs that file every time it starts, including each time it comes back from a program, so leaving the program starts it again, and again. If it happens, press Esc quickly as the shell starts, while it checks the program before starting it: that stops the program and the rest of `/etc/profile`, and leaves you at the prompt to take the line out.
 
 ### Pictures that load slowly, or not at all
 
