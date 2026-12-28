@@ -6,7 +6,7 @@
 
 ## PicoCalcEmu
 
-PicoCalcEmu runs on Windows and Linux, and emulates the PicoCalc with a Pico 2 W by default: the RP2350’s two cores, the screen, the keyboard, the SD card, the PSRAM, sound and Wi-Fi. It can also be a Pimoroni Pico Plus 2 or Plus 2 W, or an original Pico. It runs the UF2 Loader, so Blair Leduc’s shell starts and launches programs from an emulated card, as on the real thing. Drag a `.uf2` onto its window and it runs.
+PicoCalcEmu runs on Windows and Linux, and emulates the PicoCalc with a Pico 2 W by default: the RP2350’s two cores, the screen, the keyboard, the SD card, the PSRAM, sound and Wi-Fi. It can also be a Pimoroni Pico Plus 2 or Plus 2 W, or an original Pico. It runs the UF2 Loader, so Blair Leduc’s shell starts and launches programs from an emulated card, as on the real thing. Drag a `.uf2` onto its window and it runs. Since version 2.25.7c, the window can also connect the emulated PicoCalc’s USB serial port to a real serial port on your PC, so a terminal program, or a firmware’s own tools such as zeptoforth’s zeptocom.js, talk to it as they would to the real machine.
 
 It’s sold on itch.io by Antonio’s company, Scalar Soft, the makers of the SCALAR calculator in chapter 18: [scalarcalc.itch.io/picocalc-emulator](https://scalarcalc.itch.io/picocalc-emulator). The price has moved about while he finds his level, between about 4 and 11 euros, with sales and a bundle with SCALAR, so check the page; there’s a free demo to try first. Antonio answers questions and fixes things quickly, in the forum’s “PicoCalcEmu - A Great PicoCalc Emulator” thread and on the emulator’s itch.io page; in December 2026 a new version came out most days.
 

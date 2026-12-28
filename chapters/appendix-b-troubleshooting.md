@@ -52,6 +52,19 @@ Power, the Pico, the PC and the card: the problems people meet in their first ho
 - Check the file is in the card's top folder and named exactly `BOOT2350.UF2`. On Windows, turn on file-name extensions first (chapter 4), or a file called `BOOT2350.UF2.uf2` will look right and fail.
 - Try another card. Fake cards are common (chapter 5).
 
+### The card went in the wrong way, and now nothing loads
+
+**What’s going on.** The card fits only one way (chapter 1). Forced in the other way, it can be damaged, and so can the slot’s springy contacts; pulled out while the PicoCalc is on, its files can be scrambled. The Pico itself is very unlikely to be harmed: its loader lives in its own flash, and only needs a good card to read.
+
+**What to do.**
+
+1. Put the card in your PC. If the PC shows its files, copy them off. If it sees the card but not the files, or the files are gibberish, reformat it FAT32 (chapter 5). If it doesn’t see the card at all, the card is finished: use a new one.
+2. Fill the card again: from your own copy (chapter 5), or from scratch with the book’s starter card list. ClockworkPi also keeps the files that came on the kit’s card, in the `Bin/PicoCalc SD` folder of its PicoCalc repository on GitHub, but they’re older than what this book uses.
+3. Slide the card in, label down with the PicoCalc face up. It goes in easily; if it doesn’t, it’s the wrong way round, so don’t push.
+4. If a card that works in your PC still isn’t read, shine a torch into the slot: a bent or flattened contact is a mainboard repair (chapter 26), or a new mainboard.
+
+**Next time.** A copy of the card (chapter 5) turns this from an evening’s work into a few minutes’.
+
 ### The screen is barely lit and no drive appears for BOOTSEL
 
 **What's going on.** The Pico isn't pushed fully into its socket, so some of its pins don't connect.
