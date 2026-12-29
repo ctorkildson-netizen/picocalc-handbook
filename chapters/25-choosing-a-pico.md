@@ -8,15 +8,17 @@
 
 ## The boards that fit
 
-| Board | Chip | Memory | Radio | Blair's shell |
-| --- | --- | --- | --- | --- |
-| Raspberry Pi Pico, Pico H | RP2040 | 264 KB | None | No |
-| Pico W, Pico WH | RP2040 | 264 KB | Wi-Fi and Bluetooth | No |
-| Pico 2 | RP2350 | 520 KB | None | Yes, without the network |
-| Pico 2 W, Pico 2 WH | RP2350 | 520 KB | Wi-Fi and Bluetooth | Yes |
-| Pimoroni Pico Plus 2 W | RP2350B | 520 KB, and 8 MB of PSRAM | Wi-Fi and Bluetooth | Yes |
-| Waveshare ESP32-S3-Pico | ESP32-S3 | 512 KB, and 2 MB of PSRAM | Wi-Fi and Bluetooth LE | No |
-| Luckfox Lyra | RK3506G2 | 128 MB | None | No: it runs Linux |
+| Board | Chip | Memory | Radio | Blair's shell | Price, about |
+| --- | --- | --- | --- | --- | --- |
+| Raspberry Pi Pico, Pico H | RP2040 | 264 KB | None | No | $4, $5 |
+| Pico W, Pico WH | RP2040 | 264 KB | Wi-Fi and Bluetooth | No | $6, $7 |
+| Pico 2 | RP2350 | 520 KB | None | Yes, without the network | $5 |
+| Pico 2 W, Pico 2 WH | RP2350 | 520 KB | Wi-Fi and Bluetooth | Yes | $7, $9 |
+| Pimoroni Pico Plus 2 W | RP2350B | 520 KB, and 8 MB of PSRAM | Wi-Fi and Bluetooth | Yes | $20 |
+| Waveshare ESP32-S3-Pico | ESP32-S3 | 512 KB, and 2 MB of PSRAM | Wi-Fi and Bluetooth LE | No | $9 |
+| Luckfox Lyra | RK3506G2 | 128 MB | None | No: it runs Linux | From $19 |
+
+Prices are in US dollars, from the makers and the big shops in December 2026, before postage. Outside the US they often cost more, and the postage can cost more than the board.
 
 An H in the name means the pins are already soldered on, which is what the PicoCalc's socket needs. Pimoroni also makes a Pico Plus 2 without the radio.
 
