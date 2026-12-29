@@ -35,6 +35,7 @@ A free handbook for the [ClockworkPi PicoCalc](https://www.clockworkpi.com/picoc
 | 18 | [Other systems](chapters/18-other-systems.md) |
 | | **[Part 4: Writing your own](chapters/part-4-writing-your-own.md)** |
 | 19 | [Rail, three ways](chapters/19-rail-three-ways.md) |
+| 20 | [Setting up](chapters/20-setting-up.md) |
 | 22 | [picocalc-extras](chapters/22-picocalc-extras.md) |
 | 23 | [Testing and finding faults](chapters/23-testing-and-finding-faults.md) |
 | 24 | [House rules and giving back](chapters/24-house-rules-and-giving-back.md) |
