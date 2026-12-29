@@ -1,7 +1,9 @@
 name: Release the book
 
 # Publish a release on GitHub with a tag such as v0.9, and the EPUB is
-# built from that tag, checked, and attached to the release.
+# built from that tag, checked, and attached to the release with its
+# MD5SUMS.txt. Both are written here, so attach nothing by hand: a file
+# attached by hand is replaced, and a checksum made for it would be wrong.
 on:
   release:
     types: [published]
@@ -35,7 +37,10 @@ jobs:
         run: |
           scripts/build-epub.sh "$TAG"
           epubcheck "build/picocalc-handbook-$TAG.epub"
-      - name: Attach it to the release
+      - name: Attach it and its checksum to the release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release upload "$TAG" "build/picocalc-handbook-$TAG.epub" --clobber
+        run: |
+          cd build
+          md5sum "picocalc-handbook-$TAG.epub" > MD5SUMS.txt
+          gh release upload "$TAG" "picocalc-handbook-$TAG.epub" MD5SUMS.txt --clobber
