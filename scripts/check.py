@@ -35,7 +35,7 @@ for f in md_files:
                 titles.append(line)
         if len(titles) != 1:
             problems.append(f"{rel}: {len(titles)} top-level titles, want 1")
-        if not f.name.startswith(("00-", "appendix-")) and "**Summary.**" not in text:
+        if not f.name.startswith(("00-", "appendix-", "part-")) and "**Summary.**" not in text:
             problems.append(f"{rel}: no **Summary.** paragraph")
 
 # The README's table must list every chapter, so none is left out.

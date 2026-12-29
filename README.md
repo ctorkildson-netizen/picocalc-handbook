@@ -12,28 +12,33 @@ A free handbook for the [ClockworkPi PicoCalc](https://www.clockworkpi.com/picoc
 | | Chapter |
 |---|---|
 | | [Foreword](chapters/00-foreword.md) |
+| | **[Part 1: Getting started](chapters/part-1-getting-started.md)** |
 | 1 | [What's in the box](chapters/01-whats-in-the-box.md) |
 | 2 | [A guided tour](chapters/02-a-guided-tour.md) |
 | 3 | [Your first five minutes](chapters/03-your-first-five-minutes.md) |
 | 4 | [Installing firmware](chapters/04-installing-firmware.md) |
 | 5 | [The SD card](chapters/05-the-sd-card.md) |
 | 6 | [The keyboard BIOS](chapters/06-the-keyboard-bios.md) |
+| | **[Part 2: Everyday use](chapters/part-2-everyday-use.md)** |
 | 7 | [The shell](chapters/07-the-shell.md) |
 | 8 | [Getting programs](chapters/08-getting-programs.md) |
 | 9 | [Moving files](chapters/09-moving-files.md) |
 | 10 | [Wi-Fi and the clock](chapters/10-wifi-and-the-clock.md) |
 | 11 | [Bluetooth](chapters/11-bluetooth.md) |
 | 12 | [Screenshots](chapters/12-screenshots.md) |
+| | **[Part 3: Programs](chapters/part-3-programs.md)** |
 | 13 | [Reaching other computers](chapters/13-reaching-other-computers.md) |
 | 14 | [Writing](chapters/14-writing.md) |
 | 15 | [Pictures and books](chapters/15-pictures-and-books.md) |
 | 16 | [Music and sound](chapters/16-music-and-sound.md) |
 | 17 | [Games and emulators](chapters/17-games-and-emulators.md) |
 | 18 | [Other systems](chapters/18-other-systems.md) |
+| | **[Part 4: Writing your own](chapters/part-4-writing-your-own.md)** |
 | 19 | [Rail, three ways](chapters/19-rail-three-ways.md) |
 | 22 | [picocalc-extras](chapters/22-picocalc-extras.md) |
 | 23 | [Testing and finding faults](chapters/23-testing-and-finding-faults.md) |
 | 24 | [House rules and giving back](chapters/24-house-rules-and-giving-back.md) |
+| | **[Part 5: Hardware](chapters/part-5-hardware.md)** |
 | 25 | [Choosing a Pico](chapters/25-choosing-a-pico.md) |
 | 26 | [Repairs](chapters/26-repairs.md) |
 | 27 | [Mods](chapters/27-mods.md) |
