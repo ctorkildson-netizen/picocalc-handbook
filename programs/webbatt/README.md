@@ -4,12 +4,12 @@ The PicoCalc's battery as a web page, and a run-down logger for measuring how lo
 
 | File | What it is |
 | --- | --- |
-| `webbatt.bas` | the program as text, to read |
-| `webbatt.bbc` | the same program, ready to run |
+| `webbatt.bas` | the program as text, to read, or to `LOAD` and then `RUN` |
+| `webbatt.bbc` | the same program as BBC BASIC saves it, for `CHAIN` |
 
 ## Running it
 
-Copy `webbatt.bbc` to the card, start BBC BASIC, and type `CHAIN "webbatt.bbc"` (with the folder in front if it isn't in BBC BASIC's current folder). It asks one question:
+Copy `webbatt.bbc` to the card, start BBC BASIC, and type `CHAIN "webbatt.bbc"` (with the folder in front if it isn't in BBC BASIC's current folder). `LOAD "webbatt.bas"` and then `RUN` works too; `CHAIN` takes only the `.bbc`, and says "Bad program" to text (the handbook's Appendix H, "Two kinds of program file"). It asks one question:
 
 - **Wi-Fi on for this run? Y** joins the network named in the shell's `/ntp/ntp.cfg` (chapter 10 of the handbook) and serves a page showing the charge. Open the address it prints in any browser on the same network; `/log` there shows the log so far. The log is `WIFI.CSV`.
 - **N** leaves Wi-Fi off and only logs, to `NOWIFI.CSV`.

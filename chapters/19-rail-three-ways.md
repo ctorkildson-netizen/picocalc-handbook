@@ -148,7 +148,7 @@ The first three are a few lines' change to the BBC BASIC port; the last two are 
 All three are in the handbook's repository, in [programs/rail](https://github.com/ctorkildson-netizen/picocalc-handbook/tree/main/programs/rail):
 
 - **The original**, PET BASIC, as published in CURSOR #19: `pet/rail.prg` to load into a PET emulator, and `pet/rail.txt` to read.
-- **BBC BASIC**: `bbc/rail.bas` to read, and `bbc/rail.bbc` to run with `CHAIN "rail.bbc"` (Appendix H, "Two kinds of program file").
+- **BBC BASIC**: `bbc/rail.bas`, the text, which LOAD and RUN take too, and `bbc/rail.bbc` to run with `CHAIN "rail.bbc"` (Appendix H, "Two kinds of program file").
 - **MMBasic**: `mmbasic/RAIL.BAS`, to run with `RUN "RAIL.BAS"`.
 
 All three are MIT-licensed.
