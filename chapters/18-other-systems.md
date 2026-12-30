@@ -66,9 +66,9 @@ The BASIC from chapter 3, by Geoff Graham (MMBasic) and Peter Mather (the Pico v
 
 - **Boards:** Pico, Pico 2, Pico 2 W, and Pico Plus 2 W, each with its own build.
 - **With the shell:** use a build made for UF2 Loader, since PicoMite keeps programs in flash too (chapter 4).
-- **Get it:** the kit's card; Geoff Graham's site; PicoCalc builds on github.com/madcock/PicoMiteAllVersions.
-- **Licence:** MMBasic's own; the PicoCalc repository doesn't state one. See Geoff Graham's site.
-- **Last release:** 8.00.00b6, December 2026 (checked in chapter 3).
+- **Get it:** the kit's card; Geoff Graham's site; the official releases on github.com/UKTailwind/PicoMite.
+- **Licence:** MMBasic's own; the repository doesn't state one. See Geoff Graham's site.
+- **Last release:** 8.00.00b7, December 2026 (chapter 3 was checked with b6).
 
 ## Picoware
 

@@ -43,7 +43,7 @@ From chapter 18, which has the details of each:
 | Blair's shell (Parts 2 and 3) | No | Yes | Pico Plus 2 W |
 | PicoMite (MMBasic) | Yes | Yes | Pico Plus 2 W |
 | MicroPython | Yes | Yes |  |
-| zeptoforth | Yes | Yes |  |
+| zeptoforth | Yes | Yes | Pico Plus 2, Pico Plus 2 W |
 | .NET nanoFramework | Pico | Pico 2 W | ESP32-S3-Pico |
 | FUZIX | Pico | Pico 2 |  |
 | Picoware | No | Pico 2 W |  |
