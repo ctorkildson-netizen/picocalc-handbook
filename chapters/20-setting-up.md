@@ -15,13 +15,13 @@ Nothing here needs the USB cable or BOOTSEL: the shell runs what's on the card.
 
 ## Installing the tools
 
-Three things are needed: the **Pico SDK**, Raspberry Pi's library for its chips; a **compiler** that makes code for the Pico's Arm processor; and **CMake**, which drives the build. A fourth, **picotool**, makes the `.uf2` file, and the SDK fetches and builds that one itself on the first build.
+Four things are needed: the **Pico SDK**, Raspberry Pi's library for its chips; a **compiler** that makes code for the Pico's Arm processor; **CMake**, which drives the build; and **picotool**, which makes the `.uf2` file. You install the first three, and the SDK fetches and builds picotool itself on the first build.
 
 > **Which SDK.** The SDK in this chapter is 2.3.1, the newest in December 2026, and the text starter is written for it. Its README asks you to always use the latest SDK, so when a newer one comes out, update the SDK and the starter together.
 
 ### The easy way: Raspberry Pi's extension
 
-On Windows, and on a Mac, the simplest route is Raspberry Pi's own extension for Visual Studio Code, the free editor. Install VS Code, add the extension called **Raspberry Pi Pico** from its Extensions list, and it downloads the SDK, the compiler, CMake and picotool into a folder of its own the first time a project asks for them. The text starter is set up for it: open the starter's folder, and the extension's **Switch Board** command picks your Pico.
+On Windows, and on a Mac, the simplest route is Raspberry Pi's own extension for Visual Studio Code, the free editor. Install VS Code, add the extension called **Raspberry Pi Pico** from its Extensions list, and it downloads the SDK, the compiler, CMake and picotool into a folder of its own the first time a project asks for them. The text starter is set up for it: open the starter's folder, and the extension's **Switch Board** command picks your Pico. If you haven't used VS Code before, Raspberry Pi's free guide *Getting started with Raspberry Pi Pico-series* walks through installing it and the extension a step at a time, and building a first program with them.
 
 ### By hand, on Linux
 
@@ -97,6 +97,8 @@ Build again with `make -j4` in the `build` folder, copy the new `picocalc-text-s
 
 The starter's other files, its demonstration commands among them, are still built in, unused. When your program grows, chapter 21 shows which of the starter's drivers you need, and the names to change in `CMakeLists.txt` so that the file comes out called `hello.uf2`. Chapter 24 has the house rules a program keeps, starting with Ctrl+Esc to quit.
 
+> **For old Unix hands.** Under the magic, it's the C you know, cross-compiled for another machine. `make` still does the building: CMake only writes the Makefile, from the list of libraries the program names. Nothing comes prebuilt. The SDK and the starter are compiled from source along with your program, so a header can't disagree with its library, and each one's version is fixed by pinning it to a release (chapter 24), which is the old provenance check written down. Stubs and harnesses are still how the core gets tested: the starter's own tests run its card code on the PC against disk images, and chapter 23 covers that and the emulator that runs the whole machine. `printf` out of the serial port is still the first debugger, and a debug probe adds the breakpoints the old kernels never allowed. And vi works fine.
+
 ## When it doesn't build
 
 - **`PICO_SDK_PATH` not set**, or the SDK not found: the `export` line above wasn't run in this terminal. Open a new one, or type it there.
@@ -105,6 +107,20 @@ The starter's other files, its demonstration commands among them, are still buil
 - **It builds, but the shell says it can't find it**: the name you typed must match the file in `/pico2-apps/`, without the `.uf2`. `which hello` shows what the shell will run.
 
 Chapter 23 covers what to do when it builds and then goes wrong.
+
+## What's different on a Pico
+
+C on a Pico is C, but the machine under it isn't a PC. These are the differences that catch people out, each with where the book covers it.
+
+- **Little memory, and no guard rails.** 520 KB holds everything, and the stack is a few KB of it. A stack that overflows doesn't stop with an error: it quietly writes over whatever is next to it. Large arrays belong in static memory, not inside a function. Appendix G, *The stack*, and chapter 23.
+- **The flash is for the program, the card for your data.** While the Pico writes to its own flash, the program can't run from it, on either core. Settings and files go on the card. Appendix G.
+- **`float` is fast, `double` less so.** The RP2350 does `float` in hardware and helps with `double`, which is slower; an RP2040 does both in software. Use `float` where its precision is enough.
+- **Two cores, sharing everything.** The second core is yours to use, but both see the same memory, so anything they both touch needs one of the SDK's locks. The SDK book's chapter on `pico_multicore`.
+- **PSRAM isn't always memory.** The PicoCalc's own 8 MB chip is reached a few bytes at a time through PIO, as a store; only PSRAM on the Pico itself, as on a Pico Plus 2, works as ordinary memory. Appendix G, *Two kinds of PSRAM*.
+- **The keyboard is another computer.** Keys, the battery and both backlights come from the keyboard's own chip over I²C, and your program asks it. Chapter 6, and chapter 21 for the starter's driver.
+- **One radio for Wi-Fi and Bluetooth.** They share it, and its pins. Chapter 11, and chapter 22 for parts that handle it.
+
+The one setting people most want to change, though, is the clock.
 
 ## The clock speed
 
