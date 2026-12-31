@@ -177,17 +177,19 @@ The rest of the chapter takes the drivers one at a time, using this program as t
 
 `printf` writes to the screen as if it were a terminal, and the display driver understands the escape codes that VT100-style terminals do. That's most of what a text program needs, with no graphics code at all. The screen is **32 rows of 40 columns**, counted from 1 in escape codes.
 
-| Code | Does | In the example |
-| --- | --- | --- |
-| `\033[2J` | clears the screen | at the start and the end |
-| `\033[row;colH` | moves to a row and column | to the title, the help and the status row |
-| `\033[top;bottomr` | scrolls only rows top to bottom; `\033[r` puts it back | rows 3 to 31 scroll, rows 1, 2 and 32 stay put |
-| `\0337`, `\0338` | saves the cursor's place, and goes back to it | the status row is written without losing the place below |
-| `\033[K` | clears to the end of the row | the status row's tail |
-| `\033[1m`, `\033[7m`, `\033[4m`, `\033[0m` | bold, reverse, underline, all off | the title, the status row |
-| `\033[31m` ... `\033[37m`, `\033[38;5;nm`, `\033[38;2;r;g;bm` | colours: eight, 256, or any | |
-| `\033[?25l`, `\033[?25h` | hides the cursor, and shows it | a program with no typing doesn't need one |
-| `\033[?4264h`, `\033[?4264l` | 64 columns with a narrower font, and back to 40 | |
+| Code | Name | Does | In the example |
+| --- | --- | --- | --- |
+| `\033[2J` | ED | clears the screen | at the start and the end |
+| `\033[row;colH` | CUP | moves to a row and column | to the title, the help and the status row |
+| `\033[top;bottomr` | DECSTBM | scrolls only rows top to bottom; `\033[r` puts it back | rows 3 to 31 scroll, rows 1, 2 and 32 stay put |
+| `\0337`, `\0338` | DECSC, DECRC | saves the cursor's place, and goes back to it | the status row is written without losing the place below |
+| `\033[K` | EL | clears to the end of the row | the status row's tail |
+| `\033[1m`, `\033[7m`, `\033[4m`, `\033[0m` | SGR | bold, reverse, underline, all off | the title, the status row |
+| `\033[31m` ... `\033[37m`, `\033[38;5;nm`, `\033[38;2;r;g;bm` | SGR | colours: eight, 256, or any | |
+| `\033[?25l`, `\033[?25h` | DECTCEM | hides the cursor, and shows it | a program with no typing doesn't need one |
+| `\033[?4264h`, `\033[?4264l` | the starter's own | 64 columns with a narrower font, and back to 40 | |
+
+The names are the terminal makers' short names for the codes, the ones in DEC's manuals: ED is Erase in Display, CUP Cursor Position, DECSTBM Set Top and Bottom Margins, DECSC and DECRC Save and Restore Cursor, EL Erase in Line, SGR Select Graphic Rendition, and DECTCEM Text Cursor Enable Mode. They're the words to search for when you want the rest of a code's options.
 
 The scrolling region is the trick worth knowing. A title and a status line that stay put, with everything else scrolling between them, is a common layout for a text program, and it's three escape codes.
 
