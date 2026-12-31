@@ -24,20 +24,21 @@ All of them are built into every program, used or not, and they depend on each o
 
 ## Starting a program of your own
 
-The starter as it comes is a demonstration: `main.c` runs a command prompt, `commands.c` has the commands, `songs.c` has tunes for them and `tests.c` has tests. A program of your own keeps the drivers and loses those four. These commands make a new program called `battery`, from the same release as chapter 20:
+The starter as it comes is a demonstration: `main.c` runs a command prompt, `commands.c` has the commands, `songs.c` has tunes for them and `tests.c` has tests. A program of your own keeps the drivers and loses those four. These commands make a new program called `batmon`, from the same release as chapter 20:
 
 ```
 cd ~/pico
-git clone --branch v0.18 https://github.com/BlairLeduc/picocalc-text-starter battery
-cd battery
+git clone --branch v0.18 https://github.com/BlairLeduc/picocalc-text-starter batmon
+cd batmon
 rm commands.c commands.h songs.c songs.h tests.c tests.h
 sed -i '/^        commands\.[ch]$/d; /^        songs\.[ch]$/d; /^        tests\.[ch]$/d' CMakeLists.txt
-sed -i 's/picocalc-text-starter/battery/g' CMakeLists.txt
+sed -i 's/picocalc-text-starter/batmon/g' CMakeLists.txt
 ```
 
 - The first `sed` takes the deleted files out of the list in `CMakeLists.txt`, which names every file the program is built from. Editing the list by hand does the same: delete the six lines that name them.
-- The second `sed` gives the program its name. `CMakeLists.txt` names the program in about a dozen places, starting with `project(picocalc-text-starter ...)` and `add_executable(picocalc-text-starter ...)`, and they must all agree. With them changed, the build makes `battery.uf2`.
-- For chapter 20's `hello`, it's the same two `sed` commands in the `hello` folder with `hello` in place of `battery`, and the build makes `hello.uf2`.
+- The second `sed` gives the program its name. `CMakeLists.txt` names the program in about a dozen places, starting with `project(picocalc-text-starter ...)` and `add_executable(picocalc-text-starter ...)`, and they must all agree. With them changed, the build makes `batmon.uf2`.
+- For chapter 20's `hello`, it's the same two `sed` commands in the `hello` folder with `hello` in place of `batmon`, and the build makes `hello.uf2`.
+- **Choose a name the shell doesn't already use.** Its own commands come first: a program called `battery` would never run, because typing `battery` gets the shell's battery command instead (chapter 7). That's why this one is `batmon`.
 - On a Mac, `sed -i` needs an empty name after it: `sed -i ''`.
 
 One thing has to be added back. The keyboard, sound and serial drivers share a flag, `user_interrupt`, which the **Brk** key (Shift+Esc) sets, and the demonstration defines it in `commands.c`. Without that file, the program has to define it itself, or the build stops with ``undefined reference to `user_interrupt'``. The line is in the example below.
@@ -46,7 +47,7 @@ The starter also builds with `-Wall -Werror`: every warning stops the build. Tha
 
 ## The example: a battery monitor
 
-This program shows the battery's charge as a number and a bar, lets you change the screen's brightness, writes readings to a file on the card, and beeps. It's small, but it uses every driver most programs need. Put it in `main.c` in the `battery` folder, replacing what's there:
+This program shows the battery's charge as a number and a bar, lets you change the screen's brightness, writes readings to a file on the card, and beeps. It's small, but it uses every driver most programs need. Put it in `main.c` in the `batmon` folder, replacing what's there:
 
 ```c
 #include <stdio.h>
@@ -158,17 +159,17 @@ int main()
 }
 ```
 
-Build it as in chapter 20, in a `build` folder inside `battery`:
+Build it as in chapter 20, in a `build` folder inside `batmon`:
 
 ```
-cd ~/pico/battery
+cd ~/pico/batmon
 mkdir build
 cd build
 cmake -DPICO_BOARD=pico2_w ..
 make -j4
 ```
 
-Copy `battery.uf2` to `/pico2-apps/` on the card and type `battery` at the shell. The title and the bar stay at the top, the status row stays at the bottom, and each **L** adds a line between them, scrolling when the space is full. **Esc** goes back to the shell, and so does **Ctrl+Esc**, as chapter 24 asks of every program. `/battery.txt` on the card has the readings.
+Copy `batmon.uf2` to `/pico2-apps/` on the card and type `batmon` at the shell. The title and the bar stay at the top, the status row stays at the bottom, and each **L** adds a line between them, scrolling when the space is full. **Esc** goes back to the shell, and so does **Ctrl+Esc**, as chapter 24 asks of every program. `/battery.txt` on the card has the readings.
 
 The rest of the chapter takes the drivers one at a time, using this program as the example.
 
@@ -239,7 +240,7 @@ It's one tone at a time on each side, made by the Pico's PIO. For music from fil
 
 The card works through the ordinary C file functions: `fopen`, `fprintf`, `fgets`, `fread`, `fwrite`, `fclose` and the rest. `clib.c` connects them to FatFs, the library that reads the card's FAT file system, and FatFs's own functions (`f_open`, `f_readdir` and so on) are there too, for listing folders.
 
-- Paths start from the top of the card: `/battery.txt`, `/pico2-apps/battery.uf2`.
+- Paths start from the top of the card: `/battery.txt`, `/pico2-apps/batmon.uf2`.
 - Up to 16 files can be open at once.
 - Files the program writes are dated from the shell's clock (chapter 10) on a Pico 2. On an original Pico they're left undated.
 - **Close every file before going back to the shell.** `picocalc_shell_exit()` restarts the Pico at once, and doesn't wait for anything to be written. The example closes its file after every line, which is the safest habit for a log.
@@ -263,4 +264,4 @@ Building the starter as it comes, as in chapter 20, also gives you a program to 
 - Chapter 23: the emulator, and testing.
 - Chapter 24: the house rules a program keeps, and how to release it.
 
-*Built and run for this chapter, 30 December 2026: the battery program above, on the text starter v0.18 with Pico SDK 2.3.1 for a Pico 2 W, in PicoCalcEmu 2.25.7 (chapter 23), with its battery set to 73% and to 40% charging. The keys, the scrolling, the bar, the status row, the log file and quitting with Esc and Ctrl+Esc were checked there; the beep and the brightness were sent but not heard or seen. Not yet tried on a PicoCalc. The rest of the tour is from the starter's sources and Blair's docs for v0.18. zeptoforth's graphics are as tabemann described them in the forum, 30 December 2026, not checked against its source.*
+*Built and run for this chapter, 30 December 2026: the `batmon` program above, on the text starter v0.18 with Pico SDK 2.3.1 for a Pico 2 W, in PicoCalcEmu 2.25.7 (chapter 23), with its battery set to 73% and to 40% charging. The keys, the scrolling, the bar, the status row, the log file and quitting with Esc and Ctrl+Esc were checked there; the beep and the brightness were sent but not heard or seen. Not yet tried on a PicoCalc. The rest of the tour is from the starter's sources and Blair's docs for v0.18. zeptoforth's graphics are as tabemann described them in the forum, 30 December 2026, not checked against its source.*
