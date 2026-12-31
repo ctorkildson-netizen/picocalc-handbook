@@ -198,7 +198,7 @@ The scrolling region is the trick worth knowing. A title and a status line that 
 `lcd.h` is the layer under the terminal, and a program can use it directly for graphics. The screen is 320 by 320 pixels, and colours are 16-bit RGB565: five bits of red, six of green, five of blue, so `0x07E0` is green and `0xF800` red.
 
 - `lcd_solid_rectangle(colour, x, y, width, height)` fills a rectangle. The example's bar is two of them.
-- `lcd_blit(pixels, x, y, width, height)` copies a block of pixels from memory to the screen, and `lcd_unblit` copies them back.
+- `lcd_blit(pixels, x, y, width, height)` copies a block of pixels from memory to the screen, and `lcd_unblit` copies them back. "Blit" is old graphics slang for copying a block of pixels in one go, from BitBLT, "bit-block transfer", on the Xerox Alto in the 1970s.
 
 The terminal doesn't know about the pixels you draw. If the screen scrolls, they scroll with the text, and a clear wipes them. Draw in the rows that don't scroll, as the example does, or leave the terminal alone while you draw.
 
@@ -255,7 +255,7 @@ The card works through the ordinary C file functions: `fopen`, `fprintf`, `fgets
 
 ## The demonstration, as a reference
 
-The commands and tests you deleted are still the best examples of each driver in use, and the starter's repository keeps them. `battery` draws the charge as a picture, `backlight` reads and sets both backlights, `beep` and `play` make sound, `box` draws with the terminal's line-drawing characters, `width` switches between 40 and 64 columns, and `dir`, `more` and the other file commands use the card. The tests try each driver harder: `test keyboard` shows the code each key sends, until **Brk**. When this chapter doesn't say how to do something with a driver, `commands.c` or `tests.c` probably does.
+The commands and tests you deleted are still the best examples of each driver in use, and the starter's repository keeps them. At the demonstration's own prompt, `battery`, a different command from the shell's, draws the charge as a picture, `backlight` reads and sets both backlights, `beep` and `play` make sound, `box` draws with the terminal's line-drawing characters, `width` switches between 40 and 64 columns, and `dir`, `more` and the other file commands use the card. The tests try each driver harder: `test keyboard` shows the code each key sends, until **Brk**. When this chapter doesn't say how to do something with a driver, `commands.c` or `tests.c` probably does.
 
 Building the starter as it comes, as in chapter 20, also gives you a program to try each driver on a PicoCalc before you write any code for it.
 
