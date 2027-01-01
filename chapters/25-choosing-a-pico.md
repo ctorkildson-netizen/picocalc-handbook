@@ -32,6 +32,8 @@ An H in the name means the pins are already soldered on, which is what the PicoC
 
 **Memory.** 520 KB is plenty for the shell and its programs. A few want much more: Doom needs the 8 MB of PSRAM on a Pico Plus 2 W (chapter 17). That isn't the 8 MB PSRAM chip on the PicoCalc's own mainboard, which every board can use, but only a little at a time, like a disk. PSRAM on the Pico board itself works as ordinary memory. Appendix G explains the difference.
 
+**The shell on a Plus 2 W.** On some Pico Plus 2 W boards, first seen on one with the A4 revision of the RP2350, shells before 1.4.1 say `no UF2 Loader partition table` and won't run programs, and `bootsel` brings up no drive. Other boards with PSRAM may be affected too. Shell 1.4.1 fixes it, so use that or later.
+
 **The socket.** Every board here has the Pico's shape and pins, so it plugs straight in. The Pico Plus 2 W has a USB-C socket where the Picos have micro-USB, and its plug won't go through the case's hole until you widen it slightly (chapter 26).
 
 ## Which systems run where
