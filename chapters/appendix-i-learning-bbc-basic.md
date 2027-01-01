@@ -69,6 +69,9 @@ It prints `br14 came back` and `add1 gives 42`. Line by line:
 - `CALL` and `USR` put `A%`, `B%`, `C%` and `D%` into registers r0 to r3. `USR` hands back whatever is in r0 at the end, so `add1` returns 41 plus 1.
 - **The + 1 is the trap.** The Pico's processor runs only Thumb code, and the lowest bit of an address it branches to says so. Call the plain label and the processor stops with "Hard fault". Add one, every time.
 
+- **A library of routines.** Put the assembler in a library of its own (Appendix H shows how), with a procedure that assembles everything into a `DIM` block when the program starts. It takes a fraction of a second, and the program then calls the labels as above.
+- **C instead of assembler.** `CALL` and `USR` use the same registers as C does, but there's no way to load compiled C while BBC BASIC runs. C functions have to be built into BBC BASIC itself, from PicoBB's source; once they are, `SYS` calls them by name, like the Pico SDK's own.
+
 To go further, PicoBB's notes cover the assembler's syntax, and Arm's guide lists the instructions.
 
 ### For Arm programmers
